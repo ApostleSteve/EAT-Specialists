@@ -1,0 +1,16 @@
+services:
+  studio:
+    build: .
+    init: true
+    read_only: true
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    environment:
+      STUDIO_KEY: ${STUDIO_KEY:?Set STUDIO_KEY to at least 16 printable characters}
+      ENCODER_INPUT_URL: ${ENCODER_INPUT_URL:-}
+      STUDIO_RTMP_DESTINATIONS: ${STUDIO_RTMP_DESTINATIONS:-}
+    ports:
+      - '127.0.0.1:8787:8787'

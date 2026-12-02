@@ -24,3 +24,7 @@ On Windows, `py -3` also works for the planner. Run full test discovery on Linux
 - [Antigravity workspace installation](EMBAS-4.0.0/ANTIGRAVITY-UPGRADE.md)
 - [Release history and rollback archives](EMBAS-4.0.0/releases/README.md)
 - [Source integrity manifest](EMBAS-4.0.0/SHA256SUMS.json)
+
+## Applications
+
+- [EAT Live Studio](live-studio/README.md) — browser production, OBS/vMix encoder input, recording, and live playback.

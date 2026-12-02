@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Watch · EAT Live Studio</title>
+  <link rel="stylesheet" href="./watch.css">
+  <script defer src="./vendor/hls.min.js"></script>
+  <script type="module" src="./watch.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="EAT Live Studio"><span class="mark" aria-hidden="true">◉</span>EAT <strong>LIVE</strong></a>
+    <a class="back" href="./">Open studio <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="watch">
+    <div class="head">
+      <div>
+        <div class="label">PROGRAM FEED</div>
+        <h1 id="title">Live broadcast</h1>
+      </div>
+      <span class="status" id="status" role="status">Connecting</span>
+    </div>
+    <div class="screen">
+      <video id="player" controls playsinline muted preload="metadata" aria-label="Live program video" hidden></video>
+      <div id="holding" class="holding">
+        <span class="signal" aria-hidden="true">◉</span>
+        <h2 id="holding-title">Looking for the broadcast</h2>
+        <p id="holding-detail">This page updates when the program goes live.</p>
+      </div>
+    </div>
+    <button id="play" type="button" class="play" hidden>Play live broadcast</button>
+  </main>
+</body>
+</html>

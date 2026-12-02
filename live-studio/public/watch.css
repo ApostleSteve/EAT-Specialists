@@ -1,0 +1,26 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #0a0d11; color: #f4f7fa }
+body { margin: 0 }
+.topbar { position: relative; display: flex; justify-content: space-between; align-items: center; min-height: 70px; padding: 0 max(24px, 5vw); border-bottom: 1px solid #252c32; background: #101419 }
+a { color: #dfe7ee; text-decoration: none }
+a:focus-visible, button:focus-visible { outline: 2px solid #71e3bc; outline-offset: 5px }
+.brand { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 750; letter-spacing: .04em }
+.brand strong, .mark { color: #71e3bc }
+.mark { font-size: 23px }
+.back { font-size: 14px; color: #aebac5 }
+.back:hover { color: #71e3bc }
+.watch { width: min(1080px, calc(100% - 36px)); margin: 0 auto; padding: clamp(30px, 8vw, 94px) 0 44px }
+.head { display: flex; justify-content: space-between; align-items: end; gap: 18px; margin-bottom: 22px }
+.label { color: #80e4c2; font: 700 11px/1.4 ui-monospace, monospace; letter-spacing: .18em }
+h1 { margin: 7px 0 0; font-size: clamp(28px, 6vw, 52px); line-height: 1.08; letter-spacing: -.045em; overflow-wrap: anywhere }
+.status { flex: 0 0 auto; padding: 5px 10px; border: 1px solid #424e56; border-radius: 20px; color: #cad3da; font: 650 12px/1.4 ui-monospace, monospace }
+.status[data-state="live"] { border-color: #8b3b48; background: #371923; color: #ffc0c5 }
+.screen { position: relative; display: grid; place-items: center; overflow: hidden; aspect-ratio: 16/9; min-height: 240px; border: 1px solid #2b343d; border-radius: 14px; background: #080a0e }
+.screen video { width: 100%; height: 100%; min-height: 0 }
+.holding { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; padding: 16px; background: radial-gradient(ellipse at 50% 42%, #1b3440, #0f1924 55%, #0b1017 90%) }
+.holding h2 { font-size: clamp(18px, 3.4vw, 29px); margin: 7px 0 0; letter-spacing: -.02em }
+.holding p { margin: 7px 0 0; color: #b7c6d0; font-size: 14px }
+.signal { display: grid; place-items: center; width: 48px; aspect-ratio: 1; border: 1px solid #49786e; border-radius: 50%; color: #84e3c5; font-size: 26px }
+.play { display: block; margin: 15px auto 0; padding: 10px 18px; font: inherit; font-weight: 700; color: #091410; background: #80e4c2; border: 0; border-radius: 8px; cursor: pointer }
+[hidden] { display: none !important }
+@media (max-width: 440px) { .head { align-items: flex-start; flex-direction: column } .topbar { min-height: 60px } }

@@ -1,0 +1,24 @@
+{
+  "name": "EAT Live Studio",
+  "build": {
+    "dockerfile": "../../live-studio/Dockerfile",
+    "context": "../../live-studio"
+  },
+  "remoteUser": "node",
+  "overrideCommand": true,
+  "containerEnv": {
+    "STUDIO_HOST": "127.0.0.1"
+  },
+  "forwardPorts": [
+    8787
+  ],
+  "portsAttributes": {
+    "8787": {
+      "label": "EAT Live Studio",
+      "onAutoForward": "openBrowser",
+      "protocol": "http"
+    }
+  },
+  "postCreateCommand": "npm --prefix live-studio ci",
+  "postStartCommand": "nohup npm --prefix live-studio start > /tmp/eat-live-studio.log 2>&1 < /dev/null &"
+}

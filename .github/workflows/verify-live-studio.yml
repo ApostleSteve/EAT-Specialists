@@ -34,5 +34,55 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
-      - name: Verify package metadata
-        run: npm view hls.js@1.7.4 dist.integrity
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Install locked player and run relay tests
+        working-directory: live-studio
+        run: |
+          npm ci
+          npm test
+      - name: Install and run Chromium acceptance test
+        working-directory: live-studio
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium
+          npm run test:browser
+      - name: Build container
+        run: docker build -t eat-live-studio:test live-studio
+      - name: Smoke-test the container entry point
+        run: |
+          docker run -d --name studio-smoke -p 127.0.0.1:18787:8787 \
+            -e STUDIO_KEY=ci-only-example-5297 eat-live-studio:test
+          trap 'docker logs studio-smoke; docker rm -f studio-smoke' EXIT
+          curl --retry 24 --retry-connrefused --retry-delay 1 --fail --silent \
+            http://127.0.0.1:18787/api/health | jq -e '.ok and .ffmpeg and .keyRequired'
+          curl --fail --silent http://127.0.0.1:18787/watch.html | grep -q 'Live broadcast'
+          curl --fail --silent http://127.0.0.1:18787/vendor/hls.min.js -o /dev/null
+
+  package:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: studio
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Publish verified container
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/eat-live-studio"
+          version="$(jq -r '.version' live-studio/package.json)"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          trap 'docker logout ghcr.io' EXIT
+          docker build -t "$image:$version" -t "$image:latest" live-studio
+          docker push "$image:$version"
+          docker push "$image:latest"
