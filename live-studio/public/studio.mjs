@@ -140,8 +140,16 @@ function sceneRows(state) {
   replaceRows(elements.scenes, rows);
 }
 
-function editLayer(scene, layer, source) {
-  layerEditing = { sceneId: scene.id, layerId: layer.id, sourceId: source.id, kind: source.kind };
+function editLayer(sceneId, layerId) {
+  const current = engine.snapshot();
+  const scene = current.scenes.find((item) => item.id === sceneId);
+  const layer = scene?.layers.find((item) => item.id === layerId);
+  const source = current.sources.find((item) => item.id === layer?.sourceId);
+  if (!source || current.previewId !== sceneId) {
+    note('Select a layer in the current preview scene.', true);
+    return;
+  }
+  layerEditing = { sceneId, layerId, sourceId: source.id, kind: source.kind };
   elements['text-field'].hidden = source.kind !== 'text';
   elements['layer-text'].value = source.text ?? '';
   const timeEnabled = Number.isFinite(source.duration) && source.duration > 0;
@@ -183,19 +191,20 @@ function layerRows(scene, state) {
       }));
     }
     row.append(
-      icon('Edit ' + source.name, '✎', () => editLayer(scene, layer, source)),
+      icon('Edit ' + source.name, '✎', () => editLayer(scene.id, layer.id)),
       icon('Move ' + source.name + ' forward', '↑', () => perform(() => engine.moveLayer(layer.id, 1)), index === 0),
       icon('Move ' + source.name + ' backward', '↓', () => perform(() => engine.moveLayer(layer.id, -1)), index === layers.length - 1),
-      icon('Remove layer ' + source.name, '×', () => removeLayer(layer, state)));
+      icon('Remove layer ' + source.name, '×', () => removeLayer(layer)));
     return row;
   }).filter(Boolean);
   replaceRows(elements.sources, rows.length ? rows : [node('li', 'empty', 'Add a source to this preview scene.')]);
 }
 
-function removeLayer(layer, state) {
+function removeLayer(layer) {
   perform(() => {
     engine.removeLayer(layer.id);
-    if (!state.scenes.some((scene) => scene.layers.some(({ id, sourceId }) => id !== layer.id && sourceId === layer.sourceId))) {
+    const state = engine.snapshot();
+    if (!state.scenes.some((scene) => scene.layers.some(({ sourceId }) => sourceId === layer.sourceId))) {
       engine.removeSource(layer.sourceId);
     }
   });
@@ -342,7 +351,7 @@ async function handleSource(kind, file) {
     const layer = scene?.layers.find((item) => item.sourceId === id);
     const source = result.sources.find((item) => item.id === id);
     note(options.name + ' added.');
-    if (kind === 'text' && layer && source && scene.id === result.previewId) editLayer(scene, layer, source);
+    if (kind === 'text' && layer && source && scene.id === result.previewId) editLayer(scene.id, layer.id);
   } catch (error) {
     note(describeError(error), true);
   }
@@ -505,7 +514,7 @@ function bind() {
     try {
       if (elements['replay-buffer'].getAttribute('aria-pressed') === 'true') {
         engine.disableReplay();
-        note('Replay buffer cleared.');
+        note('Replay buffer stopped.');
       } else {
         await engine.enableReplay();
         note('Buffering program for replay.');
