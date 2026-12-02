@@ -1,0 +1,41 @@
+{
+  "department": "D131",
+  "name": "Render Pipeline, Performance & Batch Exports",
+  "facility": "F8",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized render pipeline work, and verify the agreed deliverable.",
+    "deliverable": "Reproducible render plan with time, resource and failed-job evidence",
+    "activation": "When a task requires render pipeline."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires render pipeline.",
+      "assignment": "Plan and deliver: Reproducible render plan with time, resource and failed-job evidence.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during render pipeline.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Reproducible render plan with time, resource and failed-job evidence.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of render pipeline has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

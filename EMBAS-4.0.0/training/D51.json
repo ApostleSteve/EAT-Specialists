@@ -1,0 +1,50 @@
+{
+  "department": "D51",
+  "name": "EA SignatureCraft",
+  "facility": "F4",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Develop an original visual direction for a new page from audience, brand and content.",
+    "deliverable": "A selected art direction and a responsive page with real content and a working primary action.",
+    "activation": "A new website, page or an explicitly requested visual redesign."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "A new website, page or an explicitly requested visual redesign.",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: A selected art direction and a responsive page with real content and a working primary action.",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of A selected art direction and a responsive page with real content and a working primary action.",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "specialist_method": {
+    "integration": "New design department",
+    "method": "Start a new page with real subject matter, primary action and brand constraints. Choose a compositional direction, type hierarchy and image treatment that fit that particular brief. Build the core page before adding secondary sections.",
+    "acceptance": "Check the intended action end to end at phone and desktop sizes. Inspect the first screen at both sizes and remove visual details that compete with the product.",
+    "deliverable": "A coherent visual direction, a working page and saved desktop/mobile views."
+  }
+}

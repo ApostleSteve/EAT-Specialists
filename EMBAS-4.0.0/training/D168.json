@@ -1,0 +1,41 @@
+{
+  "department": "D168",
+  "name": "Digital Electronics & Logic Design",
+  "facility": "F11",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized digital electronics work, and verify the agreed deliverable.",
+    "deliverable": "Logic design and timing verification report",
+    "activation": "When a task requires digital electronics."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires digital electronics.",
+      "assignment": "Plan and deliver: Logic design and timing verification report.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during digital electronics.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Logic design and timing verification report.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of digital electronics has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D74 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

@@ -1,0 +1,50 @@
+{
+  "department": "D02",
+  "name": "EA Experience360 — UX/UI/GUI",
+  "facility": "F4",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "User research, interface design, brand identity and visual storytelling.",
+    "deliverable": "A working UX/UI/GUI flow covering success, loading, empty, error and recovery.",
+    "activation": "A user-facing interface or workflow changes."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "A user-facing interface or workflow changes.",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: A working UX/UI/GUI flow covering success, loading, empty, error and recovery.",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of A working UX/UI/GUI flow covering success, loading, empty, error and recovery.",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "specialist_method": {
+    "integration": "Expanded existing department",
+    "method": "Define the user’s main task, the information they need at each point and the route back after an error. Map navigation and focus in order. Implement success, pending, empty and failure states on the requested platform.",
+    "acceptance": "Use pointer and keyboard to complete the task at a narrow and wide size. Check state announcements and whether an interrupted action can resume.",
+    "deliverable": "Working task flow, component state sheet, responsive views and an observed usability record."
+  }
+}

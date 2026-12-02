@@ -1,0 +1,7 @@
+{
+  "runs": 20,
+  "nodes": 243,
+  "median_ms": 12.355,
+  "max_ms": 18.31,
+  "scope": "In-process synthetic orchestration only; excludes model inference, external tools and real engineering."
+}

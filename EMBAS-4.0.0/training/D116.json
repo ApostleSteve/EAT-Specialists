@@ -1,0 +1,41 @@
+{
+  "department": "D116",
+  "name": "Restoration, Stabilization & Deflicker",
+  "facility": "F8",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized video restoration work, and verify the agreed deliverable.",
+    "deliverable": "Restored video with motion, flicker and edge measurements",
+    "activation": "When a task requires video restoration."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires video restoration.",
+      "assignment": "Plan and deliver: Restored video with motion, flicker and edge measurements.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during video restoration.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Restored video with motion, flicker and edge measurements.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of video restoration has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

@@ -1,0 +1,50 @@
+{
+  "department": "D62",
+  "name": "Software Architecture & Code Quality Audit",
+  "facility": "F6",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Compare the implementation with its requirement and decision record, then inspect regression evidence through the public interface.",
+    "deliverable": "Decision record, reviewed change and test evidence",
+    "activation": "Architectural change or recurring software defects"
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "Architectural change or recurring software defects",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: Decision record, reviewed change and test evidence",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of Decision record, reviewed change and test evidence",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "audit_procedure": {
+    "population": "Changed interfaces, dependencies and behaviour-critical modules",
+    "procedure": "Compare the implementation with its requirement and decision record, then inspect regression evidence through the public interface.",
+    "evidence": "Decision record, reviewed change and test evidence",
+    "timing": "Architectural change or recurring software defects"
+  }
+}

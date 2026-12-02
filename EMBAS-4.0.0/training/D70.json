@@ -1,0 +1,50 @@
+{
+  "department": "D70",
+  "name": "Financial Controls & Revenue Audit",
+  "facility": "F6",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Trace a risk-based sample end to end, reconcile totals and inspect authorisation differences.",
+    "deliverable": "Reconciliation sheet, exception values and independent review",
+    "activation": "Month-end close, payment-system change or unexplained variance"
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "Month-end close, payment-system change or unexplained variance",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: Reconciliation sheet, exception values and independent review",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of Reconciliation sheet, exception values and independent review",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "audit_procedure": {
+    "population": "Selected receipts, invoices, settlements, refunds and accounting entries",
+    "procedure": "Trace a risk-based sample end to end, reconcile totals and inspect authorisation differences.",
+    "evidence": "Reconciliation sheet, exception values and independent review",
+    "timing": "Month-end close, payment-system change or unexplained variance"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "department": "D146",
+  "name": "Operational Readiness & Fallback Exercises",
+  "facility": "F9",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized operational readiness work, and verify the agreed deliverable.",
+    "deliverable": "Readiness checklist and fallback rehearsal results",
+    "activation": "When a task requires operational readiness."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires operational readiness.",
+      "assignment": "Plan and deliver: Readiness checklist and fallback rehearsal results.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during operational readiness.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Readiness checklist and fallback rehearsal results.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of operational readiness has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D78 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

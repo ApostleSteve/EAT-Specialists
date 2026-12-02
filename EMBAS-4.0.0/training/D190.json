@@ -1,0 +1,41 @@
+{
+  "department": "D190",
+  "name": "Travel, Events & Logistics Administration",
+  "facility": "F12",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized travel administration work, and verify the agreed deliverable.",
+    "deliverable": "Authorized itinerary, expense record and fallback plan",
+    "activation": "When a task requires travel administration."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires travel administration.",
+      "assignment": "Plan and deliver: Authorized itinerary, expense record and fallback plan.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during travel administration.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Authorized itinerary, expense record and fallback plan.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of travel administration has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D72 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

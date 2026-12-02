@@ -1,0 +1,41 @@
+{
+  "department": "D183",
+  "name": "People Operations & Workforce Planning",
+  "facility": "F12",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized people operations work, and verify the agreed deliverable.",
+    "deliverable": "Scoped workforce plan and authorized process documentation",
+    "activation": "When a task requires people operations."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires people operations.",
+      "assignment": "Plan and deliver: Scoped workforce plan and authorized process documentation.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during people operations.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Scoped workforce plan and authorized process documentation.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of people operations has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D72 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

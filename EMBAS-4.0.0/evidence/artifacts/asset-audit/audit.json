@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "original unchanged",
+    "lossless derivative verified",
+    "source/derivative lineage verified",
+    "approval gate remains pending"
+  ],
+  "status": "passed",
+  "reviewer": "separate automated verifier; human independence unverified"
+}

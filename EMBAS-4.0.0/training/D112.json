@@ -1,0 +1,41 @@
+{
+  "department": "D112",
+  "name": "Color Management, Color Spaces & Transforms",
+  "facility": "F8",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized colour management work, and verify the agreed deliverable.",
+    "deliverable": "Input-to-output transforms with gamut and reference display checks",
+    "activation": "When a task requires colour management."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires colour management.",
+      "assignment": "Plan and deliver: Input-to-output transforms with gamut and reference display checks.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during colour management.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Input-to-output transforms with gamut and reference display checks.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of colour management has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

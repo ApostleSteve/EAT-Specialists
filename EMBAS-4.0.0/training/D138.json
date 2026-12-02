@@ -1,0 +1,41 @@
+{
+  "department": "D138",
+  "name": "Incident Coordination & Continuity Support",
+  "facility": "F9",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized incident coordination work, and verify the agreed deliverable.",
+    "deliverable": "Timeline, owner map and recovery checkpoints",
+    "activation": "When a task requires incident coordination."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires incident coordination.",
+      "assignment": "Plan and deliver: Timeline, owner map and recovery checkpoints.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during incident coordination.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Timeline, owner map and recovery checkpoints.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of incident coordination has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D78 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

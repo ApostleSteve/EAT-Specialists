@@ -1,0 +1,11 @@
+{
+  "version": "3.0.0",
+  "facilities": 6,
+  "departments": 78,
+  "roles": 242,
+  "skills": 96,
+  "training_exercises": 234,
+  "model_connections": "not configured",
+  "certification": "not established",
+  "release": "human approval required"
+}

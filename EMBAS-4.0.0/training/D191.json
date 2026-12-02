@@ -1,0 +1,41 @@
+{
+  "department": "D191",
+  "name": "Customer Operations & Service Administration",
+  "facility": "F12",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized customer operations work, and verify the agreed deliverable.",
+    "deliverable": "Service workflow, response targets and issue escalation",
+    "activation": "When a task requires customer operations."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires customer operations.",
+      "assignment": "Plan and deliver: Service workflow, response targets and issue escalation.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during customer operations.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Service workflow, response targets and issue escalation.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of customer operations has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D72 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

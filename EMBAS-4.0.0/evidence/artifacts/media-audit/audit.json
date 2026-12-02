@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "SVG dimensions",
+    "MP4 1280x720 H.264/AAC",
+    "duration 2 seconds",
+    "full decode without reported errors"
+  ],
+  "status": "passed",
+  "reviewer": "separate automated verifier; human independence unverified"
+}

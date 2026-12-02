@@ -1,0 +1,44 @@
+{
+  "department": "D06",
+  "name": "GIS",
+  "facility": "F5",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Geographic information systems, map production and spatial data analysis.",
+    "deliverable": "A map layer and a coordinate-system and accuracy note.",
+    "activation": "Location or spatial data is central to the task."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "Location or spatial data is central to the task.",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: A map layer and a coordinate-system and accuracy note.",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of A map layer and a coordinate-system and accuracy note.",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency."
+}

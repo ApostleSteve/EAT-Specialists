@@ -1,0 +1,41 @@
+{
+  "department": "D156",
+  "name": "Mechanical, Electrical & Plumbing Coordination",
+  "facility": "F10",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized mep coordination work, and verify the agreed deliverable.",
+    "deliverable": "Coordinated service layouts and conflict register",
+    "activation": "When a task requires mep coordination."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires mep coordination.",
+      "assignment": "Plan and deliver: Coordinated service layouts and conflict register.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during mep coordination.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Coordinated service layouts and conflict register.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of mep coordination has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D48 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

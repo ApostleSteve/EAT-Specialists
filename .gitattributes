@@ -1,0 +1,2 @@
+# Keep the release byte-identical to its supplied SHA-256 manifest.
+EMBAS-4.0.0/** -text

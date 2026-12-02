@@ -1,0 +1,41 @@
+{
+  "department": "D137",
+  "name": "Special-Duties Intake & Mission Scoping",
+  "facility": "F9",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized special duties work, and verify the agreed deliverable.",
+    "deliverable": "Authorized scope, owner and exit criteria",
+    "activation": "When a task requires special duties."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires special duties.",
+      "assignment": "Plan and deliver: Authorized scope, owner and exit criteria.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during special duties.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Authorized scope, owner and exit criteria.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of special duties has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D78 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

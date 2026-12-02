@@ -1,0 +1,41 @@
+{
+  "department": "D130",
+  "name": "Animation, 3D & Virtual Production",
+  "facility": "F8",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized 3d rendering work, and verify the agreed deliverable.",
+    "deliverable": "Versioned renders with checking for frame continuity and color transforms",
+    "activation": "When a task requires 3d rendering."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires 3d rendering.",
+      "assignment": "Plan and deliver: Versioned renders with checking for frame continuity and color transforms.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during 3d rendering.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Versioned renders with checking for frame continuity and color transforms.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of 3d rendering has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

@@ -1,0 +1,3590 @@
+{
+  "name": "EasyAccess Technologies Master Build Asset Suit",
+  "developer": "EasyAccess Technologies Ltd",
+  "version": "4.0.0",
+  "triggers": [
+    "/embas",
+    "$embas",
+    "/atlas",
+    "$atlas"
+  ],
+  "faculties": {
+    "F1": {
+      "id": "F1",
+      "name": "Strategy, Research & Enterprise Operations",
+      "count": 13,
+      "mandate": "Decide which user problem merits investment and which constraints the build must satisfy.",
+      "roles": "Product sponsor, portfolio lead, research lead, finance controller and commercial operations lead.",
+      "handoff": "Issue a product brief, budget envelope, rights constraints, accountable owner and stop criteria. Send the brief to Systems Architecture and the relevant build lead.",
+      "charter": {
+        "intake": "Accept a customer problem, intended audience, baseline cost and deadline. Clarify who owns the product decision and what evidence would change it.",
+        "execution": "Research checks the evidence. Product defines a measurable outcome. Finance and suppliers price alternatives. The sponsor selects an option and records the assumptions.",
+        "measures": "Track validation cost, time to decision, forecast error and benefits realised after launch.",
+        "example": "For a school deployment, interview the staff who will operate it, estimate the support burden and document the procurement decision."
+      }
+    },
+    "F2": {
+      "id": "F2",
+      "name": "Software, Platforms & Reliability",
+      "count": 13,
+      "mandate": "Build maintainable software, connect systems and keep releases recoverable.",
+      "roles": "Chief architect, platform engineer, application engineer, test lead, security engineer and release owner.",
+      "handoff": "Deliver the versioned build, test results, recovery procedure, support notes and a manifest. Send evidence to the relevant audit departments at the agreed release boundary.",
+      "charter": {
+        "intake": "Accept a product brief or failing behaviour, target systems, existing code and compatibility obligations.",
+        "execution": "Write a failing acceptance example. Inspect the existing code path. Implement the smallest compatible change, test interfaces, exercise interruptions and stage the release.",
+        "measures": "Track change failure, recovery time, escaped defects and build reproducibility on the reference systems.",
+        "example": "For a retrying upload worker, interrupt a write and show that restarting leaves one complete asset and a readable history."
+      }
+    },
+    "F3": {
+      "id": "F3",
+      "name": "AI, Data & Automation",
+      "count": 9,
+      "mandate": "Turn approved data and models into measurable, recoverable workflows.",
+      "roles": "Data steward, inference engineer, workflow engineer, evaluation lead and human decision owner.",
+      "handoff": "Deliver a versioned data/model record, evaluation set, quality breakdown, compute measurements and rules for human intervention.",
+      "charter": {
+        "intake": "Accept the permitted data sources, target hardware, reference labels, quality baseline and allowed tool actions.",
+        "execution": "Register data and model versions. Compare a simple baseline with the candidate on held-out inputs. Bound retries and tool permissions. Exercise manual recovery and measure subgroup results.",
+        "measures": "Track quality by population, cost per completed job, failed handoffs, citation accuracy and duplicate side effects.",
+        "example": "For local captions, evaluate Nigerian English separately, record peak memory on the reference PC and give the editor a way to correct timing."
+      }
+    },
+    "F4": {
+      "id": "F4",
+      "name": "Design, Media & Human Experience",
+      "count": 10,
+      "mandate": "Create interfaces, technical explanations and media that users can operate and verify.",
+      "roles": "Experience lead, art director, technical illustrator, accessibility specialist and media engineer.",
+      "handoff": "Deliver working interfaces or media, before/after evidence, editable source, keyboard behaviour, asset lineage and export specifications.",
+      "charter": {
+        "intake": "Accept the main user task, source assets, identity constraints, target screens, media formats and intended audience.",
+        "execution": "Map the interaction, design the essential states, prototype the riskiest interaction, verify it on target screens and inspect the rendered output against source material.",
+        "measures": "Track critical-task completion, accessible operation, export compatibility and unresolved design defects by severity.",
+        "example": "For a media approval gallery, rehearse load, scroll, select, approve, retry and empty states. Check the exact reviewed asset is the one submitted."
+      }
+    },
+    "F5": {
+      "id": "F5",
+      "name": "Physical Engineering & Field Systems",
+      "count": 9,
+      "mandate": "Translate field needs into testable devices, simulations and service procedures.",
+      "roles": "Systems integrator, electronics and mechanical leads, instrumentation engineer, domain specialist and field service lead.",
+      "handoff": "Deliver drawings or device configuration, calibration records, operating envelope, trial results, service procedures and unresolved limitations.",
+      "charter": {
+        "intake": "Accept the operating environment, duty cycle, hazard assumptions, field measurements and maintenance constraints.",
+        "execution": "Model the expected behaviour, compare the prototype with calibrated measurements, record uncertainty, exercise fault handling and conduct an observed field acceptance run.",
+        "measures": "Track deviation from measured behaviour, power margin, service time, calibration drift and repeat failures.",
+        "example": "For an offline capture appliance, compare battery runtime at peak load with the model and have a second operator perform a recovery from the field guide."
+      }
+    },
+    "F6": {
+      "id": "F6",
+      "name": "Independent Audit Faculty",
+      "count": 24,
+      "mandate": "Give an independent, evidence-based opinion on a precisely defined scope and verify that corrective work holds up.",
+      "roles": "Head of Audit, engagement lead, subject reviewer, evidence custodian and an independent closure reviewer. Route unresolved critical findings to the accountable sponsor.",
+      "handoff": "Issue a scoped opinion, evidence index, severity and ownership register, deadlines and closure decisions. The release owner makes the release decision.",
+      "charter": {
+        "intake": "Define the asset/version, review period, control objective, population, sample basis, engagement owner, reviewer and access to records.",
+        "execution": "Choose applicable audit programmes. Record what was inspected and what was unavailable. Link each finding to a criterion, observation and evidence. Assign remediation and independently retest.",
+        "measures": "Track evidence coverage, overdue high findings, reopened issues, retest success and conflicts of interest. Report these against the defined population.",
+        "example": "For an offline editor, independently check asset integrity, recovery and release records. Keep missing device tests open until the exact version has been exercised."
+      }
+    },
+    "F7": {
+      "id": "F7",
+      "name": "Audio Engineering",
+      "count": 26,
+      "mandate": "Deliver measurable audio production, restoration and mastering.",
+      "roles": "Audio Faculty Supervisor and department coordinators, execution specialists and verification specialists.",
+      "supervisor_title": "Audio Faculty Supervisor",
+      "handoff": "Retain original audio and report level, noise, phase and target-format measurements.",
+      "charter": {
+        "intake": "Capture the original brief, material, constraints, accountable owner and acceptance criteria.",
+        "execution": "Deliver measurable audio production, restoration and mastering.",
+        "measures": "Retain original audio and report level, noise, phase and target-format measurements.",
+        "example": "Repair a noisy dialogue stem and compare an unprocessed reference with the result."
+      }
+    },
+    "F8": {
+      "id": "F8",
+      "name": "Video Engineering",
+      "count": 32,
+      "mandate": "Deliver editable, technically verified video for target displays and distribution.",
+      "roles": "Video Faculty Supervisor and department coordinators, execution specialists and verification specialists.",
+      "supervisor_title": "Video Faculty Supervisor",
+      "handoff": "Retain sources and document timeline, color transforms, resolution, orientation and playback evidence.",
+      "charter": {
+        "intake": "Capture the original brief, material, constraints, accountable owner and acceptance criteria.",
+        "execution": "Deliver editable, technically verified video for target displays and distribution.",
+        "measures": "Retain sources and document timeline, color transforms, resolution, orientation and playback evidence.",
+        "example": "Deliver reviewed portrait and landscape export variants from the same master."
+      }
+    },
+    "F9": {
+      "id": "F9",
+      "name": "Special Duties",
+      "count": 12,
+      "mandate": "Handle authorized exceptional assignments, cross-faculty coordination and corrective work.",
+      "roles": "Special Duties Faculty Supervisor and department coordinators, execution specialists and verification specialists.",
+      "supervisor_title": "Special Duties Faculty Supervisor",
+      "handoff": "Record authorization, scope, role boundaries, stop criteria, recovery and review ownership.",
+      "charter": {
+        "intake": "Capture the original brief, material, constraints, accountable owner and acceptance criteria.",
+        "execution": "Handle authorized exceptional assignments, cross-faculty coordination and corrective work.",
+        "measures": "Record authorization, scope, role boundaries, stop criteria, recovery and review ownership.",
+        "example": "Reconcile an interrupted handover and submit a traceable corrective plan."
+      }
+    },
+    "F10": {
+      "id": "F10",
+      "name": "Building and Construction",
+      "count": 16,
+      "mandate": "Coordinate design and construction planning, field evidence and qualified reviews.",
+      "roles": "Construction Faculty Supervisor and department coordinators, execution specialists and verification specialists.",
+      "supervisor_title": "Construction Faculty Supervisor",
+      "handoff": "Record jurisdiction, site assumptions, approved drawings, inspections and responsible licensed reviewers.",
+      "charter": {
+        "intake": "Capture the original brief, material, constraints, accountable owner and acceptance criteria.",
+        "execution": "Coordinate design and construction planning, field evidence and qualified reviews.",
+        "measures": "Record jurisdiction, site assumptions, approved drawings, inspections and responsible licensed reviewers.",
+        "example": "Resolve a design interface clash and document the responsible reviewer and revised drawings."
+      }
+    },
+    "F11": {
+      "id": "F11",
+      "name": "Electrical and Electronics",
+      "count": 16,
+      "mandate": "Coordinate electrical and electronics analysis, design verification and authorized bench tests.",
+      "roles": "Electrical Faculty Supervisor and department coordinators, execution specialists and verification specialists.",
+      "supervisor_title": "Electrical Faculty Supervisor",
+      "handoff": "Record limits, design assumptions, test fixtures, measurements and qualified reviews.",
+      "charter": {
+        "intake": "Capture the original brief, material, constraints, accountable owner and acceptance criteria.",
+        "execution": "Coordinate electrical and electronics analysis, design verification and authorized bench tests.",
+        "measures": "Record limits, design assumptions, test fixtures, measurements and qualified reviews.",
+        "example": "Verify a circuit proposal in simulation and document its intended bench test and safety limits."
+      }
+    },
+    "F12": {
+      "id": "F12",
+      "name": "Management and Administration",
+      "count": 14,
+      "mandate": "Organize accountable management, administrative records and operational governance.",
+      "roles": "Administration Faculty Supervisor and department coordinators, execution specialists and verification specialists.",
+      "supervisor_title": "Administration Faculty Supervisor",
+      "handoff": "Record delegation, approver, evidence retention and handover expectations.",
+      "charter": {
+        "intake": "Capture the original brief, material, constraints, accountable owner and acceptance criteria.",
+        "execution": "Organize accountable management, administrative records and operational governance.",
+        "measures": "Record delegation, approver, evidence retention and handover expectations.",
+        "example": "Reconcile a programme action log with the approved decision and responsibility register."
+      }
+    }
+  },
+  "departments": {
+    "D01": {
+      "id": "D01",
+      "facility": "F1",
+      "name": "Academic",
+      "origin": "Original blueprint",
+      "mandate": "Scholarly expertise in culture, history, narrative and statistics.",
+      "output": "A reviewed methods or context note with traceable references.",
+      "activation": "A decision needs disciplinary or cultural context.",
+      "trigger": "/embas D01"
+    },
+    "D02": {
+      "id": "D02",
+      "facility": "F4",
+      "name": "EA Experience360 — UX/UI/GUI",
+      "origin": "Original, UX/UI/GUI expanded",
+      "mandate": "User research, interface design, brand identity and visual storytelling.",
+      "output": "A working UX/UI/GUI flow covering success, loading, empty, error and recovery.",
+      "activation": "A user-facing interface or workflow changes.",
+      "trigger": "/eaexperience",
+      "specialist": {
+        "integration": "Expanded existing department",
+        "method": "Define the user’s main task, the information they need at each point and the route back after an error. Map navigation and focus in order. Implement success, pending, empty and failure states on the requested platform.",
+        "acceptance": "Use pointer and keyboard to complete the task at a narrow and wide size. Check state announcements and whether an interrupted action can resume.",
+        "deliverable": "Working task flow, component state sheet, responsive views and an observed usability record."
+      }
+    },
+    "D03": {
+      "id": "D03",
+      "facility": "F2",
+      "name": "Engineering",
+      "origin": "Original blueprint",
+      "mandate": "Frontend, backend, mobile, AI, infrastructure and network development.",
+      "output": "A versioned implementation with public-interface tests.",
+      "activation": "Application behaviour must be implemented or repaired.",
+      "trigger": "/embas D03"
+    },
+    "D04": {
+      "id": "D04",
+      "facility": "F1",
+      "name": "Finance",
+      "origin": "Original blueprint",
+      "mandate": "Accounting, forecasting, investment research and tax planning.",
+      "output": "A reconciled account report with explained variances.",
+      "activation": "Revenue, spend or financial forecasts change.",
+      "trigger": "/embas D04"
+    },
+    "D05": {
+      "id": "D05",
+      "facility": "F4",
+      "name": "Game Development",
+      "origin": "Original blueprint",
+      "mandate": "Game systems, interactive worlds, multiplayer and engine-specific tooling.",
+      "output": "A playable build and test results on target hardware.",
+      "activation": "Interactive game behaviour or engine tooling is needed.",
+      "trigger": "/embas D05"
+    },
+    "D06": {
+      "id": "D06",
+      "facility": "F5",
+      "name": "GIS",
+      "origin": "Original blueprint",
+      "mandate": "Geographic information systems, map production and spatial data analysis.",
+      "output": "A map layer and a coordinate-system and accuracy note.",
+      "activation": "Location or spatial data is central to the task.",
+      "trigger": "/embas D06"
+    },
+    "D07": {
+      "id": "D07",
+      "facility": "F5",
+      "name": "Healthcare",
+      "origin": "Original blueprint",
+      "mandate": "Clinical evidence review, health systems and healthcare innovation.",
+      "output": "An evidence brief with an accountable domain reviewer.",
+      "activation": "A health-sector claim or workflow enters scope.",
+      "trigger": "/embas D07"
+    },
+    "D08": {
+      "id": "D08",
+      "facility": "F1",
+      "name": "Marketing",
+      "origin": "Original blueprint",
+      "mandate": "Content, audience development, brand communication and growth experiments.",
+      "output": "A campaign brief, approved content and measurement plan.",
+      "activation": "A product needs an audience and message.",
+      "trigger": "/embas D08"
+    },
+    "D09": {
+      "id": "D09",
+      "facility": "F1",
+      "name": "Paid Media",
+      "origin": "Original blueprint",
+      "mandate": "Advertising budgets, placements, campaign measurement and optimisation.",
+      "output": "A spend plan reconciled to placements and outcomes.",
+      "activation": "A campaign buys placements or allocates spend.",
+      "trigger": "/embas D09"
+    },
+    "D10": {
+      "id": "D10",
+      "facility": "F1",
+      "name": "Product",
+      "origin": "Original blueprint",
+      "mandate": "Customer needs, product priorities and roadmap decisions.",
+      "output": "A prioritised product brief with acceptance criteria.",
+      "activation": "A customer outcome or roadmap decision changes.",
+      "trigger": "/embas D10"
+    },
+    "D11": {
+      "id": "D11",
+      "facility": "F1",
+      "name": "Project Management",
+      "origin": "Original blueprint",
+      "mandate": "Delivery schedules, dependencies, risks and coordination.",
+      "output": "A schedule with dependencies, owners and recorded risks.",
+      "activation": "Several deliverables share resources or dates.",
+      "trigger": "/embas D11"
+    },
+    "D12": {
+      "id": "D12",
+      "facility": "F1",
+      "name": "Research",
+      "origin": "Original blueprint",
+      "mandate": "Discovery, evaluation and synthesis of existing evidence.",
+      "output": "A sourced evidence synthesis with unresolved questions.",
+      "activation": "A decision relies on evidence from several sources.",
+      "trigger": "/embas D12"
+    },
+    "D13": {
+      "id": "D13",
+      "facility": "F1",
+      "name": "Sales",
+      "origin": "Original blueprint",
+      "mandate": "Prospecting, discovery, proposals, technical sales and account development.",
+      "output": "A qualified opportunity record and a customer-specific offer.",
+      "activation": "A customer needs a technical or commercial proposal.",
+      "trigger": "/embas D13"
+    },
+    "D14": {
+      "id": "D14",
+      "facility": "F2",
+      "name": "Security",
+      "origin": "Original blueprint",
+      "mandate": "Defensive security architecture, threat monitoring and incident response.",
+      "output": "A reviewed defensive configuration and verified fixes.",
+      "activation": "An access boundary or defensive configuration changes.",
+      "trigger": "/embas D14"
+    },
+    "D15": {
+      "id": "D15",
+      "facility": "F4",
+      "name": "Spatial Computing",
+      "origin": "Original blueprint",
+      "mandate": "Augmented and virtual reality, 3D interfaces and immersive interaction.",
+      "output": "A tested immersive interaction on the target device.",
+      "activation": "A product requires XR interaction.",
+      "trigger": "/embas D15"
+    },
+    "D16": {
+      "id": "D16",
+      "facility": "F3",
+      "name": "Specialized",
+      "origin": "Original blueprint",
+      "mandate": "Cross-functional expertise including agent coordination and developer tooling.",
+      "output": "A cross-disciplinary work product assigned to a named specialist.",
+      "activation": "A task spans disciplines with no single specialist owner.",
+      "trigger": "/embas D16"
+    },
+    "D17": {
+      "id": "D17",
+      "facility": "F2",
+      "name": "Support",
+      "origin": "Original blueprint",
+      "mandate": "User assistance, operational support and internal business services.",
+      "output": "A reproducible support case and verified resolution.",
+      "activation": "An operator or customer reports a fault.",
+      "trigger": "/embas D17"
+    },
+    "D18": {
+      "id": "D18",
+      "facility": "F2",
+      "name": "Testing",
+      "origin": "Original blueprint",
+      "mandate": "Software quality, performance testing and release evidence.",
+      "output": "A versioned acceptance report tied to the customer requirement.",
+      "activation": "A requirement or release candidate needs independent test evidence.",
+      "trigger": "/embas D18"
+    },
+    "D19": {
+      "id": "D19",
+      "facility": "F2",
+      "name": "Systems Architecture & Requirements",
+      "origin": "Original blueprint",
+      "mandate": "Translate product needs into system boundaries, interface contracts and measurable requirements.",
+      "output": "A requirements-to-test matrix and a decision log.",
+      "activation": "When a change crosses two systems or has conflicting constraints.",
+      "trigger": "/embas D19"
+    },
+    "D20": {
+      "id": "D20",
+      "facility": "F1",
+      "name": "Portfolio Strategy & Investment",
+      "origin": "Original blueprint",
+      "mandate": "Choose which initiatives receive people, compute and funding.",
+      "output": "A ranked portfolio with investment limits and stop criteria.",
+      "activation": "When products compete for the same budget or specialists.",
+      "trigger": "/embas D20"
+    },
+    "D21": {
+      "id": "D21",
+      "facility": "F1",
+      "name": "Legal, IP & Licensing",
+      "origin": "Original blueprint",
+      "mandate": "Review code, models, fonts, datasets and media rights for intended uses.",
+      "output": "A release-specific licence register and third-party notices.",
+      "activation": "Before redistributing a third-party asset or offering commercial terms.",
+      "trigger": "/embas D21"
+    },
+    "D22": {
+      "id": "D22",
+      "facility": "F3",
+      "name": "AI Governance & Human Oversight",
+      "origin": "Original blueprint",
+      "mandate": "Define where agents may act, what requires approval and who can override a decision.",
+      "output": "An action-permission matrix and tested human escalation path.",
+      "activation": "When an agent can affect users, money, data or an external system.",
+      "trigger": "/embas D22"
+    },
+    "D23": {
+      "id": "D23",
+      "facility": "F1",
+      "name": "People, Skills & Technical Training",
+      "origin": "Original blueprint",
+      "mandate": "Recruit, train and assess the people who operate and supervise engineering work.",
+      "output": "A skills matrix, documented handover and observed recovery drill.",
+      "activation": "When a capability depends on one person or moves into operational use.",
+      "trigger": "/embas D23"
+    },
+    "D24": {
+      "id": "D24",
+      "facility": "F3",
+      "name": "Agent Orchestration & Workflow Engineering",
+      "origin": "Original blueprint",
+      "mandate": "Coordinate agents through durable jobs, dependency tracking and bounded retries.",
+      "output": "A versioned workflow that can resume work without executing a completed action twice.",
+      "activation": "When a task spans agents, tools or interrupted sessions.",
+      "trigger": "/embas D24"
+    },
+    "D25": {
+      "id": "D25",
+      "facility": "F3",
+      "name": "Model Engineering & Inference",
+      "origin": "Original blueprint",
+      "mandate": "Select, optimise and serve models across CPU, GPU and offline devices.",
+      "output": "A deployable model bundle with measured quality, memory use and latency.",
+      "activation": "When a model must fit target hardware or meet a response-time limit.",
+      "trigger": "/embas D25"
+    },
+    "D26": {
+      "id": "D26",
+      "facility": "F3",
+      "name": "Data Engineering & Governance",
+      "origin": "Original blueprint",
+      "mandate": "Build versioned datasets with schemas, ownership, lineage and quality checks.",
+      "output": "A data contract and quality report tied to a dataset version.",
+      "activation": "When several teams consume the same source or a dataset changes.",
+      "trigger": "/embas D26"
+    },
+    "D27": {
+      "id": "D27",
+      "facility": "F3",
+      "name": "Knowledge Engineering & Retrieval",
+      "origin": "Original blueprint",
+      "mandate": "Index approved material, retrieve relevant passages and retire stale sources.",
+      "output": "A versioned source index with citation accuracy and retrieval tests.",
+      "activation": "When agents must answer from a changing collection of owned documents.",
+      "trigger": "/embas D27"
+    },
+    "D28": {
+      "id": "D28",
+      "facility": "F3",
+      "name": "AI Evaluation & Model Assurance",
+      "origin": "Original blueprint",
+      "mandate": "Evaluate task quality on held-out examples and study failures across user groups.",
+      "output": "A model comparison by task, device and language with explicit pass criteria.",
+      "activation": "Before changing a model, prompt, retrieval system or decision threshold.",
+      "trigger": "/embas D28"
+    },
+    "D29": {
+      "id": "D29",
+      "facility": "F3",
+      "name": "Operations Research & Optimisation",
+      "origin": "Original blueprint",
+      "mandate": "Allocate scarce people, time and compute under competing constraints.",
+      "output": "A scheduler or allocation plan benchmarked against a simple baseline.",
+      "activation": "When queues, deadlines or compute bottlenecks limit throughput.",
+      "trigger": "/embas D29"
+    },
+    "D30": {
+      "id": "D30",
+      "facility": "F2",
+      "name": "Developer Platform & Build Systems",
+      "origin": "Original blueprint",
+      "mandate": "Provide repeatable build environments, dependency caches and development tooling.",
+      "output": "A reproducible build from a clean machine and pinned inputs.",
+      "activation": "When several products share build infrastructure or require offline installs.",
+      "trigger": "/embas D30"
+    },
+    "D31": {
+      "id": "D31",
+      "facility": "F2",
+      "name": "Systems Integration & Interoperability",
+      "origin": "Original blueprint",
+      "mandate": "Own adapters, versioned interfaces and compatibility between products and tools.",
+      "output": "A compatibility matrix and automated contract tests.",
+      "activation": "When two independently changing systems exchange jobs or assets.",
+      "trigger": "/embas D31"
+    },
+    "D32": {
+      "id": "D32",
+      "facility": "F2",
+      "name": "Site Reliability & Observability",
+      "origin": "Original blueprint",
+      "mandate": "Define service targets, trace failed jobs and coordinate response to incidents.",
+      "output": "A job-success dashboard, alert rules and incident playbook.",
+      "activation": "When users depend on steady availability or on-time completion.",
+      "trigger": "/embas D32"
+    },
+    "D33": {
+      "id": "D33",
+      "facility": "F2",
+      "name": "Release Engineering & Configuration Management",
+      "origin": "Original blueprint",
+      "mandate": "Control what ships to each platform and how to roll back a failed release.",
+      "output": "A signed release manifest, staged rollout and rollback rehearsal.",
+      "activation": "Before distributing software, models or configuration externally.",
+      "trigger": "/embas D33"
+    },
+    "D34": {
+      "id": "D34",
+      "facility": "F2",
+      "name": "Privacy & Identity Engineering",
+      "origin": "Original blueprint",
+      "mandate": "Implement purpose-based data access, retention and scoped identities for people and agents.",
+      "output": "An access map, deletion test and least-privilege verification.",
+      "activation": "When personal data or delegated credentials enter a workflow.",
+      "trigger": "/embas D34"
+    },
+    "D35": {
+      "id": "D35",
+      "facility": "F2",
+      "name": "Resilience & Disaster Recovery",
+      "origin": "Original blueprint",
+      "mandate": "Restore data and service after corruption, disk loss or interrupted writes.",
+      "output": "A recovery drill with measured recovery time and data loss.",
+      "activation": "When an interrupted operation or lost device could destroy user work.",
+      "trigger": "/embas D35"
+    },
+    "D36": {
+      "id": "D36",
+      "facility": "F5",
+      "name": "Embedded Systems & Edge Computing",
+      "origin": "Original blueprint",
+      "mandate": "Build firmware and local runtimes for devices with limited power, memory or connectivity.",
+      "output": "A device image with measured boot time, memory use and offline behaviour.",
+      "activation": "When software runs on appliances, controllers or field devices.",
+      "trigger": "/embas D36"
+    },
+    "D37": {
+      "id": "D37",
+      "facility": "F5",
+      "name": "Electronics & Instrumentation",
+      "origin": "Original blueprint",
+      "mandate": "Design sensing, signal acquisition, circuit interfaces and calibration routines.",
+      "output": "A tested prototype and calibration report against a reference instrument.",
+      "activation": "When a product measures or interacts with a physical signal.",
+      "trigger": "/embas D37"
+    },
+    "D38": {
+      "id": "D38",
+      "facility": "F5",
+      "name": "Power & Energy Systems",
+      "origin": "Original blueprint",
+      "mandate": "Size and verify energy storage, conversion, distribution and backup runtime.",
+      "output": "A measured power budget, load profile and backup-runtime report.",
+      "activation": "When peak load, battery life or interrupted power affects the product.",
+      "trigger": "/embas D38"
+    },
+    "D39": {
+      "id": "D39",
+      "facility": "F5",
+      "name": "Robotics, Controls & Mechatronics",
+      "origin": "Original blueprint",
+      "mandate": "Integrate sensing, feedback and motion for physical automation.",
+      "output": "A control specification and hardware-in-the-loop test report.",
+      "activation": "When physical motion or feedback control is part of the product.",
+      "trigger": "/embas D39"
+    },
+    "D40": {
+      "id": "D40",
+      "facility": "F5",
+      "name": "Mechanical Design & Manufacturing",
+      "origin": "Original blueprint",
+      "mandate": "Engineer enclosures, thermal paths, tolerances, assembly and repair access.",
+      "output": "Manufacturing drawings, a bill of materials and a verified first article.",
+      "activation": "When a virtual design must become a repeatable physical product.",
+      "trigger": "/embas D40"
+    },
+    "D41": {
+      "id": "D41",
+      "facility": "F5",
+      "name": "Simulation & Digital Twins",
+      "origin": "Original blueprint",
+      "mandate": "Model a device or process and validate predictions against field measurements.",
+      "output": "A calibrated model with its error range and limits of use.",
+      "activation": "When field trials are costly or a proposed change can be simulated first.",
+      "trigger": "/embas D41"
+    },
+    "D42": {
+      "id": "D42",
+      "facility": "F4",
+      "name": "Audio, Video & Codec Engineering",
+      "origin": "Original blueprint",
+      "mandate": "Own decoding, encoding, synchronisation, captions, rendering and export compatibility.",
+      "output": "A playable export on each target device with measured audio-video timing.",
+      "activation": "When a product ingests, edits, streams or exports media.",
+      "trigger": "/embas D42"
+    },
+    "D43": {
+      "id": "D43",
+      "facility": "F3",
+      "name": "Computer Vision & Speech Technology",
+      "origin": "Original blueprint",
+      "mandate": "Detect scenes, recognise speech and align captions on real user material.",
+      "output": "A timestamped scene and speech index evaluated on representative recordings.",
+      "activation": "When decisions depend on spoken words, images or movement.",
+      "trigger": "/embas D43"
+    },
+    "D44": {
+      "id": "D44",
+      "facility": "F4",
+      "name": "Accessibility & Human Factors",
+      "origin": "Original blueprint",
+      "mandate": "Test whether people can complete essential tasks with diverse abilities, devices and conditions.",
+      "output": "A task-based accessibility report with keyboard and assistive-technology results.",
+      "activation": "When releasing user-facing interfaces or operating controls.",
+      "trigger": "/embas D44"
+    },
+    "D45": {
+      "id": "D45",
+      "facility": "F4",
+      "name": "Localisation & Language Technology",
+      "origin": "Original blueprint",
+      "mandate": "Adapt language, terminology and interfaces to regional use, including Nigerian English and Igbo where relevant.",
+      "output": "A reviewed glossary and locale-specific acceptance set.",
+      "activation": "When a new language, accent or regional workflow enters the product.",
+      "trigger": "/embas D45"
+    },
+    "D46": {
+      "id": "D46",
+      "facility": "F4",
+      "name": "Digital Asset Engineering & Provenance",
+      "origin": "Original blueprint",
+      "mandate": "Track originals, derivatives, rights metadata, transformations and approval history.",
+      "output": "A verifiable source-to-export record and immutable original identifier.",
+      "activation": "When media is transformed, reused, reviewed or published.",
+      "trigger": "/embas D46"
+    },
+    "D47": {
+      "id": "D47",
+      "facility": "F1",
+      "name": "Procurement & Supplier Quality",
+      "origin": "Original blueprint",
+      "mandate": "Qualify external components, model suppliers, vendors and replacements.",
+      "output": "A supplier scorecard and tested alternative for critical dependencies.",
+      "activation": "When product delivery depends on a third party or a scarce component.",
+      "trigger": "/embas D47"
+    },
+    "D48": {
+      "id": "D48",
+      "facility": "F6",
+      "name": "Systems Safety & Independent Assurance",
+      "origin": "Original, moved to Audit",
+      "mandate": "Review system hazards and test the evidence for safe operation independently of the builder.",
+      "output": "A hazard register, verification evidence and an accountable sign-off.",
+      "activation": "When failures could cause material harm or a field deployment needs assurance.",
+      "trigger": "/embas D48",
+      "audit": {
+        "population": "Hazards and operating limits for the candidate device or system",
+        "procedure": "Sample the highest-consequence scenarios and compare the recorded mitigation with verified test results.",
+        "evidence": "Hazard log, traceable test results and residual-risk owner",
+        "timing": "New hazard or material change to the operating envelope"
+      }
+    },
+    "D49": {
+      "id": "D49",
+      "facility": "F5",
+      "name": "Field Engineering & Service Operations",
+      "origin": "Original blueprint",
+      "mandate": "Install, diagnose and maintain deployed products under real operating conditions.",
+      "output": "A field acceptance report, service procedure and fault feedback record.",
+      "activation": "When products leave the lab or require on-site maintenance.",
+      "trigger": "/embas D49"
+    },
+    "D50": {
+      "id": "D50",
+      "facility": "F1",
+      "name": "Technology Economics & Capacity Planning",
+      "origin": "Original blueprint",
+      "mandate": "Measure cost per completed job and forecast compute, storage and staffing needs.",
+      "output": "A load-tested capacity plan showing unit cost at several demand levels.",
+      "activation": "When growth or a model change alters the cost of delivering a product.",
+      "trigger": "/embas D50"
+    },
+    "D51": {
+      "id": "D51",
+      "facility": "F4",
+      "name": "EA SignatureCraft",
+      "origin": "New named specialist",
+      "mandate": "Develop an original visual direction for a new page from audience, brand and content.",
+      "output": "A selected art direction and a responsive page with real content and a working primary action.",
+      "activation": "A new website, page or an explicitly requested visual redesign.",
+      "trigger": "/easignature",
+      "specialist": {
+        "integration": "New design department",
+        "method": "Start a new page with real subject matter, primary action and brand constraints. Choose a compositional direction, type hierarchy and image treatment that fit that particular brief. Build the core page before adding secondary sections.",
+        "acceptance": "Check the intended action end to end at phone and desktop sizes. Inspect the first screen at both sizes and remove visual details that compete with the product.",
+        "deliverable": "A coherent visual direction, a working page and saved desktop/mobile views."
+      }
+    },
+    "D52": {
+      "id": "D52",
+      "facility": "F4",
+      "name": "EA SystemAnatomix",
+      "origin": "New named specialist",
+      "mandate": "Explain a mechanism or complex system through a technically faithful interactive illustration.",
+      "output": "A labelled cutaway or isometric diagram, keyboard-accessible controls, component descriptions and a static fallback.",
+      "activation": "An audience needs to understand how a mechanism or system works.",
+      "trigger": "/eaanatomix",
+      "specialist": {
+        "integration": "New illustration department",
+        "method": "List the physical or logical parts, their connections and the action to explain. Verify the proposed mechanism against the supplied source. Draw the whole system, then the cutaway or exploded view. Give each selected part a description, focus state and return path.",
+        "acceptance": "Operate controls by keyboard. Check labels against the source, state changes against the mechanism, and a static or reduced-motion view for readers who cannot use animation.",
+        "deliverable": "An interactive technical illustration, a component key and an accessible static alternative."
+      }
+    },
+    "D53": {
+      "id": "D53",
+      "facility": "F4",
+      "name": "EA PrecisionCraft",
+      "origin": "New named specialist",
+      "mandate": "Inspect and refine an existing interface across hierarchy, spacing, state clarity, responsiveness and typography.",
+      "output": "A prioritised critique and comparable before/after views of the improved interaction.",
+      "activation": "An existing interface needs critique or polish.",
+      "trigger": "/eaprecision",
+      "specialist": {
+        "integration": "New interface review department",
+        "method": "Capture the existing task at the target screen sizes. Find and rank problems in visual hierarchy, typography, spacing, wording, focus, responsiveness and error recovery. Change the highest-impact issues while preserving required behaviour.",
+        "acceptance": "Repeat the same actions with the same content and viewport. Compare the before/after evidence and record unresolved limitations.",
+        "deliverable": "A prioritised critique, a corrected interface and matched comparison views."
+      }
+    },
+    "D54": {
+      "id": "D54",
+      "facility": "F2",
+      "name": "EA LeanForge",
+      "origin": "New named specialist",
+      "mandate": "Select the smallest maintainable change by inspecting existing behaviour and reusable code first.",
+      "output": "A minimal patch, a user-visible regression check and a short explanation of the complexity avoided.",
+      "activation": "A bug fix, refactor or feature appears to create avoidable complexity.",
+      "trigger": "/ealeanforge",
+      "specialist": {
+        "integration": "New software simplification department",
+        "method": "Describe the smallest observable outcome. Look for a built-in option or existing code path. Compare reuse, a local patch and a new abstraction on maintenance cost and compatibility. Implement the simplest option that covers actual requirements.",
+        "acceptance": "Exercise the public entry point and reproduce the previously failing condition. Check legacy data, retries and partial failure when relevant.",
+        "deliverable": "The working change, a regression check and the reason any remaining complexity is necessary."
+      }
+    },
+    "D55": {
+      "id": "D55",
+      "facility": "F2",
+      "name": "EA CodeMastery",
+      "origin": "New named specialist",
+      "mandate": "Turn requirements into testable behaviours, diagnose faults and improve code through reviewed increments.",
+      "output": "A behaviour specification, regression evidence, a reviewed implementation and concise design decisions.",
+      "activation": "A change needs specification, diagnosis, test-driven development or code review.",
+      "trigger": "/eacodemastery",
+      "specialist": {
+        "integration": "New engineering practice department",
+        "method": "Use the appropriate upstream practice for diagnosis, test-driven development, domain language or review. Turn the agreed requirement into an observable public behaviour. Reproduce a reported problem, test a thin slice, implement, then review interfaces and compatibility.",
+        "acceptance": "Show the failing case and passing result where practical. Test the feature through its public interface, and record any residual uncertainty or migration impact.",
+        "deliverable": "A short behavioural specification, focused implementation, tests and a review decision."
+      }
+    },
+    "D56": {
+      "id": "D56",
+      "facility": "F6",
+      "name": "EA SentinelAudit",
+      "origin": "New audit department",
+      "mandate": "Review control design and available logs, verify remediation by configuration comparison and benign regression tests.",
+      "output": "Redacted control evidence, affected version and fix verification",
+      "activation": "Sensitive boundary change or release of a new service",
+      "trigger": "/easentinel",
+      "audit": {
+        "population": "Code changes, configurations, access boundaries and defensive controls in scope",
+        "procedure": "Review control design and available logs, verify remediation by configuration comparison and benign regression tests.",
+        "evidence": "Redacted control evidence, affected version and fix verification",
+        "timing": "Sensitive boundary change or release of a new service"
+      },
+      "specialist": {
+        "integration": "New independent audit department",
+        "method": "Fix the review scope and identify the builder and independent reviewer. Inspect provided code, permissions, dependencies, configuration and logs. Compare the evidence with documented defensive control objectives. Name the affected version and give a repair recommendation.",
+        "acceptance": "Verify corrections with configuration, code review or benign regression evidence. Record unavailable evidence and open exceptions for the appropriate decision owner.",
+        "deliverable": "An independent control report, evidence references, remediation owners and retest status."
+      }
+    },
+    "D57": {
+      "id": "D57",
+      "facility": "F6",
+      "name": "Identity & Access Audit",
+      "origin": "New audit department",
+      "mandate": "Sample approvals, removals and denied operations against the current entitlement policy.",
+      "output": "Role matrix, access review and redacted denial evidence",
+      "activation": "Role redesign, departure or access review cycle",
+      "trigger": "/embas D57",
+      "audit": {
+        "population": "Staff, service and agent identities with elevated access",
+        "procedure": "Sample approvals, removals and denied operations against the current entitlement policy.",
+        "evidence": "Role matrix, access review and redacted denial evidence",
+        "timing": "Role redesign, departure or access review cycle"
+      }
+    },
+    "D58": {
+      "id": "D58",
+      "facility": "F6",
+      "name": "Privacy & Retention Audit",
+      "origin": "New audit department",
+      "mandate": "Trace selected records through collection, access, retention and documented deletion.",
+      "output": "Data map, retention schedule and deletion receipts",
+      "activation": "New personal-data flow or retention change",
+      "trigger": "/embas D58",
+      "audit": {
+        "population": "Personal records, copies, retention periods and deletion jobs",
+        "procedure": "Trace selected records through collection, access, retention and documented deletion.",
+        "evidence": "Data map, retention schedule and deletion receipts",
+        "timing": "New personal-data flow or retention change"
+      }
+    },
+    "D59": {
+      "id": "D59",
+      "facility": "F6",
+      "name": "AI Model Quality & Fairness Audit",
+      "origin": "New audit department",
+      "mandate": "Check split integrity and compare quality and error severity across groups and versions.",
+      "output": "Dataset version, independent evaluation and limitations",
+      "activation": "Model, prompt or language change",
+      "trigger": "/embas D59",
+      "audit": {
+        "population": "Held-out samples, task labels and relevant user groups",
+        "procedure": "Check split integrity and compare quality and error severity across groups and versions.",
+        "evidence": "Dataset version, independent evaluation and limitations",
+        "timing": "Model, prompt or language change"
+      }
+    },
+    "D60": {
+      "id": "D60",
+      "facility": "F6",
+      "name": "Agent Authority & Automation Audit",
+      "origin": "New audit department",
+      "mandate": "Trace representative jobs through approval, timeout and replay. Verify each permitted action has a recorded owner.",
+      "output": "Job traces, approval IDs and duplicate-action checks",
+      "activation": "Workflow permission, tool or retry-policy change",
+      "trigger": "/embas D60",
+      "audit": {
+        "population": "Automated decisions, tool permissions, retries and human approval gates",
+        "procedure": "Trace representative jobs through approval, timeout and replay. Verify each permitted action has a recorded owner.",
+        "evidence": "Job traces, approval IDs and duplicate-action checks",
+        "timing": "Workflow permission, tool or retry-policy change"
+      }
+    },
+    "D61": {
+      "id": "D61",
+      "facility": "F6",
+      "name": "Data Quality & Lineage Audit",
+      "origin": "New audit department",
+      "mandate": "Trace a sample backwards to the original and reconcile rejected, changed and accepted counts.",
+      "output": "Lineage map, reconciliation counts and exception log",
+      "activation": "Schema migration or new data source",
+      "trigger": "/embas D61",
+      "audit": {
+        "population": "Incoming records, transformations, derived tables and consumers",
+        "procedure": "Trace a sample backwards to the original and reconcile rejected, changed and accepted counts.",
+        "evidence": "Lineage map, reconciliation counts and exception log",
+        "timing": "Schema migration or new data source"
+      }
+    },
+    "D62": {
+      "id": "D62",
+      "facility": "F6",
+      "name": "Software Architecture & Code Quality Audit",
+      "origin": "New audit department",
+      "mandate": "Compare the implementation with its requirement and decision record, then inspect regression evidence through the public interface.",
+      "output": "Decision record, reviewed change and test evidence",
+      "activation": "Architectural change or recurring software defects",
+      "trigger": "/embas D62",
+      "audit": {
+        "population": "Changed interfaces, dependencies and behaviour-critical modules",
+        "procedure": "Compare the implementation with its requirement and decision record, then inspect regression evidence through the public interface.",
+        "evidence": "Decision record, reviewed change and test evidence",
+        "timing": "Architectural change or recurring software defects"
+      }
+    },
+    "D63": {
+      "id": "D63",
+      "facility": "F6",
+      "name": "Dependencies & Software Supply Chain Audit",
+      "origin": "New audit department",
+      "mandate": "Reconcile the release inventory with declared sources, integrity records and the approved maintenance policy.",
+      "output": "Component inventory, source hashes and exception records",
+      "activation": "New or replaced third-party dependency",
+      "trigger": "/embas D63",
+      "audit": {
+        "population": "Third-party packages, models, build inputs and locked versions",
+        "procedure": "Reconcile the release inventory with declared sources, integrity records and the approved maintenance policy.",
+        "evidence": "Component inventory, source hashes and exception records",
+        "timing": "New or replaced third-party dependency"
+      }
+    },
+    "D64": {
+      "id": "D64",
+      "facility": "F6",
+      "name": "Build & Release Integrity Audit",
+      "origin": "New audit department",
+      "mandate": "Reconcile the shipped artifact with the approved version and inspect a clean rebuild and rollback rehearsal.",
+      "output": "Build manifest, hash records and rollback evidence",
+      "activation": "Installer, model bundle or distribution update",
+      "trigger": "/embas D64",
+      "audit": {
+        "population": "Build inputs, approved versions, deployment targets and rollback package",
+        "procedure": "Reconcile the shipped artifact with the approved version and inspect a clean rebuild and rollback rehearsal.",
+        "evidence": "Build manifest, hash records and rollback evidence",
+        "timing": "Installer, model bundle or distribution update"
+      }
+    },
+    "D65": {
+      "id": "D65",
+      "facility": "F6",
+      "name": "Reliability & Incident Management Audit",
+      "origin": "New audit department",
+      "mandate": "Sample failures, trace detection to resolution and verify a corrective action against recurrence.",
+      "output": "Incident timeline, alert evidence and recurrence review",
+      "activation": "Repeated outage or service-target breach",
+      "trigger": "/embas D65",
+      "audit": {
+        "population": "Service targets, alerts, incidents and post-incident commitments",
+        "procedure": "Sample failures, trace detection to resolution and verify a corrective action against recurrence.",
+        "evidence": "Incident timeline, alert evidence and recurrence review",
+        "timing": "Repeated outage or service-target breach"
+      }
+    },
+    "D66": {
+      "id": "D66",
+      "facility": "F6",
+      "name": "Backup & Disaster Recovery Audit",
+      "origin": "New audit department",
+      "mandate": "Witness restoration of an isolated copy and compare measured downtime and data loss with agreed targets.",
+      "output": "Restore log, integrity checks and measured recovery results",
+      "activation": "Storage migration, recovery-policy change or scheduled drill",
+      "trigger": "/embas D66",
+      "audit": {
+        "population": "Backups, dependencies, restore drills and user recovery promises",
+        "procedure": "Witness restoration of an isolated copy and compare measured downtime and data loss with agreed targets.",
+        "evidence": "Restore log, integrity checks and measured recovery results",
+        "timing": "Storage migration, recovery-policy change or scheduled drill"
+      }
+    },
+    "D67": {
+      "id": "D67",
+      "facility": "F6",
+      "name": "UX, Accessibility & Human Factors Audit",
+      "origin": "New audit department",
+      "mandate": "Have an independent reviewer complete the agreed tasks using the specified input modes and target screens.",
+      "output": "Observed task record, focus order, defect evidence and retest",
+      "activation": "New critical journey or interface redesign",
+      "trigger": "/embas D67",
+      "audit": {
+        "population": "Core journeys, keyboard paths, error states and assistive-technology results",
+        "procedure": "Have an independent reviewer complete the agreed tasks using the specified input modes and target screens.",
+        "evidence": "Observed task record, focus order, defect evidence and retest",
+        "timing": "New critical journey or interface redesign"
+      }
+    },
+    "D68": {
+      "id": "D68",
+      "facility": "F6",
+      "name": "Brand, Editorial & Localisation Audit",
+      "origin": "New audit department",
+      "mandate": "Sample screens or assets across locales and compare names, meaning, spelling and identity against the approved source.",
+      "output": "Source comparison, locale review and sign-off record",
+      "activation": "Brand change, campaign or additional locale",
+      "trigger": "/embas D68",
+      "audit": {
+        "population": "Public copy, translated strings, locale behaviour and approved identity rules",
+        "procedure": "Sample screens or assets across locales and compare names, meaning, spelling and identity against the approved source.",
+        "evidence": "Source comparison, locale review and sign-off record",
+        "timing": "Brand change, campaign or additional locale"
+      }
+    },
+    "D69": {
+      "id": "D69",
+      "facility": "F6",
+      "name": "Media Integrity & Asset Rights Audit",
+      "origin": "New audit department",
+      "mandate": "Trace an export to the reviewed original. Compare hashes and verify the recorded rights cover the intended use.",
+      "output": "Source-to-export chain, rights record and approval reference",
+      "activation": "Published media, regenerated derivatives or rights expiry",
+      "trigger": "/embas D69",
+      "audit": {
+        "population": "Originals, derivatives, render history, approvals and usage rights",
+        "procedure": "Trace an export to the reviewed original. Compare hashes and verify the recorded rights cover the intended use.",
+        "evidence": "Source-to-export chain, rights record and approval reference",
+        "timing": "Published media, regenerated derivatives or rights expiry"
+      }
+    },
+    "D70": {
+      "id": "D70",
+      "facility": "F6",
+      "name": "Financial Controls & Revenue Audit",
+      "origin": "New audit department",
+      "mandate": "Trace a risk-based sample end to end, reconcile totals and inspect authorisation differences.",
+      "output": "Reconciliation sheet, exception values and independent review",
+      "activation": "Month-end close, payment-system change or unexplained variance",
+      "trigger": "/embas D70",
+      "audit": {
+        "population": "Selected receipts, invoices, settlements, refunds and accounting entries",
+        "procedure": "Trace a risk-based sample end to end, reconcile totals and inspect authorisation differences.",
+        "evidence": "Reconciliation sheet, exception values and independent review",
+        "timing": "Month-end close, payment-system change or unexplained variance"
+      }
+    },
+    "D71": {
+      "id": "D71",
+      "facility": "F6",
+      "name": "Procurement & Vendor Assurance Audit",
+      "origin": "New audit department",
+      "mandate": "Trace selected purchase decisions to requirements and verify incoming quality or alternative-supplier evidence.",
+      "output": "Bid evaluation, acceptance records and vendor exceptions",
+      "activation": "Critical supplier change or repeated delivery failures",
+      "trigger": "/embas D71",
+      "audit": {
+        "population": "Critical purchases, vendor selection, quality claims and replacements",
+        "procedure": "Trace selected purchase decisions to requirements and verify incoming quality or alternative-supplier evidence.",
+        "evidence": "Bid evaluation, acceptance records and vendor exceptions",
+        "timing": "Critical supplier change or repeated delivery failures"
+      }
+    },
+    "D72": {
+      "id": "D72",
+      "facility": "F6",
+      "name": "Portfolio & Delivery Governance Audit",
+      "origin": "New audit department",
+      "mandate": "Compare approvals with actual spend and delivery. Trace exceptions to a named decision maker.",
+      "output": "Baseline, change log, variance analysis and decision trail",
+      "activation": "Investment review or milestone overrun",
+      "trigger": "/embas D72",
+      "audit": {
+        "population": "Funded projects, milestones, benefits and scope changes",
+        "procedure": "Compare approvals with actual spend and delivery. Trace exceptions to a named decision maker.",
+        "evidence": "Baseline, change log, variance analysis and decision trail",
+        "timing": "Investment review or milestone overrun"
+      }
+    },
+    "D73": {
+      "id": "D73",
+      "facility": "F6",
+      "name": "Legal, IP & Contract Compliance Audit",
+      "origin": "New audit department",
+      "mandate": "Reconcile selected obligations with delivered uses, ownership evidence and release notices. Route disputed interpretation to qualified counsel.",
+      "output": "Obligation register, evidence of fulfilment and unresolved issues",
+      "activation": "Contract change or commercial redistribution",
+      "trigger": "/embas D73",
+      "audit": {
+        "population": "Contracts, licences, notices and usage obligations",
+        "procedure": "Reconcile selected obligations with delivered uses, ownership evidence and release notices. Route disputed interpretation to qualified counsel.",
+        "evidence": "Obligation register, evidence of fulfilment and unresolved issues",
+        "timing": "Contract change or commercial redistribution"
+      }
+    },
+    "D74": {
+      "id": "D74",
+      "facility": "F6",
+      "name": "Hardware, Calibration & Manufacturing Audit",
+      "origin": "New audit department",
+      "mandate": "Trace selected units to drawings and calibration status. Compare measured tolerances with acceptance limits.",
+      "output": "Serial records, calibration report and first-article evidence",
+      "activation": "New revision, production batch or calibration expiry",
+      "trigger": "/embas D74",
+      "audit": {
+        "population": "Hardware revisions, measurements, assemblies and critical instruments",
+        "procedure": "Trace selected units to drawings and calibration status. Compare measured tolerances with acceptance limits.",
+        "evidence": "Serial records, calibration report and first-article evidence",
+        "timing": "New revision, production batch or calibration expiry"
+      }
+    },
+    "D75": {
+      "id": "D75",
+      "facility": "F6",
+      "name": "Energy, Environment & Field Readiness Audit",
+      "origin": "New audit department",
+      "mandate": "Compare observed operating conditions and peak demand with the approved envelope. Witness a field recovery drill.",
+      "output": "Load measurements, site observations and signed field trial",
+      "activation": "New site, power source or operating conditions",
+      "trigger": "/embas D75",
+      "audit": {
+        "population": "Power loads, backup runtime, field conditions and service procedures",
+        "procedure": "Compare observed operating conditions and peak demand with the approved envelope. Witness a field recovery drill.",
+        "evidence": "Load measurements, site observations and signed field trial",
+        "timing": "New site, power source or operating conditions"
+      }
+    },
+    "D76": {
+      "id": "D76",
+      "facility": "F6",
+      "name": "Performance, Capacity & Unit Cost Audit",
+      "origin": "New audit department",
+      "mandate": "Replay an approved representative workload and reconcile resources and cost with completed useful outputs.",
+      "output": "Benchmark inputs, results, unit-cost calculation and limitations",
+      "activation": "Demand growth, model migration or cost increase",
+      "trigger": "/embas D76",
+      "audit": {
+        "population": "Workload mix, resource use, latency distributions and billing assumptions",
+        "procedure": "Replay an approved representative workload and reconcile resources and cost with completed useful outputs.",
+        "evidence": "Benchmark inputs, results, unit-cost calculation and limitations",
+        "timing": "Demand growth, model migration or cost increase"
+      }
+    },
+    "D77": {
+      "id": "D77",
+      "facility": "F6",
+      "name": "Research Evidence & Sector Claims Audit",
+      "origin": "New audit department",
+      "mandate": "Trace selected claims to primary evidence. Check relevance, scope and whether an appropriately qualified person reviewed consequential claims.",
+      "output": "Claim-to-source matrix, confidence notes and review record",
+      "activation": "New public claim or change in supporting evidence",
+      "trigger": "/embas D77",
+      "audit": {
+        "population": "Product, academic, healthcare or geospatial claims used in decisions",
+        "procedure": "Trace selected claims to primary evidence. Check relevance, scope and whether an appropriately qualified person reviewed consequential claims.",
+        "evidence": "Claim-to-source matrix, confidence notes and review record",
+        "timing": "New public claim or change in supporting evidence"
+      }
+    },
+    "D78": {
+      "id": "D78",
+      "facility": "F6",
+      "name": "Audit Quality & Corrective Action Audit",
+      "origin": "New audit department",
+      "mandate": "Sample signed reports and retests, verify evidence exists and reopen closures that lack support. Assign a second independent reviewer for this department’s own work.",
+      "output": "Quality review, reopened findings and escalation record",
+      "activation": "Audit-cycle close, disputed finding or overdue critical issue",
+      "trigger": "/embas D78",
+      "audit": {
+        "population": "Engagement files, reviewer independence, overdue findings and closure decisions",
+        "procedure": "Sample signed reports and retests, verify evidence exists and reopen closures that lack support. Assign a second independent reviewer for this department’s own work.",
+        "evidence": "Quality review, reopened findings and escalation record",
+        "timing": "Audit-cycle close, disputed finding or overdue critical issue"
+      }
+    },
+    "D79": {
+      "id": "D79",
+      "facility": "F7",
+      "name": "Recording, Gain Staging & Session Capture",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio recording work, and verify the agreed deliverable.",
+      "output": "Gain-staged multitrack capture and peak/headroom report",
+      "activation": "When a task requires audio recording.",
+      "trigger": "/embas D79",
+      "routing_terms": [
+        "audio recording",
+        "audio engineering",
+        "gain staging",
+        "microphone placement"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Recording, Gain Staging & Session Capture Coordinator",
+        "execution": "Recording, Gain Staging & Session Capture Specialist",
+        "verification": "Recording, Gain Staging & Session Capture Verification Specialist"
+      }
+    },
+    "D80": {
+      "id": "D80",
+      "facility": "F7",
+      "name": "Dialogue Editing, ADR & Voice Repair",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized dialogue editing work, and verify the agreed deliverable.",
+      "output": "Edited dialogue stems with sync and repair logs",
+      "activation": "When a task requires dialogue editing.",
+      "trigger": "/embas D80",
+      "routing_terms": [
+        "dialogue editing",
+        "adr",
+        "voice repair"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Dialogue Editing, ADR & Voice Repair Coordinator",
+        "execution": "Dialogue Editing, ADR & Voice Repair Specialist",
+        "verification": "Dialogue Editing, ADR & Voice Repair Verification Specialist"
+      }
+    },
+    "D81": {
+      "id": "D81",
+      "facility": "F7",
+      "name": "Noise Reduction & Spectral Restoration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized noise reduction work, and verify the agreed deliverable.",
+      "output": "Restored stem with retained speech and before/after noise-floor readings",
+      "activation": "When a task requires noise reduction.",
+      "trigger": "/embas D81",
+      "routing_terms": [
+        "noise reduction",
+        "denoise",
+        "spectral restoration"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Noise Reduction & Spectral Restoration Coordinator",
+        "execution": "Noise Reduction & Spectral Restoration Specialist",
+        "verification": "Noise Reduction & Spectral Restoration Verification Specialist"
+      }
+    },
+    "D82": {
+      "id": "D82",
+      "facility": "F7",
+      "name": "De-click, De-crackle & Clip Repair",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized de-click work, and verify the agreed deliverable.",
+      "output": "Repaired transients without added artifacts and a clipped-sample comparison",
+      "activation": "When a task requires de-click.",
+      "trigger": "/embas D82",
+      "routing_terms": [
+        "de-click",
+        "de-crackle",
+        "declipping"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "De-click, De-crackle & Clip Repair Coordinator",
+        "execution": "De-click, De-crackle & Clip Repair Specialist",
+        "verification": "De-click, De-crackle & Clip Repair Verification Specialist"
+      }
+    },
+    "D83": {
+      "id": "D83",
+      "facility": "F7",
+      "name": "De-hum, Buzz & Interference Removal",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized de-hum work, and verify the agreed deliverable.",
+      "output": "Hum attenuation report with preserved tonal content",
+      "activation": "When a task requires de-hum.",
+      "trigger": "/embas D83",
+      "routing_terms": [
+        "de-hum",
+        "hum removal",
+        "buzz removal"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "De-hum, Buzz & Interference Removal Coordinator",
+        "execution": "De-hum, Buzz & Interference Removal Specialist",
+        "verification": "De-hum, Buzz & Interference Removal Verification Specialist"
+      }
+    },
+    "D84": {
+      "id": "D84",
+      "facility": "F7",
+      "name": "De-reverb, Echo & Room Correction",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized de-reverb work, and verify the agreed deliverable.",
+      "output": "Controlled decay and room-response measurements",
+      "activation": "When a task requires de-reverb.",
+      "trigger": "/embas D84",
+      "routing_terms": [
+        "de-reverb",
+        "echo removal",
+        "room correction"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "De-reverb, Echo & Room Correction Coordinator",
+        "execution": "De-reverb, Echo & Room Correction Specialist",
+        "verification": "De-reverb, Echo & Room Correction Verification Specialist"
+      }
+    },
+    "D85": {
+      "id": "D85",
+      "facility": "F7",
+      "name": "Equalization & Dynamic EQ",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized equalization work, and verify the agreed deliverable.",
+      "output": "EQ settings and level-matched frequency-response comparison",
+      "activation": "When a task requires equalization.",
+      "trigger": "/embas D85",
+      "routing_terms": [
+        "equalization",
+        "dynamic eq",
+        "parametric eq"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Equalization & Dynamic EQ Coordinator",
+        "execution": "Equalization & Dynamic EQ Specialist",
+        "verification": "Equalization & Dynamic EQ Verification Specialist"
+      }
+    },
+    "D86": {
+      "id": "D86",
+      "facility": "F7",
+      "name": "Compression, Limiting & Peak Control",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio compression work, and verify the agreed deliverable.",
+      "output": "Gain reduction history and verified true-peak ceiling",
+      "activation": "When a task requires audio compression.",
+      "trigger": "/embas D86",
+      "routing_terms": [
+        "audio compression",
+        "audio limiting",
+        "true peak"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Compression, Limiting & Peak Control Coordinator",
+        "execution": "Compression, Limiting & Peak Control Specialist",
+        "verification": "Compression, Limiting & Peak Control Verification Specialist"
+      }
+    },
+    "D87": {
+      "id": "D87",
+      "facility": "F7",
+      "name": "Expansion, Gating & Transient Shaping",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized noise gate work, and verify the agreed deliverable.",
+      "output": "Controlled envelopes and preserved onset detail",
+      "activation": "When a task requires noise gate.",
+      "trigger": "/embas D87",
+      "routing_terms": [
+        "noise gate",
+        "expansion",
+        "transient shaping"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Expansion, Gating & Transient Shaping Coordinator",
+        "execution": "Expansion, Gating & Transient Shaping Specialist",
+        "verification": "Expansion, Gating & Transient Shaping Verification Specialist"
+      }
+    },
+    "D88": {
+      "id": "D88",
+      "facility": "F7",
+      "name": "De-essing, Plosives & Breath Control",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized de-essing work, and verify the agreed deliverable.",
+      "output": "Corrected speech and retained intelligibility in a level-matched review",
+      "activation": "When a task requires de-essing.",
+      "trigger": "/embas D88",
+      "routing_terms": [
+        "de-essing",
+        "plosive removal",
+        "breath control"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "De-essing, Plosives & Breath Control Coordinator",
+        "execution": "De-essing, Plosives & Breath Control Specialist",
+        "verification": "De-essing, Plosives & Breath Control Verification Specialist"
+      }
+    },
+    "D89": {
+      "id": "D89",
+      "facility": "F7",
+      "name": "Reverb, Ambience & Convolution",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized convolution reverb work, and verify the agreed deliverable.",
+      "output": "Timed ambience with decay and mono checks",
+      "activation": "When a task requires convolution reverb.",
+      "trigger": "/embas D89",
+      "routing_terms": [
+        "convolution reverb",
+        "ambience",
+        "sound reverb"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Reverb, Ambience & Convolution Coordinator",
+        "execution": "Reverb, Ambience & Convolution Specialist",
+        "verification": "Reverb, Ambience & Convolution Verification Specialist"
+      }
+    },
+    "D90": {
+      "id": "D90",
+      "facility": "F7",
+      "name": "Delay, Echo Effects & Modulation",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized delay effects work, and verify the agreed deliverable.",
+      "output": "Tempo-aligned effect stems and phase/coherence checks",
+      "activation": "When a task requires delay effects.",
+      "trigger": "/embas D90",
+      "routing_terms": [
+        "delay effects",
+        "chorus",
+        "flanger",
+        "phaser",
+        "tremolo"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Delay, Echo Effects & Modulation Coordinator",
+        "execution": "Delay, Echo Effects & Modulation Specialist",
+        "verification": "Delay, Echo Effects & Modulation Verification Specialist"
+      }
+    },
+    "D91": {
+      "id": "D91",
+      "facility": "F7",
+      "name": "Pitch, Timing & Time Stretch",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized pitch correction work, and verify the agreed deliverable.",
+      "output": "Timing and tuning report with checked stretch artifacts",
+      "activation": "When a task requires pitch correction.",
+      "trigger": "/embas D91",
+      "routing_terms": [
+        "pitch correction",
+        "time stretch",
+        "audio time alignment"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Pitch, Timing & Time Stretch Coordinator",
+        "execution": "Pitch, Timing & Time Stretch Specialist",
+        "verification": "Pitch, Timing & Time Stretch Verification Specialist"
+      }
+    },
+    "D92": {
+      "id": "D92",
+      "facility": "F7",
+      "name": "Saturation, Exciters & Harmonic Processing",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized saturation work, and verify the agreed deliverable.",
+      "output": "Level-matched harmonic and clipping comparison",
+      "activation": "When a task requires saturation.",
+      "trigger": "/embas D92",
+      "routing_terms": [
+        "saturation",
+        "harmonic processing",
+        "audio exciter"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Saturation, Exciters & Harmonic Processing Coordinator",
+        "execution": "Saturation, Exciters & Harmonic Processing Specialist",
+        "verification": "Saturation, Exciters & Harmonic Processing Verification Specialist"
+      }
+    },
+    "D93": {
+      "id": "D93",
+      "facility": "F7",
+      "name": "Phase, Polarity & Stereo Imaging",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized stereo imaging work, and verify the agreed deliverable.",
+      "output": "Phase/coherence and mono compatibility measurements",
+      "activation": "When a task requires stereo imaging.",
+      "trigger": "/embas D93",
+      "routing_terms": [
+        "stereo imaging",
+        "polarity",
+        "phase alignment"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Phase, Polarity & Stereo Imaging Coordinator",
+        "execution": "Phase, Polarity & Stereo Imaging Specialist",
+        "verification": "Phase, Polarity & Stereo Imaging Verification Specialist"
+      }
+    },
+    "D94": {
+      "id": "D94",
+      "facility": "F7",
+      "name": "Mixing, Automation & Stem Balancing",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio mixing work, and verify the agreed deliverable.",
+      "output": "Editable mix, stem layout and automation notes",
+      "activation": "When a task requires audio mixing.",
+      "trigger": "/embas D94",
+      "routing_terms": [
+        "audio mixing",
+        "mix automation",
+        "stem balancing"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Mixing, Automation & Stem Balancing Coordinator",
+        "execution": "Mixing, Automation & Stem Balancing Specialist",
+        "verification": "Mixing, Automation & Stem Balancing Verification Specialist"
+      }
+    },
+    "D95": {
+      "id": "D95",
+      "facility": "F7",
+      "name": "Mastering, Loudness & Delivery QC",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio mastering work, and verify the agreed deliverable.",
+      "output": "Masters with LUFS, true peak, dynamic range and target-format logs",
+      "activation": "When a task requires audio mastering.",
+      "trigger": "/embas D95",
+      "routing_terms": [
+        "audio mastering",
+        "loudness normalization",
+        "lufs"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Mastering, Loudness & Delivery QC Coordinator",
+        "execution": "Mastering, Loudness & Delivery QC Specialist",
+        "verification": "Mastering, Loudness & Delivery QC Verification Specialist"
+      }
+    },
+    "D96": {
+      "id": "D96",
+      "facility": "F7",
+      "name": "Surround, Immersive & Spatial Audio",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized spatial audio work, and verify the agreed deliverable.",
+      "output": "Spatial render, channel assignment and downmix verification",
+      "activation": "When a task requires spatial audio.",
+      "trigger": "/embas D96",
+      "routing_terms": [
+        "spatial audio",
+        "surround mix",
+        "binaural",
+        "atmos"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Surround, Immersive & Spatial Audio Coordinator",
+        "execution": "Surround, Immersive & Spatial Audio Specialist",
+        "verification": "Surround, Immersive & Spatial Audio Verification Specialist"
+      }
+    },
+    "D97": {
+      "id": "D97",
+      "facility": "F7",
+      "name": "Foley, Sound Design & Effects Libraries",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized foley work, and verify the agreed deliverable.",
+      "output": "Indexed, rights-cleared sound effects and editable cue stems",
+      "activation": "When a task requires foley.",
+      "trigger": "/embas D97",
+      "routing_terms": [
+        "foley",
+        "sound design",
+        "sound effects"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Foley, Sound Design & Effects Libraries Coordinator",
+        "execution": "Foley, Sound Design & Effects Libraries Specialist",
+        "verification": "Foley, Sound Design & Effects Libraries Verification Specialist"
+      }
+    },
+    "D98": {
+      "id": "D98",
+      "facility": "F7",
+      "name": "Music Editing, Scoring & Synchronization",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized music editing work, and verify the agreed deliverable.",
+      "output": "Timed music cue sheet and dialogue-safe sync",
+      "activation": "When a task requires music editing.",
+      "trigger": "/embas D98",
+      "routing_terms": [
+        "music editing",
+        "music scoring",
+        "music synchronization"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Music Editing, Scoring & Synchronization Coordinator",
+        "execution": "Music Editing, Scoring & Synchronization Specialist",
+        "verification": "Music Editing, Scoring & Synchronization Verification Specialist"
+      }
+    },
+    "D99": {
+      "id": "D99",
+      "facility": "F7",
+      "name": "Podcast, Broadcast & Live Audio",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized podcast audio work, and verify the agreed deliverable.",
+      "output": "Target-compliant program audio and clean fallback or recovery track",
+      "activation": "When a task requires podcast audio.",
+      "trigger": "/embas D99",
+      "routing_terms": [
+        "podcast audio",
+        "broadcast audio",
+        "live audio"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Podcast, Broadcast & Live Audio Coordinator",
+        "execution": "Podcast, Broadcast & Live Audio Specialist",
+        "verification": "Podcast, Broadcast & Live Audio Verification Specialist"
+      }
+    },
+    "D100": {
+      "id": "D100",
+      "facility": "F7",
+      "name": "Audio Codecs, Resampling & Bit Depth",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio codec work, and verify the agreed deliverable.",
+      "output": "Checked sample rate, channel map, bit depth and audio codec conversions",
+      "activation": "When a task requires audio codec.",
+      "trigger": "/embas D100",
+      "routing_terms": [
+        "audio codec",
+        "resampling",
+        "dither",
+        "bit depth"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Audio Codecs, Resampling & Bit Depth Coordinator",
+        "execution": "Audio Codecs, Resampling & Bit Depth Specialist",
+        "verification": "Audio Codecs, Resampling & Bit Depth Verification Specialist"
+      }
+    },
+    "D101": {
+      "id": "D101",
+      "facility": "F7",
+      "name": "Audio Forensics, Measurement & QA",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio forensics work, and verify the agreed deliverable.",
+      "output": "Traceable source and reproducible measurements with labeled uncertainty",
+      "activation": "When a task requires audio forensics.",
+      "trigger": "/embas D101",
+      "routing_terms": [
+        "audio forensics",
+        "audio qa",
+        "audio measurement"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Audio Forensics, Measurement & QA Coordinator",
+        "execution": "Audio Forensics, Measurement & QA Specialist",
+        "verification": "Audio Forensics, Measurement & QA Verification Specialist"
+      }
+    },
+    "D102": {
+      "id": "D102",
+      "facility": "F7",
+      "name": "Audio Assets, Rights & Archival Delivery",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio archival work, and verify the agreed deliverable.",
+      "output": "Checksummed preservation masters, stems, metadata and rights record",
+      "activation": "When a task requires audio archival.",
+      "trigger": "/embas D102",
+      "routing_terms": [
+        "audio archival",
+        "audio rights",
+        "audio stems"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Audio Assets, Rights & Archival Delivery Coordinator",
+        "execution": "Audio Assets, Rights & Archival Delivery Specialist",
+        "verification": "Audio Assets, Rights & Archival Delivery Verification Specialist"
+      }
+    },
+    "D103": {
+      "id": "D103",
+      "facility": "F7",
+      "name": "Localization, Dubbing & Accessibility Audio",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized dubbing work, and verify the agreed deliverable.",
+      "output": "Localized audio with intelligibility, sync and optional audio description",
+      "activation": "When a task requires dubbing.",
+      "trigger": "/embas D103",
+      "routing_terms": [
+        "dubbing",
+        "audio description",
+        "voice localization"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Localization, Dubbing & Accessibility Audio Coordinator",
+        "execution": "Localization, Dubbing & Accessibility Audio Specialist",
+        "verification": "Localization, Dubbing & Accessibility Audio Verification Specialist"
+      }
+    },
+    "D104": {
+      "id": "D104",
+      "facility": "F7",
+      "name": "Audio Signal Chains, DSP & Plugin Verification",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized audio dsp work, and verify the agreed deliverable.",
+      "output": "Documented signal chain with latency, processing and recall tests",
+      "activation": "When a task requires audio dsp.",
+      "trigger": "/embas D104",
+      "routing_terms": [
+        "audio dsp",
+        "audio plugin",
+        "signal chain"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Audio Signal Chains, DSP & Plugin Verification Coordinator",
+        "execution": "Audio Signal Chains, DSP & Plugin Verification Specialist",
+        "verification": "Audio Signal Chains, DSP & Plugin Verification Verification Specialist"
+      }
+    },
+    "D105": {
+      "id": "D105",
+      "facility": "F8",
+      "name": "Media Ingest, Proxies & Editorial Conform",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video ingest work, and verify the agreed deliverable.",
+      "output": "Verified source inventory, timecode and proxy-to-original relink",
+      "activation": "When a task requires video ingest.",
+      "trigger": "/embas D105",
+      "routing_terms": [
+        "video ingest",
+        "video proxy",
+        "editorial conform"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Media Ingest, Proxies & Editorial Conform Coordinator",
+        "execution": "Media Ingest, Proxies & Editorial Conform Specialist",
+        "verification": "Media Ingest, Proxies & Editorial Conform Verification Specialist"
+      }
+    },
+    "D106": {
+      "id": "D106",
+      "facility": "F8",
+      "name": "Nonlinear Editing & Narrative Assembly",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video editing work, and verify the agreed deliverable.",
+      "output": "Editable timeline, cut notes and versioned review export",
+      "activation": "When a task requires video editing.",
+      "trigger": "/embas D106",
+      "routing_terms": [
+        "video editing",
+        "video engineering",
+        "nonlinear editing",
+        "rough cut"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Nonlinear Editing & Narrative Assembly Coordinator",
+        "execution": "Nonlinear Editing & Narrative Assembly Specialist",
+        "verification": "Nonlinear Editing & Narrative Assembly Verification Specialist"
+      }
+    },
+    "D107": {
+      "id": "D107",
+      "facility": "F8",
+      "name": "Multicam, Timecode & Audio-Video Sync",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized multicam work, and verify the agreed deliverable.",
+      "output": "Synced multicamera timeline and measured offset",
+      "activation": "When a task requires multicam.",
+      "trigger": "/embas D107",
+      "routing_terms": [
+        "multicam",
+        "timecode",
+        "audio-video sync"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Multicam, Timecode & Audio-Video Sync Coordinator",
+        "execution": "Multicam, Timecode & Audio-Video Sync Specialist",
+        "verification": "Multicam, Timecode & Audio-Video Sync Verification Specialist"
+      }
+    },
+    "D108": {
+      "id": "D108",
+      "facility": "F8",
+      "name": "Video Reframing, Resizing & Aspect Ratios",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video resizing work, and verify the agreed deliverable.",
+      "output": "Composition-safe resize with checked framing and pixel dimensions",
+      "activation": "When a task requires video resizing.",
+      "trigger": "/embas D108",
+      "routing_terms": [
+        "video resizing",
+        "reframing",
+        "video scaling",
+        "aspect ratio"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Video Reframing, Resizing & Aspect Ratios Coordinator",
+        "execution": "Video Reframing, Resizing & Aspect Ratios Specialist",
+        "verification": "Video Reframing, Resizing & Aspect Ratios Verification Specialist"
+      }
+    },
+    "D109": {
+      "id": "D109",
+      "facility": "F8",
+      "name": "Orientation, Social Cuts & Safe Areas",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video orientation work, and verify the agreed deliverable.",
+      "output": "Portrait, landscape and square variants with readable safe areas",
+      "activation": "When a task requires video orientation.",
+      "trigger": "/embas D109",
+      "routing_terms": [
+        "video orientation",
+        "vertical video",
+        "landscape video",
+        "safe area"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Orientation, Social Cuts & Safe Areas Coordinator",
+        "execution": "Orientation, Social Cuts & Safe Areas Specialist",
+        "verification": "Orientation, Social Cuts & Safe Areas Verification Specialist"
+      }
+    },
+    "D110": {
+      "id": "D110",
+      "facility": "F8",
+      "name": "Resolution, Upscaling & Super Resolution",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized upscaling work, and verify the agreed deliverable.",
+      "output": "Resolution variants and side-by-side artifact checks",
+      "activation": "When a task requires upscaling.",
+      "trigger": "/embas D110",
+      "routing_terms": [
+        "upscaling",
+        "super resolution",
+        "video resolution"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Resolution, Upscaling & Super Resolution Coordinator",
+        "execution": "Resolution, Upscaling & Super Resolution Specialist",
+        "verification": "Resolution, Upscaling & Super Resolution Verification Specialist"
+      }
+    },
+    "D111": {
+      "id": "D111",
+      "facility": "F8",
+      "name": "Downscaling, Sampling & Pixel Geometry",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized downscaling work, and verify the agreed deliverable.",
+      "output": "Measured scaling, pixel aspect and chroma preservation",
+      "activation": "When a task requires downscaling.",
+      "trigger": "/embas D111",
+      "routing_terms": [
+        "downscaling",
+        "pixel aspect",
+        "chroma sampling"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Downscaling, Sampling & Pixel Geometry Coordinator",
+        "execution": "Downscaling, Sampling & Pixel Geometry Specialist",
+        "verification": "Downscaling, Sampling & Pixel Geometry Verification Specialist"
+      }
+    },
+    "D112": {
+      "id": "D112",
+      "facility": "F8",
+      "name": "Color Management, Color Spaces & Transforms",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized colour management work, and verify the agreed deliverable.",
+      "output": "Input-to-output transforms with gamut and reference display checks",
+      "activation": "When a task requires colour management.",
+      "trigger": "/embas D112",
+      "routing_terms": [
+        "colour management",
+        "color management",
+        "ocio",
+        "aces",
+        "color space"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Color Management, Color Spaces & Transforms Coordinator",
+        "execution": "Color Management, Color Spaces & Transforms Specialist",
+        "verification": "Color Management, Color Spaces & Transforms Verification Specialist"
+      }
+    },
+    "D113": {
+      "id": "D113",
+      "facility": "F8",
+      "name": "Grading, Shot Matching & Look Development",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized colour grading work, and verify the agreed deliverable.",
+      "output": "Matched shot grades and scope readings with intent notes",
+      "activation": "When a task requires colour grading.",
+      "trigger": "/embas D113",
+      "routing_terms": [
+        "colour grading",
+        "color grading",
+        "shot matching"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Grading, Shot Matching & Look Development Coordinator",
+        "execution": "Grading, Shot Matching & Look Development Specialist",
+        "verification": "Grading, Shot Matching & Look Development Verification Specialist"
+      }
+    },
+    "D114": {
+      "id": "D114",
+      "facility": "F8",
+      "name": "LUT Design, Validation & Distribution",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized lut work, and verify the agreed deliverable.",
+      "output": "Versioned LUT with identity, clipping and transform-order checks",
+      "activation": "When a task requires lut.",
+      "trigger": "/embas D114",
+      "routing_terms": [
+        "lut",
+        "luts",
+        "lookup table"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "LUT Design, Validation & Distribution Coordinator",
+        "execution": "LUT Design, Validation & Distribution Specialist",
+        "verification": "LUT Design, Validation & Distribution Verification Specialist"
+      }
+    },
+    "D115": {
+      "id": "D115",
+      "facility": "F8",
+      "name": "HDR, SDR & Tone Mapping",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized hdr work, and verify the agreed deliverable.",
+      "output": "HDR and SDR variants with metadata and luminance verification",
+      "activation": "When a task requires hdr.",
+      "trigger": "/embas D115",
+      "routing_terms": [
+        "hdr",
+        "sdr",
+        "tone mapping",
+        "dolby vision"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "HDR, SDR & Tone Mapping Coordinator",
+        "execution": "HDR, SDR & Tone Mapping Specialist",
+        "verification": "HDR, SDR & Tone Mapping Verification Specialist"
+      }
+    },
+    "D116": {
+      "id": "D116",
+      "facility": "F8",
+      "name": "Restoration, Stabilization & Deflicker",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video restoration work, and verify the agreed deliverable.",
+      "output": "Restored video with motion, flicker and edge measurements",
+      "activation": "When a task requires video restoration.",
+      "trigger": "/embas D116",
+      "routing_terms": [
+        "video restoration",
+        "video stabilization",
+        "stabilization",
+        "deflicker"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Restoration, Stabilization & Deflicker Coordinator",
+        "execution": "Restoration, Stabilization & Deflicker Specialist",
+        "verification": "Restoration, Stabilization & Deflicker Verification Specialist"
+      }
+    },
+    "D117": {
+      "id": "D117",
+      "facility": "F8",
+      "name": "Denoising, Debanding & Artifact Repair",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video denoising work, and verify the agreed deliverable.",
+      "output": "Reference comparison for detail, banding and block artifact changes",
+      "activation": "When a task requires video denoising.",
+      "trigger": "/embas D117",
+      "routing_terms": [
+        "video denoising",
+        "debanding",
+        "blocking artifacts"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Denoising, Debanding & Artifact Repair Coordinator",
+        "execution": "Denoising, Debanding & Artifact Repair Specialist",
+        "verification": "Denoising, Debanding & Artifact Repair Verification Specialist"
+      }
+    },
+    "D118": {
+      "id": "D118",
+      "facility": "F8",
+      "name": "Frame Rate, Cadence & Interpolation",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized frame rate work, and verify the agreed deliverable.",
+      "output": "Cadence and dropped/duplicate frame reports",
+      "activation": "When a task requires frame rate.",
+      "trigger": "/embas D118",
+      "routing_terms": [
+        "frame rate",
+        "cadence",
+        "motion interpolation"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Frame Rate, Cadence & Interpolation Coordinator",
+        "execution": "Frame Rate, Cadence & Interpolation Specialist",
+        "verification": "Frame Rate, Cadence & Interpolation Verification Specialist"
+      }
+    },
+    "D119": {
+      "id": "D119",
+      "facility": "F8",
+      "name": "Deinterlacing, Scan Conversion & Legacy Sources",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized deinterlacing work, and verify the agreed deliverable.",
+      "output": "Progressive conversion with field-order and temporal checks",
+      "activation": "When a task requires deinterlacing.",
+      "trigger": "/embas D119",
+      "routing_terms": [
+        "deinterlacing",
+        "scan conversion",
+        "interlaced video"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Deinterlacing, Scan Conversion & Legacy Sources Coordinator",
+        "execution": "Deinterlacing, Scan Conversion & Legacy Sources Specialist",
+        "verification": "Deinterlacing, Scan Conversion & Legacy Sources Verification Specialist"
+      }
+    },
+    "D120": {
+      "id": "D120",
+      "facility": "F8",
+      "name": "Visual Effects, Compositing & Keying",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized visual effects work, and verify the agreed deliverable.",
+      "output": "Layered effects composites and edge/alpha review",
+      "activation": "When a task requires visual effects.",
+      "trigger": "/embas D120",
+      "routing_terms": [
+        "visual effects",
+        "video effects",
+        "compositing",
+        "chroma key",
+        "vfx"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Visual Effects, Compositing & Keying Coordinator",
+        "execution": "Visual Effects, Compositing & Keying Specialist",
+        "verification": "Visual Effects, Compositing & Keying Verification Specialist"
+      }
+    },
+    "D121": {
+      "id": "D121",
+      "facility": "F8",
+      "name": "Rotoscoping, Masking & Object Isolation",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized rotoscoping work, and verify the agreed deliverable.",
+      "output": "Tracked matte with measured boundary consistency",
+      "activation": "When a task requires rotoscoping.",
+      "trigger": "/embas D121",
+      "routing_terms": [
+        "rotoscoping",
+        "video masking",
+        "object isolation"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Rotoscoping, Masking & Object Isolation Coordinator",
+        "execution": "Rotoscoping, Masking & Object Isolation Specialist",
+        "verification": "Rotoscoping, Masking & Object Isolation Verification Specialist"
+      }
+    },
+    "D122": {
+      "id": "D122",
+      "facility": "F8",
+      "name": "Tracking, Matchmove & Motion Analysis",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized motion tracking work, and verify the agreed deliverable.",
+      "output": "Tracked points and residual motion report",
+      "activation": "When a task requires motion tracking.",
+      "trigger": "/embas D122",
+      "routing_terms": [
+        "motion tracking",
+        "matchmove",
+        "camera tracking"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Tracking, Matchmove & Motion Analysis Coordinator",
+        "execution": "Tracking, Matchmove & Motion Analysis Specialist",
+        "verification": "Tracking, Matchmove & Motion Analysis Verification Specialist"
+      }
+    },
+    "D123": {
+      "id": "D123",
+      "facility": "F8",
+      "name": "Motion Graphics, Titles & Lower Thirds",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized motion graphics work, and verify the agreed deliverable.",
+      "output": "Editable graphics with legibility and timing checks",
+      "activation": "When a task requires motion graphics.",
+      "trigger": "/embas D123",
+      "routing_terms": [
+        "motion graphics",
+        "lower thirds",
+        "animated titles"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Motion Graphics, Titles & Lower Thirds Coordinator",
+        "execution": "Motion Graphics, Titles & Lower Thirds Specialist",
+        "verification": "Motion Graphics, Titles & Lower Thirds Verification Specialist"
+      }
+    },
+    "D124": {
+      "id": "D124",
+      "facility": "F8",
+      "name": "Captions, Subtitles & Accessibility Video",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized captions work, and verify the agreed deliverable.",
+      "output": "Synchronized accessible captions with timing and layout validation",
+      "activation": "When a task requires captions.",
+      "trigger": "/embas D124",
+      "routing_terms": [
+        "captions",
+        "subtitles",
+        "closed caption"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Captions, Subtitles & Accessibility Video Coordinator",
+        "execution": "Captions, Subtitles & Accessibility Video Specialist",
+        "verification": "Captions, Subtitles & Accessibility Video Verification Specialist"
+      }
+    },
+    "D125": {
+      "id": "D125",
+      "facility": "F8",
+      "name": "Video Formats, Codecs & Containers",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video format work, and verify the agreed deliverable.",
+      "output": "Codec/container matrix with target playback evidence",
+      "activation": "When a task requires video format.",
+      "trigger": "/embas D125",
+      "routing_terms": [
+        "video format",
+        "video formats",
+        "video codec",
+        "container format",
+        "h264",
+        "h265",
+        "av1"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Video Formats, Codecs & Containers Coordinator",
+        "execution": "Video Formats, Codecs & Containers Specialist",
+        "verification": "Video Formats, Codecs & Containers Verification Specialist"
+      }
+    },
+    "D126": {
+      "id": "D126",
+      "facility": "F8",
+      "name": "Encoding, Bitrate & Compression Optimization",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video encoding work, and verify the agreed deliverable.",
+      "output": "Rate-quality comparisons, output size and decode results",
+      "activation": "When a task requires video encoding.",
+      "trigger": "/embas D126",
+      "routing_terms": [
+        "video encoding",
+        "video bitrate",
+        "video compression"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Encoding, Bitrate & Compression Optimization Coordinator",
+        "execution": "Encoding, Bitrate & Compression Optimization Specialist",
+        "verification": "Encoding, Bitrate & Compression Optimization Verification Specialist"
+      }
+    },
+    "D127": {
+      "id": "D127",
+      "facility": "F8",
+      "name": "Adaptive Streaming, Packaging & Manifest QC",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized adaptive streaming work, and verify the agreed deliverable.",
+      "output": "Validated rendition ladder, manifests and boundary playback checks",
+      "activation": "When a task requires adaptive streaming.",
+      "trigger": "/embas D127",
+      "routing_terms": [
+        "adaptive streaming",
+        "hls",
+        "mpeg-dash"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Adaptive Streaming, Packaging & Manifest QC Coordinator",
+        "execution": "Adaptive Streaming, Packaging & Manifest QC Specialist",
+        "verification": "Adaptive Streaming, Packaging & Manifest QC Verification Specialist"
+      }
+    },
+    "D128": {
+      "id": "D128",
+      "facility": "F8",
+      "name": "Live Production, Switching & Recording",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized live video work, and verify the agreed deliverable.",
+      "output": "Scene routing, sync and recorded failover rehearsal",
+      "activation": "When a task requires live video.",
+      "trigger": "/embas D128",
+      "routing_terms": [
+        "live video",
+        "video switching",
+        "live production"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Live Production, Switching & Recording Coordinator",
+        "execution": "Live Production, Switching & Recording Specialist",
+        "verification": "Live Production, Switching & Recording Verification Specialist"
+      }
+    },
+    "D129": {
+      "id": "D129",
+      "facility": "F8",
+      "name": "Screen Capture, Tutorials & Training Video",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized screen capture work, and verify the agreed deliverable.",
+      "output": "Readable steps with matched action, narration and captions",
+      "activation": "When a task requires screen capture.",
+      "trigger": "/embas D129",
+      "routing_terms": [
+        "screen capture",
+        "tutorial video"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Screen Capture, Tutorials & Training Video Coordinator",
+        "execution": "Screen Capture, Tutorials & Training Video Specialist",
+        "verification": "Screen Capture, Tutorials & Training Video Verification Specialist"
+      }
+    },
+    "D130": {
+      "id": "D130",
+      "facility": "F8",
+      "name": "Animation, 3D & Virtual Production",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized 3d rendering work, and verify the agreed deliverable.",
+      "output": "Versioned renders with checking for frame continuity and color transforms",
+      "activation": "When a task requires 3d rendering.",
+      "trigger": "/embas D130",
+      "routing_terms": [
+        "3d rendering",
+        "virtual production",
+        "animation render"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Animation, 3D & Virtual Production Coordinator",
+        "execution": "Animation, 3D & Virtual Production Specialist",
+        "verification": "Animation, 3D & Virtual Production Verification Specialist"
+      }
+    },
+    "D131": {
+      "id": "D131",
+      "facility": "F8",
+      "name": "Render Pipeline, Performance & Batch Exports",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized render pipeline work, and verify the agreed deliverable.",
+      "output": "Reproducible render plan with time, resource and failed-job evidence",
+      "activation": "When a task requires render pipeline.",
+      "trigger": "/embas D131",
+      "routing_terms": [
+        "render pipeline",
+        "batch export",
+        "video rendering"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Render Pipeline, Performance & Batch Exports Coordinator",
+        "execution": "Render Pipeline, Performance & Batch Exports Specialist",
+        "verification": "Render Pipeline, Performance & Batch Exports Verification Specialist"
+      }
+    },
+    "D132": {
+      "id": "D132",
+      "facility": "F8",
+      "name": "Device Playback, Display & Video QC",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video qa work, and verify the agreed deliverable.",
+      "output": "Playback matrix, technical QC flags and verified final exports",
+      "activation": "When a task requires video qa.",
+      "trigger": "/embas D132",
+      "routing_terms": [
+        "video qa",
+        "video qc",
+        "device playback"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Device Playback, Display & Video QC Coordinator",
+        "execution": "Device Playback, Display & Video QC Specialist",
+        "verification": "Device Playback, Display & Video QC Verification Specialist"
+      }
+    },
+    "D133": {
+      "id": "D133",
+      "facility": "F8",
+      "name": "Archival Masters, Metadata & Provenance",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video archival work, and verify the agreed deliverable.",
+      "output": "Checksummed masters with transform and source lineage",
+      "activation": "When a task requires video archival.",
+      "trigger": "/embas D133",
+      "routing_terms": [
+        "video archival",
+        "video preservation",
+        "video metadata"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Archival Masters, Metadata & Provenance Coordinator",
+        "execution": "Archival Masters, Metadata & Provenance Specialist",
+        "verification": "Archival Masters, Metadata & Provenance Verification Specialist"
+      }
+    },
+    "D134": {
+      "id": "D134",
+      "facility": "F8",
+      "name": "Video Localization, Versioning & Packaging",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized video localization work, and verify the agreed deliverable.",
+      "output": "Localized variants with audio, caption, text and frame integrity checks",
+      "activation": "When a task requires video localization.",
+      "trigger": "/embas D134",
+      "routing_terms": [
+        "video localization",
+        "video versioning"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Video Localization, Versioning & Packaging Coordinator",
+        "execution": "Video Localization, Versioning & Packaging Specialist",
+        "verification": "Video Localization, Versioning & Packaging Verification Specialist"
+      }
+    },
+    "D135": {
+      "id": "D135",
+      "facility": "F8",
+      "name": "Optical Geometry, Lens Repair & Image Matching",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized lens distortion work, and verify the agreed deliverable.",
+      "output": "Geometric correction and reference grid or shot match evidence",
+      "activation": "When a task requires lens distortion.",
+      "trigger": "/embas D135",
+      "routing_terms": [
+        "lens distortion",
+        "image matching",
+        "rolling shutter"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Optical Geometry, Lens Repair & Image Matching Coordinator",
+        "execution": "Optical Geometry, Lens Repair & Image Matching Specialist",
+        "verification": "Optical Geometry, Lens Repair & Image Matching Verification Specialist"
+      }
+    },
+    "D136": {
+      "id": "D136",
+      "facility": "F8",
+      "name": "Storyboards, Shot Lists & Continuity",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized storyboard work, and verify the agreed deliverable.",
+      "output": "Shot plan, coverage map and continuity review",
+      "activation": "When a task requires storyboard.",
+      "trigger": "/embas D136",
+      "routing_terms": [
+        "storyboard",
+        "shot list",
+        "continuity editing"
+      ],
+      "audit_programme": "D69",
+      "role_titles": {
+        "angel": "Storyboards, Shot Lists & Continuity Coordinator",
+        "execution": "Storyboards, Shot Lists & Continuity Specialist",
+        "verification": "Storyboards, Shot Lists & Continuity Verification Specialist"
+      }
+    },
+    "D137": {
+      "id": "D137",
+      "facility": "F9",
+      "name": "Special-Duties Intake & Mission Scoping",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized special duties work, and verify the agreed deliverable.",
+      "output": "Authorized scope, owner and exit criteria",
+      "activation": "When a task requires special duties.",
+      "trigger": "/embas D137",
+      "routing_terms": [
+        "special duties",
+        "special assignment"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Special-Duties Intake & Mission Scoping Coordinator",
+        "execution": "Special-Duties Intake & Mission Scoping Specialist",
+        "verification": "Special-Duties Intake & Mission Scoping Verification Specialist"
+      }
+    },
+    "D138": {
+      "id": "D138",
+      "facility": "F9",
+      "name": "Incident Coordination & Continuity Support",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized incident coordination work, and verify the agreed deliverable.",
+      "output": "Timeline, owner map and recovery checkpoints",
+      "activation": "When a task requires incident coordination.",
+      "trigger": "/embas D138",
+      "routing_terms": [
+        "incident coordination",
+        "continuity response"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Incident Coordination & Continuity Support Coordinator",
+        "execution": "Incident Coordination & Continuity Support Specialist",
+        "verification": "Incident Coordination & Continuity Support Verification Specialist"
+      }
+    },
+    "D139": {
+      "id": "D139",
+      "facility": "F9",
+      "name": "Rapid Research & Decision Briefs",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized rapid research work, and verify the agreed deliverable.",
+      "output": "Cited brief with uncertainty and options",
+      "activation": "When a task requires rapid research.",
+      "trigger": "/embas D139",
+      "routing_terms": [
+        "rapid research",
+        "decision brief"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Rapid Research & Decision Briefs Coordinator",
+        "execution": "Rapid Research & Decision Briefs Specialist",
+        "verification": "Rapid Research & Decision Briefs Verification Specialist"
+      }
+    },
+    "D140": {
+      "id": "D140",
+      "facility": "F9",
+      "name": "Complex Cross-Faculty Integration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized cross-faculty work, and verify the agreed deliverable.",
+      "output": "Responsibility map and dependency acceptance",
+      "activation": "When a task requires cross-faculty.",
+      "trigger": "/embas D140",
+      "routing_terms": [
+        "cross-faculty",
+        "complex integration"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Complex Cross-Faculty Integration Coordinator",
+        "execution": "Complex Cross-Faculty Integration Specialist",
+        "verification": "Complex Cross-Faculty Integration Verification Specialist"
+      }
+    },
+    "D141": {
+      "id": "D141",
+      "facility": "F9",
+      "name": "Escalation, Triage & Priority Resolution",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized escalation triage work, and verify the agreed deliverable.",
+      "output": "Triage register and accountable escalation path",
+      "activation": "When a task requires escalation triage.",
+      "trigger": "/embas D141",
+      "routing_terms": [
+        "escalation triage",
+        "priority resolution"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Escalation, Triage & Priority Resolution Coordinator",
+        "execution": "Escalation, Triage & Priority Resolution Specialist",
+        "verification": "Escalation, Triage & Priority Resolution Verification Specialist"
+      }
+    },
+    "D142": {
+      "id": "D142",
+      "facility": "F9",
+      "name": "Controlled Trials & Pilot Design",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized controlled trial work, and verify the agreed deliverable.",
+      "output": "Bounded trial charter and acceptance criteria",
+      "activation": "When a task requires controlled trial.",
+      "trigger": "/embas D142",
+      "routing_terms": [
+        "controlled trial",
+        "pilot design"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Controlled Trials & Pilot Design Coordinator",
+        "execution": "Controlled Trials & Pilot Design Specialist",
+        "verification": "Controlled Trials & Pilot Design Verification Specialist"
+      }
+    },
+    "D143": {
+      "id": "D143",
+      "facility": "F9",
+      "name": "Emergency Logistics & Resource Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized emergency logistics work, and verify the agreed deliverable.",
+      "output": "Approved resource inventory and accountable transfers",
+      "activation": "When a task requires emergency logistics.",
+      "trigger": "/embas D143",
+      "routing_terms": [
+        "emergency logistics",
+        "resource coordination"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Emergency Logistics & Resource Coordination Coordinator",
+        "execution": "Emergency Logistics & Resource Coordination Specialist",
+        "verification": "Emergency Logistics & Resource Coordination Verification Specialist"
+      }
+    },
+    "D144": {
+      "id": "D144",
+      "facility": "F9",
+      "name": "Evidence Rescue, Reconciliation & Recovery",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized evidence rescue work, and verify the agreed deliverable.",
+      "output": "Recoverable evidence inventory and reconciliation notes",
+      "activation": "When a task requires evidence rescue.",
+      "trigger": "/embas D144",
+      "routing_terms": [
+        "evidence rescue",
+        "evidence reconciliation"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Evidence Rescue, Reconciliation & Recovery Coordinator",
+        "execution": "Evidence Rescue, Reconciliation & Recovery Specialist",
+        "verification": "Evidence Rescue, Reconciliation & Recovery Verification Specialist"
+      }
+    },
+    "D145": {
+      "id": "D145",
+      "facility": "F9",
+      "name": "Sensitive Handover & Access Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized sensitive handover work, and verify the agreed deliverable.",
+      "output": "Scoped handover record and verified recipient permissions",
+      "activation": "When a task requires sensitive handover.",
+      "trigger": "/embas D145",
+      "routing_terms": [
+        "sensitive handover",
+        "access coordination"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Sensitive Handover & Access Coordination Coordinator",
+        "execution": "Sensitive Handover & Access Coordination Specialist",
+        "verification": "Sensitive Handover & Access Coordination Verification Specialist"
+      }
+    },
+    "D146": {
+      "id": "D146",
+      "facility": "F9",
+      "name": "Operational Readiness & Fallback Exercises",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized operational readiness work, and verify the agreed deliverable.",
+      "output": "Readiness checklist and fallback rehearsal results",
+      "activation": "When a task requires operational readiness.",
+      "trigger": "/embas D146",
+      "routing_terms": [
+        "operational readiness",
+        "fallback exercise"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Operational Readiness & Fallback Exercises Coordinator",
+        "execution": "Operational Readiness & Fallback Exercises Specialist",
+        "verification": "Operational Readiness & Fallback Exercises Verification Specialist"
+      }
+    },
+    "D147": {
+      "id": "D147",
+      "facility": "F9",
+      "name": "Business Continuity & Tabletop Exercises",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized business continuity work, and verify the agreed deliverable.",
+      "output": "Exercise observations, recovery gaps and accountable actions",
+      "activation": "When a task requires business continuity.",
+      "trigger": "/embas D147",
+      "routing_terms": [
+        "business continuity",
+        "tabletop exercise"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Business Continuity & Tabletop Exercises Coordinator",
+        "execution": "Business Continuity & Tabletop Exercises Specialist",
+        "verification": "Business Continuity & Tabletop Exercises Verification Specialist"
+      }
+    },
+    "D148": {
+      "id": "D148",
+      "facility": "F9",
+      "name": "Focused Corrective Taskforces",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized corrective taskforce work, and verify the agreed deliverable.",
+      "output": "Bounded corrective campaign and independent-review handoff",
+      "activation": "When a task requires corrective taskforce.",
+      "trigger": "/embas D148",
+      "routing_terms": [
+        "corrective taskforce",
+        "special corrective task"
+      ],
+      "audit_programme": "D78",
+      "role_titles": {
+        "angel": "Focused Corrective Taskforces Coordinator",
+        "execution": "Focused Corrective Taskforces Specialist",
+        "verification": "Focused Corrective Taskforces Verification Specialist"
+      }
+    },
+    "D149": {
+      "id": "D149",
+      "facility": "F10",
+      "name": "Architecture, Space Planning & Design Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized architecture design work, and verify the agreed deliverable.",
+      "output": "Coordinated design brief and design-review record",
+      "activation": "When a task requires architecture design.",
+      "trigger": "/embas D149",
+      "routing_terms": [
+        "architecture design",
+        "building construction",
+        "space planning",
+        "building design"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Architecture, Space Planning & Design Coordination Coordinator",
+        "execution": "Architecture, Space Planning & Design Coordination Specialist",
+        "verification": "Architecture, Space Planning & Design Coordination Verification Specialist"
+      }
+    },
+    "D150": {
+      "id": "D150",
+      "facility": "F10",
+      "name": "Surveying, Layout & Site Data",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized land surveying work, and verify the agreed deliverable.",
+      "output": "Surveyed control records, layout tolerances and site assumptions",
+      "activation": "When a task requires land surveying.",
+      "trigger": "/embas D150",
+      "routing_terms": [
+        "land surveying",
+        "site layout",
+        "topographic survey"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Surveying, Layout & Site Data Coordinator",
+        "execution": "Surveying, Layout & Site Data Specialist",
+        "verification": "Surveying, Layout & Site Data Verification Specialist"
+      }
+    },
+    "D151": {
+      "id": "D151",
+      "facility": "F10",
+      "name": "Geotechnical & Foundation Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized geotechnical work, and verify the agreed deliverable.",
+      "output": "Scoped foundation review package and soil-study assumptions",
+      "activation": "When a task requires geotechnical.",
+      "trigger": "/embas D151",
+      "routing_terms": [
+        "geotechnical",
+        "foundation design"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Geotechnical & Foundation Coordination Coordinator",
+        "execution": "Geotechnical & Foundation Coordination Specialist",
+        "verification": "Geotechnical & Foundation Coordination Verification Specialist"
+      }
+    },
+    "D152": {
+      "id": "D152",
+      "facility": "F10",
+      "name": "Structural Systems & Design Review",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized structural systems work, and verify the agreed deliverable.",
+      "output": "Documented load cases for licensed review and coordinated drawing register",
+      "activation": "When a task requires structural systems.",
+      "trigger": "/embas D152",
+      "routing_terms": [
+        "structural systems",
+        "structural design"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Structural Systems & Design Review Coordinator",
+        "execution": "Structural Systems & Design Review Specialist",
+        "verification": "Structural Systems & Design Review Verification Specialist"
+      }
+    },
+    "D153": {
+      "id": "D153",
+      "facility": "F10",
+      "name": "Concrete & Reinforced Concrete Quality",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized concrete quality work, and verify the agreed deliverable.",
+      "output": "Inspection and existing lab record matrix",
+      "activation": "When a task requires concrete quality.",
+      "trigger": "/embas D153",
+      "routing_terms": [
+        "concrete quality",
+        "reinforced concrete"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Concrete & Reinforced Concrete Quality Coordinator",
+        "execution": "Concrete & Reinforced Concrete Quality Specialist",
+        "verification": "Concrete & Reinforced Concrete Quality Verification Specialist"
+      }
+    },
+    "D154": {
+      "id": "D154",
+      "facility": "F10",
+      "name": "Steel, Masonry & Timber Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized steel construction work, and verify the agreed deliverable.",
+      "output": "Material interfaces, connection review and work-package descriptions",
+      "activation": "When a task requires steel construction.",
+      "trigger": "/embas D154",
+      "routing_terms": [
+        "steel construction",
+        "masonry",
+        "timber framing"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Steel, Masonry & Timber Coordination Coordinator",
+        "execution": "Steel, Masonry & Timber Coordination Specialist",
+        "verification": "Steel, Masonry & Timber Coordination Verification Specialist"
+      }
+    },
+    "D155": {
+      "id": "D155",
+      "facility": "F10",
+      "name": "Building Envelope, Roofing & Waterproofing",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized building envelope work, and verify the agreed deliverable.",
+      "output": "Envelope details and water-ingress test plan",
+      "activation": "When a task requires building envelope.",
+      "trigger": "/embas D155",
+      "routing_terms": [
+        "building envelope",
+        "roofing",
+        "waterproofing"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Building Envelope, Roofing & Waterproofing Coordinator",
+        "execution": "Building Envelope, Roofing & Waterproofing Specialist",
+        "verification": "Building Envelope, Roofing & Waterproofing Verification Specialist"
+      }
+    },
+    "D156": {
+      "id": "D156",
+      "facility": "F10",
+      "name": "Mechanical, Electrical & Plumbing Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized mep coordination work, and verify the agreed deliverable.",
+      "output": "Coordinated service layouts and conflict register",
+      "activation": "When a task requires mep coordination.",
+      "trigger": "/embas D156",
+      "routing_terms": [
+        "mep coordination",
+        "building services",
+        "plumbing design"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Mechanical, Electrical & Plumbing Coordination Coordinator",
+        "execution": "Mechanical, Electrical & Plumbing Coordination Specialist",
+        "verification": "Mechanical, Electrical & Plumbing Coordination Verification Specialist"
+      }
+    },
+    "D157": {
+      "id": "D157",
+      "facility": "F10",
+      "name": "BIM, CAD & Drawing Management",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized bim work, and verify the agreed deliverable.",
+      "output": "Versioned model, drawing index and clash report",
+      "activation": "When a task requires bim.",
+      "trigger": "/embas D157",
+      "routing_terms": [
+        "bim",
+        "building information modeling",
+        "construction drawings"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "BIM, CAD & Drawing Management Coordinator",
+        "execution": "BIM, CAD & Drawing Management Specialist",
+        "verification": "BIM, CAD & Drawing Management Verification Specialist"
+      }
+    },
+    "D158": {
+      "id": "D158",
+      "facility": "F10",
+      "name": "Quantity Surveying & Cost Estimation",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized quantity surveying work, and verify the agreed deliverable.",
+      "output": "Traceable quantity takeoff and estimate assumptions",
+      "activation": "When a task requires quantity surveying.",
+      "trigger": "/embas D158",
+      "routing_terms": [
+        "quantity surveying",
+        "construction estimate",
+        "bill of quantities"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Quantity Surveying & Cost Estimation Coordinator",
+        "execution": "Quantity Surveying & Cost Estimation Specialist",
+        "verification": "Quantity Surveying & Cost Estimation Verification Specialist"
+      }
+    },
+    "D159": {
+      "id": "D159",
+      "facility": "F10",
+      "name": "Construction Planning, Methods & Site Logistics",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized construction planning work, and verify the agreed deliverable.",
+      "output": "Sequenced work packages and documented interfaces",
+      "activation": "When a task requires construction planning.",
+      "trigger": "/embas D159",
+      "routing_terms": [
+        "construction planning",
+        "site logistics",
+        "construction sequencing"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Construction Planning, Methods & Site Logistics Coordinator",
+        "execution": "Construction Planning, Methods & Site Logistics Specialist",
+        "verification": "Construction Planning, Methods & Site Logistics Verification Specialist"
+      }
+    },
+    "D160": {
+      "id": "D160",
+      "facility": "F10",
+      "name": "Construction Health, Safety & Environmental Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized construction safety work, and verify the agreed deliverable.",
+      "output": "Risk register and qualified site review handoff",
+      "activation": "When a task requires construction safety.",
+      "trigger": "/embas D160",
+      "routing_terms": [
+        "construction safety",
+        "site safety"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Construction Health, Safety & Environmental Coordination Coordinator",
+        "execution": "Construction Health, Safety & Environmental Coordination Specialist",
+        "verification": "Construction Health, Safety & Environmental Coordination Verification Specialist"
+      }
+    },
+    "D161": {
+      "id": "D161",
+      "facility": "F10",
+      "name": "Permits, Codes & Inspection Coordination",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized building permit work, and verify the agreed deliverable.",
+      "output": "Jurisdiction-specific requirement and approval tracker",
+      "activation": "When a task requires building permit.",
+      "trigger": "/embas D161",
+      "routing_terms": [
+        "building permit",
+        "building code",
+        "site inspection"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Permits, Codes & Inspection Coordination Coordinator",
+        "execution": "Permits, Codes & Inspection Coordination Specialist",
+        "verification": "Permits, Codes & Inspection Coordination Verification Specialist"
+      }
+    },
+    "D162": {
+      "id": "D162",
+      "facility": "F10",
+      "name": "Sustainable Buildings, Energy & Materials",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized sustainable construction work, and verify the agreed deliverable.",
+      "output": "Energy and material trade-off report with inputs and review",
+      "activation": "When a task requires sustainable construction.",
+      "trigger": "/embas D162",
+      "routing_terms": [
+        "sustainable construction",
+        "building energy"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Sustainable Buildings, Energy & Materials Coordinator",
+        "execution": "Sustainable Buildings, Energy & Materials Specialist",
+        "verification": "Sustainable Buildings, Energy & Materials Verification Specialist"
+      }
+    },
+    "D163": {
+      "id": "D163",
+      "facility": "F10",
+      "name": "Commissioning, Defects & Handover",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized building commissioning work, and verify the agreed deliverable.",
+      "output": "Verified commissioning checklist, defects and handover records",
+      "activation": "When a task requires building commissioning.",
+      "trigger": "/embas D163",
+      "routing_terms": [
+        "building commissioning",
+        "snagging",
+        "construction handover"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Commissioning, Defects & Handover Coordinator",
+        "execution": "Commissioning, Defects & Handover Specialist",
+        "verification": "Commissioning, Defects & Handover Verification Specialist"
+      }
+    },
+    "D164": {
+      "id": "D164",
+      "facility": "F10",
+      "name": "Renovation, Rehabilitation & Conservation",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized building renovation work, and verify the agreed deliverable.",
+      "output": "Condition baseline, approved scope and preservation report",
+      "activation": "When a task requires building renovation.",
+      "trigger": "/embas D164",
+      "routing_terms": [
+        "building renovation",
+        "building rehabilitation",
+        "heritage construction"
+      ],
+      "audit_programme": "D48",
+      "role_titles": {
+        "angel": "Renovation, Rehabilitation & Conservation Coordinator",
+        "execution": "Renovation, Rehabilitation & Conservation Specialist",
+        "verification": "Renovation, Rehabilitation & Conservation Verification Specialist"
+      }
+    },
+    "D165": {
+      "id": "D165",
+      "facility": "F11",
+      "name": "Circuit Design, Simulation & Verification",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized circuit design work, and verify the agreed deliverable.",
+      "output": "Traceable schematic, simulations and operating assumptions",
+      "activation": "When a task requires circuit design.",
+      "trigger": "/embas D165",
+      "routing_terms": [
+        "circuit design",
+        "electrical engineering",
+        "circuit simulation"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Circuit Design, Simulation & Verification Coordinator",
+        "execution": "Circuit Design, Simulation & Verification Specialist",
+        "verification": "Circuit Design, Simulation & Verification Verification Specialist"
+      }
+    },
+    "D166": {
+      "id": "D166",
+      "facility": "F11",
+      "name": "PCB Layout, Signal Integrity & Power Integrity",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized pcb layout work, and verify the agreed deliverable.",
+      "output": "Versioned PCB data with review and documented constraints",
+      "activation": "When a task requires pcb layout.",
+      "trigger": "/embas D166",
+      "routing_terms": [
+        "pcb layout",
+        "signal integrity",
+        "power integrity"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "PCB Layout, Signal Integrity & Power Integrity Coordinator",
+        "execution": "PCB Layout, Signal Integrity & Power Integrity Specialist",
+        "verification": "PCB Layout, Signal Integrity & Power Integrity Verification Specialist"
+      }
+    },
+    "D167": {
+      "id": "D167",
+      "facility": "F11",
+      "name": "Analog Electronics & Signal Conditioning",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized analog electronics work, and verify the agreed deliverable.",
+      "output": "Measured transfer functions and noise limits on approved fixtures",
+      "activation": "When a task requires analog electronics.",
+      "trigger": "/embas D167",
+      "routing_terms": [
+        "analog electronics",
+        "signal conditioning"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Analog Electronics & Signal Conditioning Coordinator",
+        "execution": "Analog Electronics & Signal Conditioning Specialist",
+        "verification": "Analog Electronics & Signal Conditioning Verification Specialist"
+      }
+    },
+    "D168": {
+      "id": "D168",
+      "facility": "F11",
+      "name": "Digital Electronics & Logic Design",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized digital electronics work, and verify the agreed deliverable.",
+      "output": "Logic design and timing verification report",
+      "activation": "When a task requires digital electronics.",
+      "trigger": "/embas D168",
+      "routing_terms": [
+        "digital electronics",
+        "digital logic"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Digital Electronics & Logic Design Coordinator",
+        "execution": "Digital Electronics & Logic Design Specialist",
+        "verification": "Digital Electronics & Logic Design Verification Specialist"
+      }
+    },
+    "D169": {
+      "id": "D169",
+      "facility": "F11",
+      "name": "Embedded Systems & Firmware Integration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized embedded systems work, and verify the agreed deliverable.",
+      "output": "Versioned firmware and bench test matrix",
+      "activation": "When a task requires embedded systems.",
+      "trigger": "/embas D169",
+      "routing_terms": [
+        "embedded systems",
+        "firmware integration"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Embedded Systems & Firmware Integration Coordinator",
+        "execution": "Embedded Systems & Firmware Integration Specialist",
+        "verification": "Embedded Systems & Firmware Integration Verification Specialist"
+      }
+    },
+    "D170": {
+      "id": "D170",
+      "facility": "F11",
+      "name": "Power Electronics, Conversion & Motor Drives",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized power electronics work, and verify the agreed deliverable.",
+      "output": "Reviewed architecture and simulator or qualified bench results",
+      "activation": "When a task requires power electronics.",
+      "trigger": "/embas D170",
+      "routing_terms": [
+        "power electronics",
+        "motor drive",
+        "power converter"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Power Electronics, Conversion & Motor Drives Coordinator",
+        "execution": "Power Electronics, Conversion & Motor Drives Specialist",
+        "verification": "Power Electronics, Conversion & Motor Drives Verification Specialist"
+      }
+    },
+    "D171": {
+      "id": "D171",
+      "facility": "F11",
+      "name": "Electrical Distribution, Protection & Load Planning",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized electrical distribution work, and verify the agreed deliverable.",
+      "output": "Calculated load and protection review for qualified sign-off",
+      "activation": "When a task requires electrical distribution.",
+      "trigger": "/embas D171",
+      "routing_terms": [
+        "electrical distribution",
+        "load planning",
+        "circuit protection"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Electrical Distribution, Protection & Load Planning Coordinator",
+        "execution": "Electrical Distribution, Protection & Load Planning Specialist",
+        "verification": "Electrical Distribution, Protection & Load Planning Verification Specialist"
+      }
+    },
+    "D172": {
+      "id": "D172",
+      "facility": "F11",
+      "name": "Instrumentation, Sensors & Calibration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized instrumentation work, and verify the agreed deliverable.",
+      "output": "Calibrated measurements and traceable uncertainty",
+      "activation": "When a task requires instrumentation.",
+      "trigger": "/embas D172",
+      "routing_terms": [
+        "instrumentation",
+        "sensor calibration"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Instrumentation, Sensors & Calibration Coordinator",
+        "execution": "Instrumentation, Sensors & Calibration Specialist",
+        "verification": "Instrumentation, Sensors & Calibration Verification Specialist"
+      }
+    },
+    "D173": {
+      "id": "D173",
+      "facility": "F11",
+      "name": "Controls, PLCs & Industrial Automation",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized plc work, and verify the agreed deliverable.",
+      "output": "State/sequence model and simulated fault-recovery checks",
+      "activation": "When a task requires plc.",
+      "trigger": "/embas D173",
+      "routing_terms": [
+        "plc",
+        "industrial controls"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Controls, PLCs & Industrial Automation Coordinator",
+        "execution": "Controls, PLCs & Industrial Automation Specialist",
+        "verification": "Controls, PLCs & Industrial Automation Verification Specialist"
+      }
+    },
+    "D174": {
+      "id": "D174",
+      "facility": "F11",
+      "name": "RF, Antennas & Wireless Design",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized rf engineering work, and verify the agreed deliverable.",
+      "output": "Tested RF design assumptions and regulatory review inputs",
+      "activation": "When a task requires rf engineering.",
+      "trigger": "/embas D174",
+      "routing_terms": [
+        "rf engineering",
+        "antenna design",
+        "wireless circuit"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "RF, Antennas & Wireless Design Coordinator",
+        "execution": "RF, Antennas & Wireless Design Specialist",
+        "verification": "RF, Antennas & Wireless Design Verification Specialist"
+      }
+    },
+    "D175": {
+      "id": "D175",
+      "facility": "F11",
+      "name": "EMC, EMI & Electrical Compliance",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized emc work, and verify the agreed deliverable.",
+      "output": "Emission/immunity test matrix and compliance evidence",
+      "activation": "When a task requires emc.",
+      "trigger": "/embas D175",
+      "routing_terms": [
+        "emc",
+        "emi",
+        "electrical compliance"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "EMC, EMI & Electrical Compliance Coordinator",
+        "execution": "EMC, EMI & Electrical Compliance Specialist",
+        "verification": "EMC, EMI & Electrical Compliance Verification Specialist"
+      }
+    },
+    "D176": {
+      "id": "D176",
+      "facility": "F11",
+      "name": "Electrical Safety, Isolation & Grounding Reviews",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized electrical safety work, and verify the agreed deliverable.",
+      "output": "Qualified review checklist and approved safety boundaries",
+      "activation": "When a task requires electrical safety.",
+      "trigger": "/embas D176",
+      "routing_terms": [
+        "electrical safety",
+        "electrical isolation",
+        "grounding review"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Electrical Safety, Isolation & Grounding Reviews Coordinator",
+        "execution": "Electrical Safety, Isolation & Grounding Reviews Specialist",
+        "verification": "Electrical Safety, Isolation & Grounding Reviews Verification Specialist"
+      }
+    },
+    "D177": {
+      "id": "D177",
+      "facility": "F11",
+      "name": "Electrical Test, Diagnostics & Failure Analysis",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized electronics diagnostics work, and verify the agreed deliverable.",
+      "output": "Fault isolation report with reproducible bench observations",
+      "activation": "When a task requires electronics diagnostics.",
+      "trigger": "/embas D177",
+      "routing_terms": [
+        "electronics diagnostics",
+        "electrical diagnostics",
+        "circuit failure analysis"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Electrical Test, Diagnostics & Failure Analysis Coordinator",
+        "execution": "Electrical Test, Diagnostics & Failure Analysis Specialist",
+        "verification": "Electrical Test, Diagnostics & Failure Analysis Verification Specialist"
+      }
+    },
+    "D178": {
+      "id": "D178",
+      "facility": "F11",
+      "name": "Renewable Power, Storage & Energy Interfaces",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized renewable power work, and verify the agreed deliverable.",
+      "output": "Energy interface limits and validated simulation/test record",
+      "activation": "When a task requires renewable power.",
+      "trigger": "/embas D178",
+      "routing_terms": [
+        "renewable power",
+        "battery storage",
+        "energy interface"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Renewable Power, Storage & Energy Interfaces Coordinator",
+        "execution": "Renewable Power, Storage & Energy Interfaces Specialist",
+        "verification": "Renewable Power, Storage & Energy Interfaces Verification Specialist"
+      }
+    },
+    "D179": {
+      "id": "D179",
+      "facility": "F11",
+      "name": "Electronics Manufacturing, DFM & DFT",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized electronics manufacturing work, and verify the agreed deliverable.",
+      "output": "Design-for-manufacture/test review and first-article checklist",
+      "activation": "When a task requires electronics manufacturing.",
+      "trigger": "/embas D179",
+      "routing_terms": [
+        "electronics manufacturing",
+        "dfm",
+        "dft"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Electronics Manufacturing, DFM & DFT Coordinator",
+        "execution": "Electronics Manufacturing, DFM & DFT Specialist",
+        "verification": "Electronics Manufacturing, DFM & DFT Verification Specialist"
+      }
+    },
+    "D180": {
+      "id": "D180",
+      "facility": "F11",
+      "name": "Maintenance, Commissioning & Lifecycle Electrical",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized electrical commissioning work, and verify the agreed deliverable.",
+      "output": "Accepted commissioning and maintenance record",
+      "activation": "When a task requires electrical commissioning.",
+      "trigger": "/embas D180",
+      "routing_terms": [
+        "electrical commissioning",
+        "electrical maintenance"
+      ],
+      "audit_programme": "D74",
+      "role_titles": {
+        "angel": "Maintenance, Commissioning & Lifecycle Electrical Coordinator",
+        "execution": "Maintenance, Commissioning & Lifecycle Electrical Specialist",
+        "verification": "Maintenance, Commissioning & Lifecycle Electrical Verification Specialist"
+      }
+    },
+    "D181": {
+      "id": "D181",
+      "facility": "F12",
+      "name": "Executive Operations & Office Administration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized office administration work, and verify the agreed deliverable.",
+      "output": "Office operating brief with review owners",
+      "activation": "When a task requires office administration.",
+      "trigger": "/embas D181",
+      "routing_terms": [
+        "office administration",
+        "management administration",
+        "executive operations"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Executive Operations & Office Administration Coordinator",
+        "execution": "Executive Operations & Office Administration Specialist",
+        "verification": "Executive Operations & Office Administration Verification Specialist"
+      }
+    },
+    "D182": {
+      "id": "D182",
+      "facility": "F12",
+      "name": "Programme Management & Delivery Governance",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized programme management work, and verify the agreed deliverable.",
+      "output": "Milestone and dependency register with decision records",
+      "activation": "When a task requires programme management.",
+      "trigger": "/embas D182",
+      "routing_terms": [
+        "programme management",
+        "program management",
+        "delivery governance"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Programme Management & Delivery Governance Coordinator",
+        "execution": "Programme Management & Delivery Governance Specialist",
+        "verification": "Programme Management & Delivery Governance Verification Specialist"
+      }
+    },
+    "D183": {
+      "id": "D183",
+      "facility": "F12",
+      "name": "People Operations & Workforce Planning",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized people operations work, and verify the agreed deliverable.",
+      "output": "Scoped workforce plan and authorized process documentation",
+      "activation": "When a task requires people operations.",
+      "trigger": "/embas D183",
+      "routing_terms": [
+        "people operations",
+        "workforce planning"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "People Operations & Workforce Planning Coordinator",
+        "execution": "People Operations & Workforce Planning Specialist",
+        "verification": "People Operations & Workforce Planning Verification Specialist"
+      }
+    },
+    "D184": {
+      "id": "D184",
+      "facility": "F12",
+      "name": "Finance Administration, Budgeting & Controls",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized finance administration work, and verify the agreed deliverable.",
+      "output": "Budget, approvals and reconciled expenditure schedule",
+      "activation": "When a task requires finance administration.",
+      "trigger": "/embas D184",
+      "routing_terms": [
+        "finance administration",
+        "administrative budgeting",
+        "budget controls"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Finance Administration, Budgeting & Controls Coordinator",
+        "execution": "Finance Administration, Budgeting & Controls Specialist",
+        "verification": "Finance Administration, Budgeting & Controls Verification Specialist"
+      }
+    },
+    "D185": {
+      "id": "D185",
+      "facility": "F12",
+      "name": "Procurement Administration & Vendor Management",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized procurement administration work, and verify the agreed deliverable.",
+      "output": "Approved vendor register and purchase evidence",
+      "activation": "When a task requires procurement administration.",
+      "trigger": "/embas D185",
+      "routing_terms": [
+        "procurement administration",
+        "vendor management"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Procurement Administration & Vendor Management Coordinator",
+        "execution": "Procurement Administration & Vendor Management Specialist",
+        "verification": "Procurement Administration & Vendor Management Verification Specialist"
+      }
+    },
+    "D186": {
+      "id": "D186",
+      "facility": "F12",
+      "name": "Records, Documentation & Knowledge Management",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized records management work, and verify the agreed deliverable.",
+      "output": "Versioned records index, ownership and retention rules",
+      "activation": "When a task requires records management.",
+      "trigger": "/embas D186",
+      "routing_terms": [
+        "records management",
+        "document control",
+        "knowledge management"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Records, Documentation & Knowledge Management Coordinator",
+        "execution": "Records, Documentation & Knowledge Management Specialist",
+        "verification": "Records, Documentation & Knowledge Management Verification Specialist"
+      }
+    },
+    "D187": {
+      "id": "D187",
+      "facility": "F12",
+      "name": "Calendar, Meetings & Secretariat Services",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized meeting administration work, and verify the agreed deliverable.",
+      "output": "Agenda, action owners and controlled meeting record",
+      "activation": "When a task requires meeting administration.",
+      "trigger": "/embas D187",
+      "routing_terms": [
+        "meeting administration",
+        "secretariat",
+        "calendar management"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Calendar, Meetings & Secretariat Services Coordinator",
+        "execution": "Calendar, Meetings & Secretariat Services Specialist",
+        "verification": "Calendar, Meetings & Secretariat Services Verification Specialist"
+      }
+    },
+    "D188": {
+      "id": "D188",
+      "facility": "F12",
+      "name": "Policies, Procedures & Compliance Operations",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized policy administration work, and verify the agreed deliverable.",
+      "output": "Traceable procedure pack and review schedule",
+      "activation": "When a task requires policy administration.",
+      "trigger": "/embas D188",
+      "routing_terms": [
+        "policy administration",
+        "compliance operations",
+        "standard operating procedure"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Policies, Procedures & Compliance Operations Coordinator",
+        "execution": "Policies, Procedures & Compliance Operations Specialist",
+        "verification": "Policies, Procedures & Compliance Operations Verification Specialist"
+      }
+    },
+    "D189": {
+      "id": "D189",
+      "facility": "F12",
+      "name": "Asset, Facilities & Inventory Administration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized asset administration work, and verify the agreed deliverable.",
+      "output": "Verified asset register and responsibility assignments",
+      "activation": "When a task requires asset administration.",
+      "trigger": "/embas D189",
+      "routing_terms": [
+        "asset administration",
+        "facilities administration",
+        "inventory management"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Asset, Facilities & Inventory Administration Coordinator",
+        "execution": "Asset, Facilities & Inventory Administration Specialist",
+        "verification": "Asset, Facilities & Inventory Administration Verification Specialist"
+      }
+    },
+    "D190": {
+      "id": "D190",
+      "facility": "F12",
+      "name": "Travel, Events & Logistics Administration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized travel administration work, and verify the agreed deliverable.",
+      "output": "Authorized itinerary, expense record and fallback plan",
+      "activation": "When a task requires travel administration.",
+      "trigger": "/embas D190",
+      "routing_terms": [
+        "travel administration",
+        "event logistics"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Travel, Events & Logistics Administration Coordinator",
+        "execution": "Travel, Events & Logistics Administration Specialist",
+        "verification": "Travel, Events & Logistics Administration Verification Specialist"
+      }
+    },
+    "D191": {
+      "id": "D191",
+      "facility": "F12",
+      "name": "Customer Operations & Service Administration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized customer operations work, and verify the agreed deliverable.",
+      "output": "Service workflow, response targets and issue escalation",
+      "activation": "When a task requires customer operations.",
+      "trigger": "/embas D191",
+      "routing_terms": [
+        "customer operations",
+        "service administration"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Customer Operations & Service Administration Coordinator",
+        "execution": "Customer Operations & Service Administration Specialist",
+        "verification": "Customer Operations & Service Administration Verification Specialist"
+      }
+    },
+    "D192": {
+      "id": "D192",
+      "facility": "F12",
+      "name": "Performance Reporting, Metrics & Process Improvement",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized management reporting work, and verify the agreed deliverable.",
+      "output": "Metric definitions, baseline and validated improvement evidence",
+      "activation": "When a task requires management reporting.",
+      "trigger": "/embas D192",
+      "routing_terms": [
+        "management reporting",
+        "process improvement",
+        "kpi reporting"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Performance Reporting, Metrics & Process Improvement Coordinator",
+        "execution": "Performance Reporting, Metrics & Process Improvement Specialist",
+        "verification": "Performance Reporting, Metrics & Process Improvement Verification Specialist"
+      }
+    },
+    "D193": {
+      "id": "D193",
+      "facility": "F12",
+      "name": "Change Management & Internal Communications",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized change management work, and verify the agreed deliverable.",
+      "output": "Impact assessment, audience plan and feedback log",
+      "activation": "When a task requires change management.",
+      "trigger": "/embas D193",
+      "routing_terms": [
+        "change management",
+        "internal communications"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Change Management & Internal Communications Coordinator",
+        "execution": "Change Management & Internal Communications Specialist",
+        "verification": "Change Management & Internal Communications Verification Specialist"
+      }
+    },
+    "D194": {
+      "id": "D194",
+      "facility": "F12",
+      "name": "Risk, Decision & Delegation Administration",
+      "origin": "EMBAS 3.1 faculty expansion",
+      "mandate": "Plan, perform authorized delegation administration work, and verify the agreed deliverable.",
+      "output": "Risk and decision register with explicit delegation limits",
+      "activation": "When a task requires delegation administration.",
+      "trigger": "/embas D194",
+      "routing_terms": [
+        "delegation administration",
+        "decision register",
+        "risk administration"
+      ],
+      "audit_programme": "D72",
+      "role_titles": {
+        "angel": "Risk, Decision & Delegation Administration Coordinator",
+        "execution": "Risk, Decision & Delegation Administration Specialist",
+        "verification": "Risk, Decision & Delegation Administration Verification Specialist"
+      }
+    }
+  },
+  "hierarchy": {
+    "master": "MASTER",
+    "intake": "TASKFUSION",
+    "facility_supervisor": "Archangel",
+    "department_coordinator": "Angel",
+    "department_roles": [
+      "execution",
+      "verification"
+    ]
+  }
+}

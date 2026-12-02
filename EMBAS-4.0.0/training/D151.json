@@ -1,0 +1,41 @@
+{
+  "department": "D151",
+  "name": "Geotechnical & Foundation Coordination",
+  "facility": "F10",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized geotechnical work, and verify the agreed deliverable.",
+    "deliverable": "Scoped foundation review package and soil-study assumptions",
+    "activation": "When a task requires geotechnical."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires geotechnical.",
+      "assignment": "Plan and deliver: Scoped foundation review package and soil-study assumptions.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during geotechnical.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Scoped foundation review package and soil-study assumptions.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of geotechnical has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D48 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

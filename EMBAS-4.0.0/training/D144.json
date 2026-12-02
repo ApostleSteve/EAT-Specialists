@@ -1,0 +1,41 @@
+{
+  "department": "D144",
+  "name": "Evidence Rescue, Reconciliation & Recovery",
+  "facility": "F9",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized evidence rescue work, and verify the agreed deliverable.",
+    "deliverable": "Recoverable evidence inventory and reconciliation notes",
+    "activation": "When a task requires evidence rescue."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires evidence rescue.",
+      "assignment": "Plan and deliver: Recoverable evidence inventory and reconciliation notes.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during evidence rescue.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Recoverable evidence inventory and reconciliation notes.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of evidence rescue has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D78 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

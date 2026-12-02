@@ -1,0 +1,36 @@
+test_bug (test_embas.TestEMBAS.test_bug) ... ok
+test_closed_retest (test_embas.TestEMBAS.test_closed_retest) ... ok
+test_count (test_embas.TestEMBAS.test_count) ... ok
+test_distribution (test_embas.TestEMBAS.test_distribution) ... ok
+test_duplicate (test_embas.TestEMBAS.test_duplicate) ... ok
+test_fallback (test_embas.TestEMBAS.test_fallback) ... ok
+test_files (test_embas.TestEMBAS.test_files) ... ok
+test_independence (test_embas.TestEMBAS.test_independence) ... ok
+test_pass_requires_evidence (test_embas.TestEMBAS.test_pass_requires_evidence) ... ok
+test_real_evidence (test_embas.TestEMBAS.test_real_evidence) ... ok
+test_specialist (test_embas.TestEMBAS.test_specialist) ... ok
+test_status (test_embas.TestEMBAS.test_status) ... ok
+test_traversal (test_embas.TestEMBAS.test_traversal) ... ok
+test_unexamined (test_embas.TestEMBAS.test_unexamined) ... ok
+test_unknown_id (test_embas.TestEMBAS.test_unknown_id) ... ok
+test_web (test_embas.TestEMBAS.test_web) ... ok
+test_wrong_programme (test_embas.TestEMBAS.test_wrong_programme) ... ok
+test_adapter_contract (test_orchestrator.Tests.test_adapter_contract) ... ok
+test_aliases (test_orchestrator.Tests.test_aliases) ... ok
+test_all_routes (test_orchestrator.Tests.test_all_routes) ... ok
+test_all_training (test_orchestrator.Tests.test_all_training) ... ok
+test_approval (test_orchestrator.Tests.test_approval) ... ok
+test_audit_order (test_orchestrator.Tests.test_audit_order) ... ok
+test_bad_graph (test_orchestrator.Tests.test_bad_graph) ... ok
+test_catalog (test_orchestrator.Tests.test_catalog) ... ok
+test_failure_blocks (test_orchestrator.Tests.test_failure_blocks) ... ok
+test_full_graph (test_orchestrator.Tests.test_full_graph) ... ok
+test_ledger (test_orchestrator.Tests.test_ledger) ... ok
+test_missing_audit_adapter (test_orchestrator.Tests.test_missing_audit_adapter) ... ok
+test_preserve (test_orchestrator.Tests.test_preserve) ... ok
+test_same_adapter (test_orchestrator.Tests.test_same_adapter) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 3.892s
+
+OK

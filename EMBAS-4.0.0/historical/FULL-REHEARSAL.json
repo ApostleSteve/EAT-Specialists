@@ -1,0 +1,2681 @@
+{
+  "mode": "rehearsal",
+  "elapsed_ms": 15.724,
+  "events": [
+    {
+      "sequence": 1,
+      "node": "TASKFUSION",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "TASKFUSION",
+        "required_output": "Preserve requirements and coordinate work"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 2,
+      "node": "MASTER",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "MASTER",
+        "required_output": "Preserve requirements and coordinate work"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 3,
+      "node": "ANG-D03",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D03",
+        "required_output": "A versioned implementation with public-interface tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 4,
+      "node": "ANG-D05",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D05",
+        "required_output": "A playable build and test results on target hardware."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 5,
+      "node": "ANG-D02",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D02",
+        "required_output": "A working UX/UI/GUI flow covering success, loading, empty, error and recovery."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 6,
+      "node": "ANG-D01",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D01",
+        "required_output": "A reviewed methods or context note with traceable references."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 7,
+      "node": "ANG-D04",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D04",
+        "required_output": "A reconciled account report with explained variances."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 8,
+      "node": "ANG-D08",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D08",
+        "required_output": "A campaign brief, approved content and measurement plan."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 9,
+      "node": "ANG-D07",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D07",
+        "required_output": "An evidence brief with an accountable domain reviewer."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 10,
+      "node": "ANG-D06",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D06",
+        "required_output": "A map layer and a coordinate-system and accuracy note."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 11,
+      "node": "ANG-D13",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D13",
+        "required_output": "A qualified opportunity record and a customer-specific offer."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 12,
+      "node": "ANG-D12",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D12",
+        "required_output": "A sourced evidence synthesis with unresolved questions."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 13,
+      "node": "ANG-D09",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D09",
+        "required_output": "A spend plan reconciled to placements and outcomes."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 14,
+      "node": "ANG-D11",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D11",
+        "required_output": "A schedule with dependencies, owners and recorded risks."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 15,
+      "node": "ANG-D10",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D10",
+        "required_output": "A prioritised product brief with acceptance criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 16,
+      "node": "ANG-D14",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D14",
+        "required_output": "A reviewed defensive configuration and verified fixes."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 17,
+      "node": "ANG-D17",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D17",
+        "required_output": "A reproducible support case and verified resolution."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 18,
+      "node": "ANG-D19",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D19",
+        "required_output": "A requirements-to-test matrix and a decision log."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 19,
+      "node": "ANG-D15",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D15",
+        "required_output": "A tested immersive interaction on the target device."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 20,
+      "node": "ANG-D16",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D16",
+        "required_output": "A cross-disciplinary work product assigned to a named specialist."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 21,
+      "node": "ANG-D18",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D18",
+        "required_output": "A versioned acceptance report tied to the customer requirement."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 22,
+      "node": "ANG-D26",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D26",
+        "required_output": "A data contract and quality report tied to a dataset version."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 23,
+      "node": "ANG-D21",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D21",
+        "required_output": "A release-specific licence register and third-party notices."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 24,
+      "node": "ANG-D20",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D20",
+        "required_output": "A ranked portfolio with investment limits and stop criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 25,
+      "node": "ANG-D25",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D25",
+        "required_output": "A deployable model bundle with measured quality, memory use and latency."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 26,
+      "node": "ANG-D29",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D29",
+        "required_output": "A scheduler or allocation plan benchmarked against a simple baseline."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 27,
+      "node": "ANG-D23",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D23",
+        "required_output": "A skills matrix, documented handover and observed recovery drill."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 28,
+      "node": "ANG-D27",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D27",
+        "required_output": "A versioned source index with citation accuracy and retrieval tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 29,
+      "node": "ANG-D22",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D22",
+        "required_output": "An action-permission matrix and tested human escalation path."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 30,
+      "node": "ANG-D24",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D24",
+        "required_output": "A versioned workflow that can resume work without executing a completed action twice."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 31,
+      "node": "ANG-D31",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D31",
+        "required_output": "A compatibility matrix and automated contract tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 32,
+      "node": "ANG-D28",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D28",
+        "required_output": "A model comparison by task, device and language with explicit pass criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 33,
+      "node": "ANG-D32",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D32",
+        "required_output": "A job-success dashboard, alert rules and incident playbook."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 34,
+      "node": "ANG-D34",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D34",
+        "required_output": "An access map, deletion test and least-privilege verification."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 35,
+      "node": "ANG-D36",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D36",
+        "required_output": "A device image with measured boot time, memory use and offline behaviour."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 36,
+      "node": "ANG-D37",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D37",
+        "required_output": "A tested prototype and calibration report against a reference instrument."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 37,
+      "node": "ANG-D30",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D30",
+        "required_output": "A reproducible build from a clean machine and pinned inputs."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 38,
+      "node": "ANG-D35",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D35",
+        "required_output": "A recovery drill with measured recovery time and data loss."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 39,
+      "node": "ANG-D44",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D44",
+        "required_output": "A task-based accessibility report with keyboard and assistive-technology results."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 40,
+      "node": "ANG-D43",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D43",
+        "required_output": "A timestamped scene and speech index evaluated on representative recordings."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 41,
+      "node": "ANG-D38",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D38",
+        "required_output": "A measured power budget, load profile and backup-runtime report."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 42,
+      "node": "ANG-D42",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D42",
+        "required_output": "A playable export on each target device with measured audio-video timing."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 43,
+      "node": "ANG-D39",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D39",
+        "required_output": "A control specification and hardware-in-the-loop test report."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 44,
+      "node": "ANG-D41",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D41",
+        "required_output": "A calibrated model with its error range and limits of use."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 45,
+      "node": "ANG-D33",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D33",
+        "required_output": "A signed release manifest, staged rollout and rollback rehearsal."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 46,
+      "node": "ANG-D40",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D40",
+        "required_output": "Manufacturing drawings, a bill of materials and a verified first article."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 47,
+      "node": "ANG-D45",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D45",
+        "required_output": "A reviewed glossary and locale-specific acceptance set."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 48,
+      "node": "ANG-D47",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D47",
+        "required_output": "A supplier scorecard and tested alternative for critical dependencies."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 49,
+      "node": "ANG-D53",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D53",
+        "required_output": "A prioritised critique and comparable before/after views of the improved interaction."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 50,
+      "node": "ANG-D51",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D51",
+        "required_output": "A selected art direction and a responsive page with real content and a working primary action."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 51,
+      "node": "ANG-D52",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D52",
+        "required_output": "A labelled cutaway or isometric diagram, keyboard-accessible controls, component descriptions and a static fallback."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 52,
+      "node": "ANG-D50",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D50",
+        "required_output": "A load-tested capacity plan showing unit cost at several demand levels."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 53,
+      "node": "ANG-D49",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D49",
+        "required_output": "A field acceptance report, service procedure and fault feedback record."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 54,
+      "node": "ANG-D55",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D55",
+        "required_output": "A behaviour specification, regression evidence, a reviewed implementation and concise design decisions."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 55,
+      "node": "ANG-D54",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D54",
+        "required_output": "A minimal patch, a user-visible regression check and a short explanation of the complexity avoided."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 56,
+      "node": "ANG-D46",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D46",
+        "required_output": "A verifiable source-to-export record and immutable original identifier."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 57,
+      "node": "EXEC-D01",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D01",
+        "required_output": "A reviewed methods or context note with traceable references."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 58,
+      "node": "EXEC-D05",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D05",
+        "required_output": "A playable build and test results on target hardware."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 59,
+      "node": "EXEC-D02",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D02",
+        "required_output": "A working UX/UI/GUI flow covering success, loading, empty, error and recovery."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 60,
+      "node": "EXEC-D04",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D04",
+        "required_output": "A reconciled account report with explained variances."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 61,
+      "node": "EXEC-D08",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D08",
+        "required_output": "A campaign brief, approved content and measurement plan."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 62,
+      "node": "EXEC-D09",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D09",
+        "required_output": "A spend plan reconciled to placements and outcomes."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 63,
+      "node": "EXEC-D07",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D07",
+        "required_output": "An evidence brief with an accountable domain reviewer."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 64,
+      "node": "EXEC-D03",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D03",
+        "required_output": "A versioned implementation with public-interface tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 65,
+      "node": "EXEC-D06",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D06",
+        "required_output": "A map layer and a coordinate-system and accuracy note."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 66,
+      "node": "EXEC-D16",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D16",
+        "required_output": "A cross-disciplinary work product assigned to a named specialist."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 67,
+      "node": "EXEC-D10",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D10",
+        "required_output": "A prioritised product brief with acceptance criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 68,
+      "node": "EXEC-D15",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D15",
+        "required_output": "A tested immersive interaction on the target device."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 69,
+      "node": "EXEC-D14",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D14",
+        "required_output": "A reviewed defensive configuration and verified fixes."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 70,
+      "node": "EXEC-D12",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D12",
+        "required_output": "A sourced evidence synthesis with unresolved questions."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 71,
+      "node": "EXEC-D13",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D13",
+        "required_output": "A qualified opportunity record and a customer-specific offer."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 72,
+      "node": "EXEC-D11",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D11",
+        "required_output": "A schedule with dependencies, owners and recorded risks."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 73,
+      "node": "EXEC-D17",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D17",
+        "required_output": "A reproducible support case and verified resolution."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 74,
+      "node": "EXEC-D18",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D18",
+        "required_output": "A versioned acceptance report tied to the customer requirement."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 75,
+      "node": "EXEC-D25",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D25",
+        "required_output": "A deployable model bundle with measured quality, memory use and latency."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 76,
+      "node": "EXEC-D24",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D24",
+        "required_output": "A versioned workflow that can resume work without executing a completed action twice."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 77,
+      "node": "EXEC-D23",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D23",
+        "required_output": "A skills matrix, documented handover and observed recovery drill."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 78,
+      "node": "EXEC-D22",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D22",
+        "required_output": "An action-permission matrix and tested human escalation path."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 79,
+      "node": "EXEC-D19",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D19",
+        "required_output": "A requirements-to-test matrix and a decision log."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 80,
+      "node": "EXEC-D26",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D26",
+        "required_output": "A data contract and quality report tied to a dataset version."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 81,
+      "node": "EXEC-D20",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D20",
+        "required_output": "A ranked portfolio with investment limits and stop criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 82,
+      "node": "EXEC-D21",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D21",
+        "required_output": "A release-specific licence register and third-party notices."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 83,
+      "node": "EXEC-D31",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D31",
+        "required_output": "A compatibility matrix and automated contract tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 84,
+      "node": "EXEC-D30",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D30",
+        "required_output": "A reproducible build from a clean machine and pinned inputs."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 85,
+      "node": "EXEC-D29",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D29",
+        "required_output": "A scheduler or allocation plan benchmarked against a simple baseline."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 86,
+      "node": "EXEC-D28",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D28",
+        "required_output": "A model comparison by task, device and language with explicit pass criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 87,
+      "node": "EXEC-D34",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D34",
+        "required_output": "An access map, deletion test and least-privilege verification."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 88,
+      "node": "EXEC-D27",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D27",
+        "required_output": "A versioned source index with citation accuracy and retrieval tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 89,
+      "node": "EXEC-D33",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D33",
+        "required_output": "A signed release manifest, staged rollout and rollback rehearsal."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 90,
+      "node": "EXEC-D32",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D32",
+        "required_output": "A job-success dashboard, alert rules and incident playbook."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 91,
+      "node": "EXEC-D39",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D39",
+        "required_output": "A control specification and hardware-in-the-loop test report."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 92,
+      "node": "EXEC-D40",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D40",
+        "required_output": "Manufacturing drawings, a bill of materials and a verified first article."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 93,
+      "node": "EXEC-D35",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D35",
+        "required_output": "A recovery drill with measured recovery time and data loss."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 94,
+      "node": "EXEC-D42",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D42",
+        "required_output": "A playable export on each target device with measured audio-video timing."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 95,
+      "node": "EXEC-D38",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D38",
+        "required_output": "A measured power budget, load profile and backup-runtime report."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 96,
+      "node": "EXEC-D37",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D37",
+        "required_output": "A tested prototype and calibration report against a reference instrument."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 97,
+      "node": "EXEC-D41",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D41",
+        "required_output": "A calibrated model with its error range and limits of use."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 98,
+      "node": "EXEC-D36",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D36",
+        "required_output": "A device image with measured boot time, memory use and offline behaviour."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 99,
+      "node": "EXEC-D44",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D44",
+        "required_output": "A task-based accessibility report with keyboard and assistive-technology results."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 100,
+      "node": "EXEC-D47",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D47",
+        "required_output": "A supplier scorecard and tested alternative for critical dependencies."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 101,
+      "node": "EXEC-D45",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D45",
+        "required_output": "A reviewed glossary and locale-specific acceptance set."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 102,
+      "node": "EXEC-D49",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D49",
+        "required_output": "A field acceptance report, service procedure and fault feedback record."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 103,
+      "node": "EXEC-D51",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D51",
+        "required_output": "A selected art direction and a responsive page with real content and a working primary action."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 104,
+      "node": "EXEC-D46",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D46",
+        "required_output": "A verifiable source-to-export record and immutable original identifier."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 105,
+      "node": "EXEC-D50",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D50",
+        "required_output": "A load-tested capacity plan showing unit cost at several demand levels."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 106,
+      "node": "EXEC-D43",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D43",
+        "required_output": "A timestamped scene and speech index evaluated on representative recordings."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 107,
+      "node": "VERIFY-D01",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D01",
+        "required_output": "A reviewed methods or context note with traceable references."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 108,
+      "node": "EXEC-D55",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D55",
+        "required_output": "A behaviour specification, regression evidence, a reviewed implementation and concise design decisions."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 109,
+      "node": "EXEC-D53",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D53",
+        "required_output": "A prioritised critique and comparable before/after views of the improved interaction."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 110,
+      "node": "EXEC-D52",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D52",
+        "required_output": "A labelled cutaway or isometric diagram, keyboard-accessible controls, component descriptions and a static fallback."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 111,
+      "node": "VERIFY-D02",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D02",
+        "required_output": "A working UX/UI/GUI flow covering success, loading, empty, error and recovery."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 112,
+      "node": "VERIFY-D03",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D03",
+        "required_output": "A versioned implementation with public-interface tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 113,
+      "node": "VERIFY-D04",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D04",
+        "required_output": "A reconciled account report with explained variances."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 114,
+      "node": "EXEC-D54",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D54",
+        "required_output": "A minimal patch, a user-visible regression check and a short explanation of the complexity avoided."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 115,
+      "node": "VERIFY-D05",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D05",
+        "required_output": "A playable build and test results on target hardware."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 116,
+      "node": "VERIFY-D08",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D08",
+        "required_output": "A campaign brief, approved content and measurement plan."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 117,
+      "node": "VERIFY-D09",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D09",
+        "required_output": "A spend plan reconciled to placements and outcomes."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 118,
+      "node": "VERIFY-D07",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D07",
+        "required_output": "An evidence brief with an accountable domain reviewer."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 119,
+      "node": "VERIFY-D06",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D06",
+        "required_output": "A map layer and a coordinate-system and accuracy note."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 120,
+      "node": "VERIFY-D13",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D13",
+        "required_output": "A qualified opportunity record and a customer-specific offer."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 121,
+      "node": "VERIFY-D10",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D10",
+        "required_output": "A prioritised product brief with acceptance criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 122,
+      "node": "VERIFY-D12",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D12",
+        "required_output": "A sourced evidence synthesis with unresolved questions."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 123,
+      "node": "VERIFY-D11",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D11",
+        "required_output": "A schedule with dependencies, owners and recorded risks."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 124,
+      "node": "VERIFY-D17",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D17",
+        "required_output": "A reproducible support case and verified resolution."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 125,
+      "node": "VERIFY-D16",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D16",
+        "required_output": "A cross-disciplinary work product assigned to a named specialist."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 126,
+      "node": "VERIFY-D21",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D21",
+        "required_output": "A release-specific licence register and third-party notices."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 127,
+      "node": "VERIFY-D20",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D20",
+        "required_output": "A ranked portfolio with investment limits and stop criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 128,
+      "node": "VERIFY-D15",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D15",
+        "required_output": "A tested immersive interaction on the target device."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 129,
+      "node": "VERIFY-D19",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D19",
+        "required_output": "A requirements-to-test matrix and a decision log."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 130,
+      "node": "VERIFY-D18",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D18",
+        "required_output": "A versioned acceptance report tied to the customer requirement."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 131,
+      "node": "VERIFY-D14",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D14",
+        "required_output": "A reviewed defensive configuration and verified fixes."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 132,
+      "node": "VERIFY-D26",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D26",
+        "required_output": "A data contract and quality report tied to a dataset version."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 133,
+      "node": "VERIFY-D27",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D27",
+        "required_output": "A versioned source index with citation accuracy and retrieval tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 134,
+      "node": "VERIFY-D29",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D29",
+        "required_output": "A scheduler or allocation plan benchmarked against a simple baseline."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 135,
+      "node": "VERIFY-D22",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D22",
+        "required_output": "An action-permission matrix and tested human escalation path."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 136,
+      "node": "VERIFY-D23",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D23",
+        "required_output": "A skills matrix, documented handover and observed recovery drill."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 137,
+      "node": "VERIFY-D28",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D28",
+        "required_output": "A model comparison by task, device and language with explicit pass criteria."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 138,
+      "node": "VERIFY-D24",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D24",
+        "required_output": "A versioned workflow that can resume work without executing a completed action twice."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 139,
+      "node": "VERIFY-D25",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D25",
+        "required_output": "A deployable model bundle with measured quality, memory use and latency."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 140,
+      "node": "VERIFY-D34",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D34",
+        "required_output": "An access map, deletion test and least-privilege verification."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 141,
+      "node": "VERIFY-D31",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D31",
+        "required_output": "A compatibility matrix and automated contract tests."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 142,
+      "node": "VERIFY-D37",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D37",
+        "required_output": "A tested prototype and calibration report against a reference instrument."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 143,
+      "node": "VERIFY-D35",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D35",
+        "required_output": "A recovery drill with measured recovery time and data loss."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 144,
+      "node": "VERIFY-D36",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D36",
+        "required_output": "A device image with measured boot time, memory use and offline behaviour."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 145,
+      "node": "VERIFY-D32",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D32",
+        "required_output": "A job-success dashboard, alert rules and incident playbook."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 146,
+      "node": "VERIFY-D33",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D33",
+        "required_output": "A signed release manifest, staged rollout and rollback rehearsal."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 147,
+      "node": "VERIFY-D30",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D30",
+        "required_output": "A reproducible build from a clean machine and pinned inputs."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 148,
+      "node": "VERIFY-D42",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D42",
+        "required_output": "A playable export on each target device with measured audio-video timing."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 149,
+      "node": "VERIFY-D45",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D45",
+        "required_output": "A reviewed glossary and locale-specific acceptance set."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 150,
+      "node": "VERIFY-D40",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D40",
+        "required_output": "Manufacturing drawings, a bill of materials and a verified first article."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 151,
+      "node": "VERIFY-D39",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D39",
+        "required_output": "A control specification and hardware-in-the-loop test report."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 152,
+      "node": "VERIFY-D44",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D44",
+        "required_output": "A task-based accessibility report with keyboard and assistive-technology results."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 153,
+      "node": "VERIFY-D41",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D41",
+        "required_output": "A calibrated model with its error range and limits of use."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 154,
+      "node": "VERIFY-D43",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D43",
+        "required_output": "A timestamped scene and speech index evaluated on representative recordings."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 155,
+      "node": "VERIFY-D38",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D38",
+        "required_output": "A measured power budget, load profile and backup-runtime report."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 156,
+      "node": "VERIFY-D51",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D51",
+        "required_output": "A selected art direction and a responsive page with real content and a working primary action."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 157,
+      "node": "VERIFY-D52",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D52",
+        "required_output": "A labelled cutaway or isometric diagram, keyboard-accessible controls, component descriptions and a static fallback."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 158,
+      "node": "VERIFY-D53",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D53",
+        "required_output": "A prioritised critique and comparable before/after views of the improved interaction."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 159,
+      "node": "VERIFY-D49",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D49",
+        "required_output": "A field acceptance report, service procedure and fault feedback record."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 160,
+      "node": "VERIFY-D50",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D50",
+        "required_output": "A load-tested capacity plan showing unit cost at several demand levels."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 161,
+      "node": "VERIFY-D47",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D47",
+        "required_output": "A supplier scorecard and tested alternative for critical dependencies."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 162,
+      "node": "VERIFY-D46",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D46",
+        "required_output": "A verifiable source-to-export record and immutable original identifier."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 163,
+      "node": "ARCH-F3",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ARCH-F3",
+        "required_output": "Deliver a versioned data/model record, evaluation set, quality breakdown, compute measurements and rules for human intervention."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 164,
+      "node": "VERIFY-D55",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D55",
+        "required_output": "A behaviour specification, regression evidence, a reviewed implementation and concise design decisions."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 165,
+      "node": "ARCH-F5",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ARCH-F5",
+        "required_output": "Deliver drawings or device configuration, calibration records, operating envelope, trial results, service procedures and unresolved limitations."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 166,
+      "node": "ARCH-F4",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ARCH-F4",
+        "required_output": "Deliver working interfaces or media, before/after evidence, editable source, keyboard behaviour, asset lineage and export specifications."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 167,
+      "node": "VERIFY-D54",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D54",
+        "required_output": "A minimal patch, a user-visible regression check and a short explanation of the complexity avoided."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 168,
+      "node": "ARCH-F1",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ARCH-F1",
+        "required_output": "Issue a product brief, budget envelope, rights constraints, accountable owner and stop criteria. Send the brief to Systems Architecture and the relevant build lead."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 169,
+      "node": "ARCH-F2",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ARCH-F2",
+        "required_output": "Deliver the versioned build, test results, recovery procedure, support notes and a manifest. Send evidence to the relevant audit departments at the agreed release boundary."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 170,
+      "node": "ANG-D48",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D48",
+        "required_output": "A hazard register, verification evidence and an accountable sign-off."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 171,
+      "node": "ANG-D61",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D61",
+        "required_output": "Lineage map, reconciliation counts and exception log"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 172,
+      "node": "ANG-D62",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D62",
+        "required_output": "Decision record, reviewed change and test evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 173,
+      "node": "ANG-D59",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D59",
+        "required_output": "Dataset version, independent evaluation and limitations"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 174,
+      "node": "ANG-D56",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D56",
+        "required_output": "Redacted control evidence, affected version and fix verification"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 175,
+      "node": "ANG-D60",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D60",
+        "required_output": "Job traces, approval IDs and duplicate-action checks"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 176,
+      "node": "ANG-D58",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D58",
+        "required_output": "Data map, retention schedule and deletion receipts"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 177,
+      "node": "ANG-D57",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D57",
+        "required_output": "Role matrix, access review and redacted denial evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 178,
+      "node": "ANG-D63",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D63",
+        "required_output": "Component inventory, source hashes and exception records"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 179,
+      "node": "ANG-D66",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D66",
+        "required_output": "Restore log, integrity checks and measured recovery results"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 180,
+      "node": "ANG-D70",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D70",
+        "required_output": "Reconciliation sheet, exception values and independent review"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 181,
+      "node": "ANG-D65",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D65",
+        "required_output": "Incident timeline, alert evidence and recurrence review"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 182,
+      "node": "ANG-D64",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D64",
+        "required_output": "Build manifest, hash records and rollback evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 183,
+      "node": "ANG-D69",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D69",
+        "required_output": "Source-to-export chain, rights record and approval reference"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 184,
+      "node": "ANG-D68",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D68",
+        "required_output": "Source comparison, locale review and sign-off record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 185,
+      "node": "ANG-D71",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D71",
+        "required_output": "Bid evaluation, acceptance records and vendor exceptions"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 186,
+      "node": "ANG-D67",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D67",
+        "required_output": "Observed task record, focus order, defect evidence and retest"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 187,
+      "node": "ANG-D76",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D76",
+        "required_output": "Benchmark inputs, results, unit-cost calculation and limitations"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 188,
+      "node": "ANG-D78",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D78",
+        "required_output": "Quality review, reopened findings and escalation record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 189,
+      "node": "ANG-D75",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D75",
+        "required_output": "Load measurements, site observations and signed field trial"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 190,
+      "node": "ANG-D77",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D77",
+        "required_output": "Claim-to-source matrix, confidence notes and review record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 191,
+      "node": "ANG-D73",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D73",
+        "required_output": "Obligation register, evidence of fulfilment and unresolved issues"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 192,
+      "node": "ANG-D74",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D74",
+        "required_output": "Serial records, calibration report and first-article evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 193,
+      "node": "EXEC-D48",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D48",
+        "required_output": "A hazard register, verification evidence and an accountable sign-off."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 194,
+      "node": "ANG-D72",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ANG-D72",
+        "required_output": "Baseline, change log, variance analysis and decision trail"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 195,
+      "node": "EXEC-D57",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D57",
+        "required_output": "Role matrix, access review and redacted denial evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 196,
+      "node": "EXEC-D60",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D60",
+        "required_output": "Job traces, approval IDs and duplicate-action checks"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 197,
+      "node": "EXEC-D62",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D62",
+        "required_output": "Decision record, reviewed change and test evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 198,
+      "node": "EXEC-D56",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D56",
+        "required_output": "Redacted control evidence, affected version and fix verification"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 199,
+      "node": "EXEC-D61",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D61",
+        "required_output": "Lineage map, reconciliation counts and exception log"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 200,
+      "node": "EXEC-D58",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D58",
+        "required_output": "Data map, retention schedule and deletion receipts"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 201,
+      "node": "EXEC-D59",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D59",
+        "required_output": "Dataset version, independent evaluation and limitations"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 202,
+      "node": "EXEC-D63",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D63",
+        "required_output": "Component inventory, source hashes and exception records"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 203,
+      "node": "EXEC-D71",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D71",
+        "required_output": "Bid evaluation, acceptance records and vendor exceptions"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 204,
+      "node": "EXEC-D67",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D67",
+        "required_output": "Observed task record, focus order, defect evidence and retest"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 205,
+      "node": "EXEC-D68",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D68",
+        "required_output": "Source comparison, locale review and sign-off record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 206,
+      "node": "EXEC-D70",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D70",
+        "required_output": "Reconciliation sheet, exception values and independent review"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 207,
+      "node": "EXEC-D66",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D66",
+        "required_output": "Restore log, integrity checks and measured recovery results"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 208,
+      "node": "EXEC-D69",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D69",
+        "required_output": "Source-to-export chain, rights record and approval reference"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 209,
+      "node": "EXEC-D65",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D65",
+        "required_output": "Incident timeline, alert evidence and recurrence review"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 210,
+      "node": "EXEC-D64",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D64",
+        "required_output": "Build manifest, hash records and rollback evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 211,
+      "node": "EXEC-D73",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D73",
+        "required_output": "Obligation register, evidence of fulfilment and unresolved issues"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 212,
+      "node": "EXEC-D76",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D76",
+        "required_output": "Benchmark inputs, results, unit-cost calculation and limitations"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 213,
+      "node": "EXEC-D78",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D78",
+        "required_output": "Quality review, reopened findings and escalation record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 214,
+      "node": "VERIFY-D48",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D48",
+        "required_output": "A hazard register, verification evidence and an accountable sign-off."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 215,
+      "node": "EXEC-D75",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D75",
+        "required_output": "Load measurements, site observations and signed field trial"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 216,
+      "node": "EXEC-D72",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D72",
+        "required_output": "Baseline, change log, variance analysis and decision trail"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 217,
+      "node": "EXEC-D74",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D74",
+        "required_output": "Serial records, calibration report and first-article evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 218,
+      "node": "EXEC-D77",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "EXEC-D77",
+        "required_output": "Claim-to-source matrix, confidence notes and review record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 219,
+      "node": "VERIFY-D58",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D58",
+        "required_output": "Data map, retention schedule and deletion receipts"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 220,
+      "node": "VERIFY-D57",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D57",
+        "required_output": "Role matrix, access review and redacted denial evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 221,
+      "node": "VERIFY-D60",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D60",
+        "required_output": "Job traces, approval IDs and duplicate-action checks"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 222,
+      "node": "VERIFY-D61",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D61",
+        "required_output": "Lineage map, reconciliation counts and exception log"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 223,
+      "node": "VERIFY-D62",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D62",
+        "required_output": "Decision record, reviewed change and test evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 224,
+      "node": "VERIFY-D63",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D63",
+        "required_output": "Component inventory, source hashes and exception records"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 225,
+      "node": "VERIFY-D59",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D59",
+        "required_output": "Dataset version, independent evaluation and limitations"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 226,
+      "node": "VERIFY-D56",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D56",
+        "required_output": "Redacted control evidence, affected version and fix verification"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 227,
+      "node": "VERIFY-D67",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D67",
+        "required_output": "Observed task record, focus order, defect evidence and retest"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 228,
+      "node": "VERIFY-D68",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D68",
+        "required_output": "Source comparison, locale review and sign-off record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 229,
+      "node": "VERIFY-D70",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D70",
+        "required_output": "Reconciliation sheet, exception values and independent review"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 230,
+      "node": "VERIFY-D65",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D65",
+        "required_output": "Incident timeline, alert evidence and recurrence review"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 231,
+      "node": "VERIFY-D64",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D64",
+        "required_output": "Build manifest, hash records and rollback evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 232,
+      "node": "VERIFY-D66",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D66",
+        "required_output": "Restore log, integrity checks and measured recovery results"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 233,
+      "node": "VERIFY-D69",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D69",
+        "required_output": "Source-to-export chain, rights record and approval reference"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 234,
+      "node": "VERIFY-D71",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D71",
+        "required_output": "Bid evaluation, acceptance records and vendor exceptions"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 235,
+      "node": "VERIFY-D75",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D75",
+        "required_output": "Load measurements, site observations and signed field trial"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 236,
+      "node": "VERIFY-D76",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D76",
+        "required_output": "Benchmark inputs, results, unit-cost calculation and limitations"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 237,
+      "node": "VERIFY-D74",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D74",
+        "required_output": "Serial records, calibration report and first-article evidence"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 238,
+      "node": "VERIFY-D73",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D73",
+        "required_output": "Obligation register, evidence of fulfilment and unresolved issues"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 239,
+      "node": "VERIFY-D77",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D77",
+        "required_output": "Claim-to-source matrix, confidence notes and review record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 240,
+      "node": "VERIFY-D78",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D78",
+        "required_output": "Quality review, reopened findings and escalation record"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 241,
+      "node": "VERIFY-D72",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "VERIFY-D72",
+        "required_output": "Baseline, change log, variance analysis and decision trail"
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 242,
+      "node": "ARCH-F6",
+      "status": "ok",
+      "mode": "contract-rehearsal",
+      "output": {
+        "role": "ARCH-F6",
+        "required_output": "Issue a scoped opinion, evidence index, severity and ownership register, deadlines and closure decisions. The release owner makes the release decision."
+      },
+      "engineering_executed": false
+    },
+    {
+      "sequence": 243,
+      "node": "RELEASE",
+      "status": "awaiting-human",
+      "message": "No automated release or certification."
+    }
+  ],
+  "counts": {
+    "ok": 242,
+    "failed": 0,
+    "blocked": 0,
+    "awaiting-human": 1
+  },
+  "release_ready": false
+}

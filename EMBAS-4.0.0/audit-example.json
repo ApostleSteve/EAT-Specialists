@@ -1,0 +1,7 @@
+{
+  "asset": "Example asset",
+  "version": "0.1.0",
+  "scope": "Example control only; not a real audit",
+  "release_owner": "Assign a human owner",
+  "controls": [{"id":"C01","programme":"D56","criterion":"Approved access policy is enforced","builder":"Builder A","reviewer":"Reviewer B","state":"unexamined","severity":"none"}]
+}

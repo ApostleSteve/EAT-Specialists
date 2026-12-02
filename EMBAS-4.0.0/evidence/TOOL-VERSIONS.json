@@ -1,0 +1,60 @@
+{
+  "tools": {
+    "python": "3.13.5",
+    "php": "PHP 8.4.24 (cli) (built: Jul 31 2026 05:11:11) (NTS)",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+  },
+  "operations": {
+    "app": {
+      "audit": false,
+      "retry": true,
+      "cache": true
+    },
+    "wp": {
+      "audit": false,
+      "retry": true,
+      "cache": true
+    },
+    "media": {
+      "audit": false,
+      "retry": true,
+      "cache": true
+    },
+    "intake": {
+      "audit": false,
+      "retry": true,
+      "cache": true
+    },
+    "optimize": {
+      "audit": false,
+      "retry": true,
+      "cache": true
+    },
+    "gallery": {
+      "audit": false,
+      "retry": true,
+      "cache": true
+    },
+    "audit-app": {
+      "audit": true,
+      "retry": false,
+      "cache": false
+    },
+    "audit-wp": {
+      "audit": true,
+      "retry": false,
+      "cache": false
+    },
+    "audit-media": {
+      "audit": true,
+      "retry": false,
+      "cache": false
+    },
+    "audit-assets": {
+      "audit": true,
+      "retry": false,
+      "cache": false
+    }
+  }
+}

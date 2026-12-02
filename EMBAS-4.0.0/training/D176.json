@@ -1,0 +1,41 @@
+{
+  "department": "D176",
+  "name": "Electrical Safety, Isolation & Grounding Reviews",
+  "facility": "F11",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized electrical safety work, and verify the agreed deliverable.",
+    "deliverable": "Qualified review checklist and approved safety boundaries",
+    "activation": "When a task requires electrical safety."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires electrical safety.",
+      "assignment": "Plan and deliver: Qualified review checklist and approved safety boundaries.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during electrical safety.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Qualified review checklist and approved safety boundaries.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of electrical safety has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D74 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

@@ -1,0 +1,56 @@
+{
+  "department": "D56",
+  "name": "EA SentinelAudit",
+  "facility": "F6",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Review control design and available logs, verify remediation by configuration comparison and benign regression tests.",
+    "deliverable": "Redacted control evidence, affected version and fix verification",
+    "activation": "Sensitive boundary change or release of a new service"
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "Sensitive boundary change or release of a new service",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: Redacted control evidence, affected version and fix verification",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of Redacted control evidence, affected version and fix verification",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "audit_procedure": {
+    "population": "Code changes, configurations, access boundaries and defensive controls in scope",
+    "procedure": "Review control design and available logs, verify remediation by configuration comparison and benign regression tests.",
+    "evidence": "Redacted control evidence, affected version and fix verification",
+    "timing": "Sensitive boundary change or release of a new service"
+  },
+  "specialist_method": {
+    "integration": "New independent audit department",
+    "method": "Fix the review scope and identify the builder and independent reviewer. Inspect provided code, permissions, dependencies, configuration and logs. Compare the evidence with documented defensive control objectives. Name the affected version and give a repair recommendation.",
+    "acceptance": "Verify corrections with configuration, code review or benign regression evidence. Record unavailable evidence and open exceptions for the appropriate decision owner.",
+    "deliverable": "An independent control report, evidence references, remediation owners and retest status."
+  }
+}

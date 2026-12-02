@@ -1,0 +1,41 @@
+{
+  "department": "D128",
+  "name": "Live Production, Switching & Recording",
+  "facility": "F8",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized live video work, and verify the agreed deliverable.",
+    "deliverable": "Scene routing, sync and recorded failover rehearsal",
+    "activation": "When a task requires live video."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires live video.",
+      "assignment": "Plan and deliver: Scene routing, sync and recorded failover rehearsal.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during live video.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Scene routing, sync and recorded failover rehearsal.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of live video has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

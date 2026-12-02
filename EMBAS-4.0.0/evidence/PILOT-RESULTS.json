@@ -1,0 +1,336 @@
+{
+  "version": "3.0.0",
+  "run": "14aa437ede4e4268974498ec874e5e00",
+  "elapsed_ms": 846.48,
+  "nodes": {
+    "intake": {
+      "state": "ok",
+      "files": {
+        "intake.json": "a99cbfe8fa0c4373473db036d42cae3e79d75e84caeafe32efd381d1ccd79bee",
+        "original.txt": "0e829270d403420cbdaf9b2c74addede263084820ea606d5b3816ced659d99f2"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "app": {
+      "state": "ok",
+      "files": {
+        "README.txt": "734fea6d13316f992d3a9407b3e46f74446ae4c0bd398b95d7b6bc788e50a7d6",
+        "app.py": "885c8ef6469bdf9cd2c37d4bc7051af220e450d4ffc78889e2bd2b45d7533d75"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "wordpress": {
+      "state": "ok",
+      "files": {
+        "ea-pilot-plugin.zip": "8aab16e6516b3e7bd9da514f4334ceb5c3e9583648e2c9631fd8de606dfe7412",
+        "ea-pilot-theme.zip": "843af17913fa46a9f1c7ef534083fdab39976d9baee3e321f57c6f07c4da0fb6"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "optimize": {
+      "state": "ok",
+      "files": {
+        "lineage.json": "edd4a9bce0a73e76376f3439fa953a7992b0c00063d8a634f3af5fcbdadc222d",
+        "optimized.gz": "52f6e37fbe5c9b4a3ecbaadafe084acf384254b088d7775c24468f337470f16f"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "gallery": {
+      "state": "ok",
+      "files": {
+        "gallery.json": "b1ad2d9f2a4c1243d86480df7d94ebefd9d942cdf3eadcd41feba46acdfde21a",
+        "optimized.gz": "52f6e37fbe5c9b4a3ecbaadafe084acf384254b088d7775c24468f337470f16f",
+        "original.txt": "0e829270d403420cbdaf9b2c74addede263084820ea606d5b3816ced659d99f2"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "app-audit": {
+      "state": "ok",
+      "files": {
+        "audit.json": "f4f850cc1b74ccad1d3b5b01ad0bd60962cc599beb1450691691c82cd15ac9c0"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "asset-audit": {
+      "state": "ok",
+      "files": {
+        "audit.json": "c4e93bec14fa5c0d1273caadff4567944780b5d6221757c3d70d2292ec8f2775"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "wp-audit": {
+      "state": "ok",
+      "files": {
+        "audit.json": "438ed54132bcba8023e9f6a7d8789f5139bd41d5169ea1fdd6fca7113baa1268"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "media": {
+      "state": "ok",
+      "files": {
+        "brand.mp4": "c2fc93cc618b003eed0a74035d275f8f3cb44486e25909dde5b26c8e2961ef16",
+        "brand.svg": "3a546e9f65e928ebc1cb8901536c941d373b2a50ac2ec4498b1ed87120c5ca2f"
+      },
+      "cached": false,
+      "attempts": 1
+    },
+    "media-audit": {
+      "state": "ok",
+      "files": {
+        "audit.json": "b431cafd93358e3fb4a3640d97433d9cb6c48224345714b5d79c0f8500d07ca6",
+        "ffprobe.json": "4b52486b42e6a08a1a6951e3163f07c8885f0921a6b462cb93fd1963f5cd06da"
+      },
+      "cached": false,
+      "attempts": 1
+    }
+  },
+  "audit_checks_passed": true,
+  "release": "awaiting-human",
+  "certified_agents": 0,
+  "events": [
+    {
+      "seq": 1,
+      "node": "app",
+      "state": "started",
+      "detail": {
+        "department": "D03",
+        "facility": "F2"
+      }
+    },
+    {
+      "seq": 2,
+      "node": "intake",
+      "state": "started",
+      "detail": {
+        "department": "D46",
+        "facility": "F4"
+      }
+    },
+    {
+      "seq": 3,
+      "node": "media",
+      "state": "started",
+      "detail": {
+        "department": "D42",
+        "facility": "F4"
+      }
+    },
+    {
+      "seq": 4,
+      "node": "wordpress",
+      "state": "started",
+      "detail": {
+        "department": "D30",
+        "facility": "F2"
+      }
+    },
+    {
+      "seq": 5,
+      "node": "intake",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "intake.json": "a99cbfe8fa0c4373473db036d42cae3e79d75e84caeafe32efd381d1ccd79bee",
+          "original.txt": "0e829270d403420cbdaf9b2c74addede263084820ea606d5b3816ced659d99f2"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 6,
+      "node": "optimize",
+      "state": "started",
+      "detail": {
+        "department": "D24",
+        "facility": "F3"
+      }
+    },
+    {
+      "seq": 7,
+      "node": "app",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "README.txt": "734fea6d13316f992d3a9407b3e46f74446ae4c0bd398b95d7b6bc788e50a7d6",
+          "app.py": "885c8ef6469bdf9cd2c37d4bc7051af220e450d4ffc78889e2bd2b45d7533d75"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 8,
+      "node": "app-audit",
+      "state": "started",
+      "detail": {
+        "department": "D62",
+        "facility": "F6"
+      }
+    },
+    {
+      "seq": 9,
+      "node": "wordpress",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "ea-pilot-plugin.zip": "8aab16e6516b3e7bd9da514f4334ceb5c3e9583648e2c9631fd8de606dfe7412",
+          "ea-pilot-theme.zip": "843af17913fa46a9f1c7ef534083fdab39976d9baee3e321f57c6f07c4da0fb6"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 10,
+      "node": "wp-audit",
+      "state": "started",
+      "detail": {
+        "department": "D56",
+        "facility": "F6"
+      }
+    },
+    {
+      "seq": 11,
+      "node": "optimize",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "lineage.json": "edd4a9bce0a73e76376f3439fa953a7992b0c00063d8a634f3af5fcbdadc222d",
+          "optimized.gz": "52f6e37fbe5c9b4a3ecbaadafe084acf384254b088d7775c24468f337470f16f"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 12,
+      "node": "gallery",
+      "state": "started",
+      "detail": {
+        "department": "D31",
+        "facility": "F2"
+      }
+    },
+    {
+      "seq": 13,
+      "node": "gallery",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "gallery.json": "b1ad2d9f2a4c1243d86480df7d94ebefd9d942cdf3eadcd41feba46acdfde21a",
+          "optimized.gz": "52f6e37fbe5c9b4a3ecbaadafe084acf384254b088d7775c24468f337470f16f",
+          "original.txt": "0e829270d403420cbdaf9b2c74addede263084820ea606d5b3816ced659d99f2"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 14,
+      "node": "asset-audit",
+      "state": "started",
+      "detail": {
+        "department": "D61",
+        "facility": "F6"
+      }
+    },
+    {
+      "seq": 15,
+      "node": "app-audit",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "audit.json": "f4f850cc1b74ccad1d3b5b01ad0bd60962cc599beb1450691691c82cd15ac9c0"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 16,
+      "node": "asset-audit",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "audit.json": "c4e93bec14fa5c0d1273caadff4567944780b5d6221757c3d70d2292ec8f2775"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 17,
+      "node": "wp-audit",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "audit.json": "438ed54132bcba8023e9f6a7d8789f5139bd41d5169ea1fdd6fca7113baa1268"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 18,
+      "node": "media",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "brand.mp4": "c2fc93cc618b003eed0a74035d275f8f3cb44486e25909dde5b26c8e2961ef16",
+          "brand.svg": "3a546e9f65e928ebc1cb8901536c941d373b2a50ac2ec4498b1ed87120c5ca2f"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 19,
+      "node": "media-audit",
+      "state": "started",
+      "detail": {
+        "department": "D69",
+        "facility": "F6"
+      }
+    },
+    {
+      "seq": 20,
+      "node": "media-audit",
+      "state": "ok",
+      "detail": {
+        "state": "ok",
+        "files": {
+          "audit.json": "b431cafd93358e3fb4a3640d97433d9cb6c48224345714b5d79c0f8500d07ca6",
+          "ffprobe.json": "4b52486b42e6a08a1a6951e3163f07c8885f0921a6b462cb93fd1963f5cd06da"
+        },
+        "cached": false,
+        "attempts": 1
+      }
+    },
+    {
+      "seq": 21,
+      "node": "RELEASE",
+      "state": "awaiting-human",
+      "detail": {
+        "automatic_release": false
+      }
+    }
+  ]
+}

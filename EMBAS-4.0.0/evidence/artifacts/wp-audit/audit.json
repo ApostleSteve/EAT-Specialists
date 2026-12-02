@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "ZIP structure and CRC",
+    "theme header",
+    "No syntax errors detected in /tmp/tmp25zrfenw/ea-pilot-plugin/ea-pilot-plugin.php",
+    "No syntax errors detected in /tmp/tmp25zrfenw/ea-pilot-theme/functions.php",
+    "No syntax errors detected in /tmp/tmp25zrfenw/ea-pilot-theme/index.php",
+    "Shortcode output escaping passed",
+    "No live WordPress installation tested"
+  ],
+  "status": "passed",
+  "reviewer": "separate automated verifier; human independence unverified"
+}

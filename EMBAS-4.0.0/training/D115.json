@@ -1,0 +1,41 @@
+{
+  "department": "D115",
+  "name": "HDR, SDR & Tone Mapping",
+  "facility": "F8",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized hdr work, and verify the agreed deliverable.",
+    "deliverable": "HDR and SDR variants with metadata and luminance verification",
+    "activation": "When a task requires hdr."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires hdr.",
+      "assignment": "Plan and deliver: HDR and SDR variants with metadata and luminance verification.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during hdr.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: HDR and SDR variants with metadata and luminance verification.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of hdr has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

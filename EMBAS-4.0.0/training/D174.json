@@ -1,0 +1,41 @@
+{
+  "department": "D174",
+  "name": "RF, Antennas & Wireless Design",
+  "facility": "F11",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized rf engineering work, and verify the agreed deliverable.",
+    "deliverable": "Tested RF design assumptions and regulatory review inputs",
+    "activation": "When a task requires rf engineering."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires rf engineering.",
+      "assignment": "Plan and deliver: Tested RF design assumptions and regulatory review inputs.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during rf engineering.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Tested RF design assumptions and regulatory review inputs.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of rf engineering has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D74 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

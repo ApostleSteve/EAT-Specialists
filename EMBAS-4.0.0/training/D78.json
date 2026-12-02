@@ -1,0 +1,50 @@
+{
+  "department": "D78",
+  "name": "Audit Quality & Corrective Action Audit",
+  "facility": "F6",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Sample signed reports and retests, verify evidence exists and reopen closures that lack support. Assign a second independent reviewer for this department’s own work.",
+    "deliverable": "Quality review, reopened findings and escalation record",
+    "activation": "Audit-cycle close, disputed finding or overdue critical issue"
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "Audit-cycle close, disputed finding or overdue critical issue",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: Quality review, reopened findings and escalation record",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of Quality review, reopened findings and escalation record",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "audit_procedure": {
+    "population": "Engagement files, reviewer independence, overdue findings and closure decisions",
+    "procedure": "Sample signed reports and retests, verify evidence exists and reopen closures that lack support. Assign a second independent reviewer for this department’s own work.",
+    "evidence": "Quality review, reopened findings and escalation record",
+    "timing": "Audit-cycle close, disputed finding or overdue critical issue"
+  }
+}

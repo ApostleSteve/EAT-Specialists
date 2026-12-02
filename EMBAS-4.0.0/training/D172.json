@@ -1,0 +1,41 @@
+{
+  "department": "D172",
+  "name": "Instrumentation, Sensors & Calibration",
+  "facility": "F11",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized instrumentation work, and verify the agreed deliverable.",
+    "deliverable": "Calibrated measurements and traceable uncertainty",
+    "activation": "When a task requires instrumentation."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires instrumentation.",
+      "assignment": "Plan and deliver: Calibrated measurements and traceable uncertainty.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during instrumentation.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Calibrated measurements and traceable uncertainty.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of instrumentation has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D74 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

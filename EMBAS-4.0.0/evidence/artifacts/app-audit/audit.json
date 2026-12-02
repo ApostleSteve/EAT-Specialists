@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "SQLite persistence across reopen",
+    "parameterized SQL injection payload treated as text",
+    "negative and boolean quantity rejection",
+    "empty label rejection",
+    "duplicate rejection"
+  ],
+  "status": "passed",
+  "reviewer": "separate automated verifier; human independence unverified"
+}

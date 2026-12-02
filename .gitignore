@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+/.embas-local/
+.embas-state/
+local-pilot-state/

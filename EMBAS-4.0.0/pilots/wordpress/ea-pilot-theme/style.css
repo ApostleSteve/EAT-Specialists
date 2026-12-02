@@ -1,0 +1,7 @@
+/*
+Theme Name: EA Pilot Theme
+Author: EasyAccess Technologies Ltd
+Version: 1.0.0
+Text Domain: ea-pilot-theme
+*/
+body{font:1rem/1.6 system-ui,sans-serif;margin:0;color:#1d2939;background:#fff} main{max-width:66rem;margin:auto;padding:2rem} a{color:#075985} a:focus-visible{outline:3px solid #075985}

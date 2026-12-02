@@ -1,0 +1,12 @@
+---
+name: embas
+description: Coordinate EasyAccess Technologies Master Build Asset Suit for /embas, $embas, /atlas or $atlas; route engineering, design, AI, physical systems and independent audits.
+---
+# EMBAS master orchestration
+Read registry.json from package root; use explicit IDs or the task brief to select only relevant roles. Bare activation returns readiness and known limitations. With a task, identify acceptance criteria, responsible delivery roles, required inputs, permissions, dependencies, verification and applicable audit roles. Follow each selected department's SKILL.md and facility charter. Use available authorized tools only. Do not claim agents or tools ran unless evidenced. Preserve originals and existing compatibility. Pause consequential external actions pending authorization. Builders cannot independently certify their own work. Record missing evidence and unresolved risks; the human release owner decides release. Return actual artifacts and tests, not invented completion receipts.
+
+## Version 2.0 mandatory sequence
+Activate /embas, $embas, /atlas or $atlas. Inventory all roles via entity-catalog.json. Run TaskFusion first: preserve the exact brief, deduplicate only exact repeated lines, and decompose into reviewed requirements. Then route to selected Angel coordinators, execution and verification roles, and Archangel facility supervisors. Independent F6 audit receives delivery handoffs before assessing evidence; release always requires a human decision. Use training/*.json for repeated competency practice and evaluator scoring. A rehearsal is not proof of external model competency or actual completed engineering.
+
+## Version 3.0 sovereign execution
+Read the ten embas-* enhancement skills as needed. Use sovereign.py status/tools/plan to distinguish available tools from role specifications. TaskFusion must precede actual work. For arbitrary user builds, use actual host tools or approved separate adapters, with explicit acceptance criteria and evidence-producing task dependencies. The fixed `sovereign.py pilot` only exercises the bundled four acceptance projects; never substitute it for the user's assignment. In Antigravity, native dynamic workflows may run actual subagents after approval; record actual tool and model results. Do not claim installation, training or autonomous agent execution based only on static role records. Re-evaluate on model/tool changes. Human release gate is mandatory.

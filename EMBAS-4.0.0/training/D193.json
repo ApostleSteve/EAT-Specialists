@@ -1,0 +1,41 @@
+{
+  "department": "D193",
+  "name": "Change Management & Internal Communications",
+  "facility": "F12",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized change management work, and verify the agreed deliverable.",
+    "deliverable": "Impact assessment, audience plan and feedback log",
+    "activation": "When a task requires change management."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires change management.",
+      "assignment": "Plan and deliver: Impact assessment, audience plan and feedback log.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during change management.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Impact assessment, audience plan and feedback log.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of change management has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D72 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

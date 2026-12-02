@@ -1,0 +1,4512 @@
+[
+  {
+    "id": "MASTER",
+    "kind": "master",
+    "parent": null
+  },
+  {
+    "id": "TASKFUSION",
+    "kind": "intake",
+    "parent": "MASTER"
+  },
+  {
+    "id": "ARCH-F1",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F1"
+  },
+  {
+    "id": "ARCH-F2",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F2"
+  },
+  {
+    "id": "ARCH-F3",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F3"
+  },
+  {
+    "id": "ARCH-F4",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F4"
+  },
+  {
+    "id": "ARCH-F5",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F5"
+  },
+  {
+    "id": "ARCH-F6",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F6"
+  },
+  {
+    "id": "ARCH-F7",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F7",
+    "title": "Audio Faculty Supervisor"
+  },
+  {
+    "id": "ARCH-F8",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F8",
+    "title": "Video Faculty Supervisor"
+  },
+  {
+    "id": "ARCH-F9",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F9",
+    "title": "Special Duties Faculty Supervisor"
+  },
+  {
+    "id": "ARCH-F10",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F10",
+    "title": "Construction Faculty Supervisor"
+  },
+  {
+    "id": "ARCH-F11",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F11",
+    "title": "Electrical Faculty Supervisor"
+  },
+  {
+    "id": "ARCH-F12",
+    "kind": "archangel",
+    "parent": "MASTER",
+    "facility": "F12",
+    "title": "Administration Faculty Supervisor"
+  },
+  {
+    "id": "ANG-D01",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D01",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D01",
+    "kind": "execution",
+    "parent": "ANG-D01",
+    "department": "D01",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D01",
+    "kind": "verification",
+    "parent": "ANG-D01",
+    "department": "D01",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D02",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D02",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D02",
+    "kind": "execution",
+    "parent": "ANG-D02",
+    "department": "D02",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D02",
+    "kind": "verification",
+    "parent": "ANG-D02",
+    "department": "D02",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D03",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D03",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D03",
+    "kind": "execution",
+    "parent": "ANG-D03",
+    "department": "D03",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D03",
+    "kind": "verification",
+    "parent": "ANG-D03",
+    "department": "D03",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D04",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D04",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D04",
+    "kind": "execution",
+    "parent": "ANG-D04",
+    "department": "D04",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D04",
+    "kind": "verification",
+    "parent": "ANG-D04",
+    "department": "D04",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D05",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D05",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D05",
+    "kind": "execution",
+    "parent": "ANG-D05",
+    "department": "D05",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D05",
+    "kind": "verification",
+    "parent": "ANG-D05",
+    "department": "D05",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D06",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D06",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D06",
+    "kind": "execution",
+    "parent": "ANG-D06",
+    "department": "D06",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D06",
+    "kind": "verification",
+    "parent": "ANG-D06",
+    "department": "D06",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D07",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D07",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D07",
+    "kind": "execution",
+    "parent": "ANG-D07",
+    "department": "D07",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D07",
+    "kind": "verification",
+    "parent": "ANG-D07",
+    "department": "D07",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D08",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D08",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D08",
+    "kind": "execution",
+    "parent": "ANG-D08",
+    "department": "D08",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D08",
+    "kind": "verification",
+    "parent": "ANG-D08",
+    "department": "D08",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D09",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D09",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D09",
+    "kind": "execution",
+    "parent": "ANG-D09",
+    "department": "D09",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D09",
+    "kind": "verification",
+    "parent": "ANG-D09",
+    "department": "D09",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D10",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D10",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D10",
+    "kind": "execution",
+    "parent": "ANG-D10",
+    "department": "D10",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D10",
+    "kind": "verification",
+    "parent": "ANG-D10",
+    "department": "D10",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D11",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D11",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D11",
+    "kind": "execution",
+    "parent": "ANG-D11",
+    "department": "D11",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D11",
+    "kind": "verification",
+    "parent": "ANG-D11",
+    "department": "D11",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D12",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D12",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D12",
+    "kind": "execution",
+    "parent": "ANG-D12",
+    "department": "D12",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D12",
+    "kind": "verification",
+    "parent": "ANG-D12",
+    "department": "D12",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D13",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D13",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D13",
+    "kind": "execution",
+    "parent": "ANG-D13",
+    "department": "D13",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D13",
+    "kind": "verification",
+    "parent": "ANG-D13",
+    "department": "D13",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D14",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D14",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D14",
+    "kind": "execution",
+    "parent": "ANG-D14",
+    "department": "D14",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D14",
+    "kind": "verification",
+    "parent": "ANG-D14",
+    "department": "D14",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D15",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D15",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D15",
+    "kind": "execution",
+    "parent": "ANG-D15",
+    "department": "D15",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D15",
+    "kind": "verification",
+    "parent": "ANG-D15",
+    "department": "D15",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D16",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D16",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D16",
+    "kind": "execution",
+    "parent": "ANG-D16",
+    "department": "D16",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D16",
+    "kind": "verification",
+    "parent": "ANG-D16",
+    "department": "D16",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D17",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D17",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D17",
+    "kind": "execution",
+    "parent": "ANG-D17",
+    "department": "D17",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D17",
+    "kind": "verification",
+    "parent": "ANG-D17",
+    "department": "D17",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D18",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D18",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D18",
+    "kind": "execution",
+    "parent": "ANG-D18",
+    "department": "D18",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D18",
+    "kind": "verification",
+    "parent": "ANG-D18",
+    "department": "D18",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D19",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D19",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D19",
+    "kind": "execution",
+    "parent": "ANG-D19",
+    "department": "D19",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D19",
+    "kind": "verification",
+    "parent": "ANG-D19",
+    "department": "D19",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D20",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D20",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D20",
+    "kind": "execution",
+    "parent": "ANG-D20",
+    "department": "D20",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D20",
+    "kind": "verification",
+    "parent": "ANG-D20",
+    "department": "D20",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D21",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D21",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D21",
+    "kind": "execution",
+    "parent": "ANG-D21",
+    "department": "D21",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D21",
+    "kind": "verification",
+    "parent": "ANG-D21",
+    "department": "D21",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D22",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D22",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D22",
+    "kind": "execution",
+    "parent": "ANG-D22",
+    "department": "D22",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D22",
+    "kind": "verification",
+    "parent": "ANG-D22",
+    "department": "D22",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D23",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D23",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D23",
+    "kind": "execution",
+    "parent": "ANG-D23",
+    "department": "D23",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D23",
+    "kind": "verification",
+    "parent": "ANG-D23",
+    "department": "D23",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D24",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D24",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D24",
+    "kind": "execution",
+    "parent": "ANG-D24",
+    "department": "D24",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D24",
+    "kind": "verification",
+    "parent": "ANG-D24",
+    "department": "D24",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D25",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D25",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D25",
+    "kind": "execution",
+    "parent": "ANG-D25",
+    "department": "D25",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D25",
+    "kind": "verification",
+    "parent": "ANG-D25",
+    "department": "D25",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D26",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D26",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D26",
+    "kind": "execution",
+    "parent": "ANG-D26",
+    "department": "D26",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D26",
+    "kind": "verification",
+    "parent": "ANG-D26",
+    "department": "D26",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D27",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D27",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D27",
+    "kind": "execution",
+    "parent": "ANG-D27",
+    "department": "D27",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D27",
+    "kind": "verification",
+    "parent": "ANG-D27",
+    "department": "D27",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D28",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D28",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D28",
+    "kind": "execution",
+    "parent": "ANG-D28",
+    "department": "D28",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D28",
+    "kind": "verification",
+    "parent": "ANG-D28",
+    "department": "D28",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D29",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D29",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D29",
+    "kind": "execution",
+    "parent": "ANG-D29",
+    "department": "D29",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D29",
+    "kind": "verification",
+    "parent": "ANG-D29",
+    "department": "D29",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D30",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D30",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D30",
+    "kind": "execution",
+    "parent": "ANG-D30",
+    "department": "D30",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D30",
+    "kind": "verification",
+    "parent": "ANG-D30",
+    "department": "D30",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D31",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D31",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D31",
+    "kind": "execution",
+    "parent": "ANG-D31",
+    "department": "D31",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D31",
+    "kind": "verification",
+    "parent": "ANG-D31",
+    "department": "D31",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D32",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D32",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D32",
+    "kind": "execution",
+    "parent": "ANG-D32",
+    "department": "D32",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D32",
+    "kind": "verification",
+    "parent": "ANG-D32",
+    "department": "D32",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D33",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D33",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D33",
+    "kind": "execution",
+    "parent": "ANG-D33",
+    "department": "D33",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D33",
+    "kind": "verification",
+    "parent": "ANG-D33",
+    "department": "D33",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D34",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D34",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D34",
+    "kind": "execution",
+    "parent": "ANG-D34",
+    "department": "D34",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D34",
+    "kind": "verification",
+    "parent": "ANG-D34",
+    "department": "D34",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D35",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D35",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D35",
+    "kind": "execution",
+    "parent": "ANG-D35",
+    "department": "D35",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D35",
+    "kind": "verification",
+    "parent": "ANG-D35",
+    "department": "D35",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D36",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D36",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D36",
+    "kind": "execution",
+    "parent": "ANG-D36",
+    "department": "D36",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D36",
+    "kind": "verification",
+    "parent": "ANG-D36",
+    "department": "D36",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D37",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D37",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D37",
+    "kind": "execution",
+    "parent": "ANG-D37",
+    "department": "D37",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D37",
+    "kind": "verification",
+    "parent": "ANG-D37",
+    "department": "D37",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D38",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D38",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D38",
+    "kind": "execution",
+    "parent": "ANG-D38",
+    "department": "D38",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D38",
+    "kind": "verification",
+    "parent": "ANG-D38",
+    "department": "D38",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D39",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D39",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D39",
+    "kind": "execution",
+    "parent": "ANG-D39",
+    "department": "D39",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D39",
+    "kind": "verification",
+    "parent": "ANG-D39",
+    "department": "D39",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D40",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D40",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D40",
+    "kind": "execution",
+    "parent": "ANG-D40",
+    "department": "D40",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D40",
+    "kind": "verification",
+    "parent": "ANG-D40",
+    "department": "D40",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D41",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D41",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D41",
+    "kind": "execution",
+    "parent": "ANG-D41",
+    "department": "D41",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D41",
+    "kind": "verification",
+    "parent": "ANG-D41",
+    "department": "D41",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D42",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D42",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D42",
+    "kind": "execution",
+    "parent": "ANG-D42",
+    "department": "D42",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D42",
+    "kind": "verification",
+    "parent": "ANG-D42",
+    "department": "D42",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D43",
+    "kind": "angel",
+    "parent": "ARCH-F3",
+    "department": "D43",
+    "facility": "F3"
+  },
+  {
+    "id": "EXEC-D43",
+    "kind": "execution",
+    "parent": "ANG-D43",
+    "department": "D43",
+    "facility": "F3"
+  },
+  {
+    "id": "VERIFY-D43",
+    "kind": "verification",
+    "parent": "ANG-D43",
+    "department": "D43",
+    "facility": "F3"
+  },
+  {
+    "id": "ANG-D44",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D44",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D44",
+    "kind": "execution",
+    "parent": "ANG-D44",
+    "department": "D44",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D44",
+    "kind": "verification",
+    "parent": "ANG-D44",
+    "department": "D44",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D45",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D45",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D45",
+    "kind": "execution",
+    "parent": "ANG-D45",
+    "department": "D45",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D45",
+    "kind": "verification",
+    "parent": "ANG-D45",
+    "department": "D45",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D46",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D46",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D46",
+    "kind": "execution",
+    "parent": "ANG-D46",
+    "department": "D46",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D46",
+    "kind": "verification",
+    "parent": "ANG-D46",
+    "department": "D46",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D47",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D47",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D47",
+    "kind": "execution",
+    "parent": "ANG-D47",
+    "department": "D47",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D47",
+    "kind": "verification",
+    "parent": "ANG-D47",
+    "department": "D47",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D48",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D48",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D48",
+    "kind": "execution",
+    "parent": "ANG-D48",
+    "department": "D48",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D48",
+    "kind": "verification",
+    "parent": "ANG-D48",
+    "department": "D48",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D49",
+    "kind": "angel",
+    "parent": "ARCH-F5",
+    "department": "D49",
+    "facility": "F5"
+  },
+  {
+    "id": "EXEC-D49",
+    "kind": "execution",
+    "parent": "ANG-D49",
+    "department": "D49",
+    "facility": "F5"
+  },
+  {
+    "id": "VERIFY-D49",
+    "kind": "verification",
+    "parent": "ANG-D49",
+    "department": "D49",
+    "facility": "F5"
+  },
+  {
+    "id": "ANG-D50",
+    "kind": "angel",
+    "parent": "ARCH-F1",
+    "department": "D50",
+    "facility": "F1"
+  },
+  {
+    "id": "EXEC-D50",
+    "kind": "execution",
+    "parent": "ANG-D50",
+    "department": "D50",
+    "facility": "F1"
+  },
+  {
+    "id": "VERIFY-D50",
+    "kind": "verification",
+    "parent": "ANG-D50",
+    "department": "D50",
+    "facility": "F1"
+  },
+  {
+    "id": "ANG-D51",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D51",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D51",
+    "kind": "execution",
+    "parent": "ANG-D51",
+    "department": "D51",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D51",
+    "kind": "verification",
+    "parent": "ANG-D51",
+    "department": "D51",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D52",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D52",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D52",
+    "kind": "execution",
+    "parent": "ANG-D52",
+    "department": "D52",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D52",
+    "kind": "verification",
+    "parent": "ANG-D52",
+    "department": "D52",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D53",
+    "kind": "angel",
+    "parent": "ARCH-F4",
+    "department": "D53",
+    "facility": "F4"
+  },
+  {
+    "id": "EXEC-D53",
+    "kind": "execution",
+    "parent": "ANG-D53",
+    "department": "D53",
+    "facility": "F4"
+  },
+  {
+    "id": "VERIFY-D53",
+    "kind": "verification",
+    "parent": "ANG-D53",
+    "department": "D53",
+    "facility": "F4"
+  },
+  {
+    "id": "ANG-D54",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D54",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D54",
+    "kind": "execution",
+    "parent": "ANG-D54",
+    "department": "D54",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D54",
+    "kind": "verification",
+    "parent": "ANG-D54",
+    "department": "D54",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D55",
+    "kind": "angel",
+    "parent": "ARCH-F2",
+    "department": "D55",
+    "facility": "F2"
+  },
+  {
+    "id": "EXEC-D55",
+    "kind": "execution",
+    "parent": "ANG-D55",
+    "department": "D55",
+    "facility": "F2"
+  },
+  {
+    "id": "VERIFY-D55",
+    "kind": "verification",
+    "parent": "ANG-D55",
+    "department": "D55",
+    "facility": "F2"
+  },
+  {
+    "id": "ANG-D56",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D56",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D56",
+    "kind": "execution",
+    "parent": "ANG-D56",
+    "department": "D56",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D56",
+    "kind": "verification",
+    "parent": "ANG-D56",
+    "department": "D56",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D57",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D57",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D57",
+    "kind": "execution",
+    "parent": "ANG-D57",
+    "department": "D57",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D57",
+    "kind": "verification",
+    "parent": "ANG-D57",
+    "department": "D57",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D58",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D58",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D58",
+    "kind": "execution",
+    "parent": "ANG-D58",
+    "department": "D58",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D58",
+    "kind": "verification",
+    "parent": "ANG-D58",
+    "department": "D58",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D59",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D59",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D59",
+    "kind": "execution",
+    "parent": "ANG-D59",
+    "department": "D59",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D59",
+    "kind": "verification",
+    "parent": "ANG-D59",
+    "department": "D59",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D60",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D60",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D60",
+    "kind": "execution",
+    "parent": "ANG-D60",
+    "department": "D60",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D60",
+    "kind": "verification",
+    "parent": "ANG-D60",
+    "department": "D60",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D61",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D61",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D61",
+    "kind": "execution",
+    "parent": "ANG-D61",
+    "department": "D61",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D61",
+    "kind": "verification",
+    "parent": "ANG-D61",
+    "department": "D61",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D62",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D62",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D62",
+    "kind": "execution",
+    "parent": "ANG-D62",
+    "department": "D62",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D62",
+    "kind": "verification",
+    "parent": "ANG-D62",
+    "department": "D62",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D63",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D63",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D63",
+    "kind": "execution",
+    "parent": "ANG-D63",
+    "department": "D63",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D63",
+    "kind": "verification",
+    "parent": "ANG-D63",
+    "department": "D63",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D64",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D64",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D64",
+    "kind": "execution",
+    "parent": "ANG-D64",
+    "department": "D64",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D64",
+    "kind": "verification",
+    "parent": "ANG-D64",
+    "department": "D64",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D65",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D65",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D65",
+    "kind": "execution",
+    "parent": "ANG-D65",
+    "department": "D65",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D65",
+    "kind": "verification",
+    "parent": "ANG-D65",
+    "department": "D65",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D66",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D66",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D66",
+    "kind": "execution",
+    "parent": "ANG-D66",
+    "department": "D66",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D66",
+    "kind": "verification",
+    "parent": "ANG-D66",
+    "department": "D66",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D67",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D67",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D67",
+    "kind": "execution",
+    "parent": "ANG-D67",
+    "department": "D67",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D67",
+    "kind": "verification",
+    "parent": "ANG-D67",
+    "department": "D67",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D68",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D68",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D68",
+    "kind": "execution",
+    "parent": "ANG-D68",
+    "department": "D68",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D68",
+    "kind": "verification",
+    "parent": "ANG-D68",
+    "department": "D68",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D69",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D69",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D69",
+    "kind": "execution",
+    "parent": "ANG-D69",
+    "department": "D69",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D69",
+    "kind": "verification",
+    "parent": "ANG-D69",
+    "department": "D69",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D70",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D70",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D70",
+    "kind": "execution",
+    "parent": "ANG-D70",
+    "department": "D70",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D70",
+    "kind": "verification",
+    "parent": "ANG-D70",
+    "department": "D70",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D71",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D71",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D71",
+    "kind": "execution",
+    "parent": "ANG-D71",
+    "department": "D71",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D71",
+    "kind": "verification",
+    "parent": "ANG-D71",
+    "department": "D71",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D72",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D72",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D72",
+    "kind": "execution",
+    "parent": "ANG-D72",
+    "department": "D72",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D72",
+    "kind": "verification",
+    "parent": "ANG-D72",
+    "department": "D72",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D73",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D73",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D73",
+    "kind": "execution",
+    "parent": "ANG-D73",
+    "department": "D73",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D73",
+    "kind": "verification",
+    "parent": "ANG-D73",
+    "department": "D73",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D74",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D74",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D74",
+    "kind": "execution",
+    "parent": "ANG-D74",
+    "department": "D74",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D74",
+    "kind": "verification",
+    "parent": "ANG-D74",
+    "department": "D74",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D75",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D75",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D75",
+    "kind": "execution",
+    "parent": "ANG-D75",
+    "department": "D75",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D75",
+    "kind": "verification",
+    "parent": "ANG-D75",
+    "department": "D75",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D76",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D76",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D76",
+    "kind": "execution",
+    "parent": "ANG-D76",
+    "department": "D76",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D76",
+    "kind": "verification",
+    "parent": "ANG-D76",
+    "department": "D76",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D77",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D77",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D77",
+    "kind": "execution",
+    "parent": "ANG-D77",
+    "department": "D77",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D77",
+    "kind": "verification",
+    "parent": "ANG-D77",
+    "department": "D77",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D78",
+    "kind": "angel",
+    "parent": "ARCH-F6",
+    "department": "D78",
+    "facility": "F6"
+  },
+  {
+    "id": "EXEC-D78",
+    "kind": "execution",
+    "parent": "ANG-D78",
+    "department": "D78",
+    "facility": "F6"
+  },
+  {
+    "id": "VERIFY-D78",
+    "kind": "verification",
+    "parent": "ANG-D78",
+    "department": "D78",
+    "facility": "F6"
+  },
+  {
+    "id": "ANG-D79",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D79",
+    "facility": "F7",
+    "title": "Recording, Gain Staging & Session Capture Coordinator"
+  },
+  {
+    "id": "EXEC-D79",
+    "kind": "execution",
+    "parent": "ANG-D79",
+    "department": "D79",
+    "facility": "F7",
+    "title": "Recording, Gain Staging & Session Capture Specialist"
+  },
+  {
+    "id": "VERIFY-D79",
+    "kind": "verification",
+    "parent": "ANG-D79",
+    "department": "D79",
+    "facility": "F7",
+    "title": "Recording, Gain Staging & Session Capture Verification Specialist"
+  },
+  {
+    "id": "ANG-D80",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D80",
+    "facility": "F7",
+    "title": "Dialogue Editing, ADR & Voice Repair Coordinator"
+  },
+  {
+    "id": "EXEC-D80",
+    "kind": "execution",
+    "parent": "ANG-D80",
+    "department": "D80",
+    "facility": "F7",
+    "title": "Dialogue Editing, ADR & Voice Repair Specialist"
+  },
+  {
+    "id": "VERIFY-D80",
+    "kind": "verification",
+    "parent": "ANG-D80",
+    "department": "D80",
+    "facility": "F7",
+    "title": "Dialogue Editing, ADR & Voice Repair Verification Specialist"
+  },
+  {
+    "id": "ANG-D81",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D81",
+    "facility": "F7",
+    "title": "Noise Reduction & Spectral Restoration Coordinator"
+  },
+  {
+    "id": "EXEC-D81",
+    "kind": "execution",
+    "parent": "ANG-D81",
+    "department": "D81",
+    "facility": "F7",
+    "title": "Noise Reduction & Spectral Restoration Specialist"
+  },
+  {
+    "id": "VERIFY-D81",
+    "kind": "verification",
+    "parent": "ANG-D81",
+    "department": "D81",
+    "facility": "F7",
+    "title": "Noise Reduction & Spectral Restoration Verification Specialist"
+  },
+  {
+    "id": "ANG-D82",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D82",
+    "facility": "F7",
+    "title": "De-click, De-crackle & Clip Repair Coordinator"
+  },
+  {
+    "id": "EXEC-D82",
+    "kind": "execution",
+    "parent": "ANG-D82",
+    "department": "D82",
+    "facility": "F7",
+    "title": "De-click, De-crackle & Clip Repair Specialist"
+  },
+  {
+    "id": "VERIFY-D82",
+    "kind": "verification",
+    "parent": "ANG-D82",
+    "department": "D82",
+    "facility": "F7",
+    "title": "De-click, De-crackle & Clip Repair Verification Specialist"
+  },
+  {
+    "id": "ANG-D83",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D83",
+    "facility": "F7",
+    "title": "De-hum, Buzz & Interference Removal Coordinator"
+  },
+  {
+    "id": "EXEC-D83",
+    "kind": "execution",
+    "parent": "ANG-D83",
+    "department": "D83",
+    "facility": "F7",
+    "title": "De-hum, Buzz & Interference Removal Specialist"
+  },
+  {
+    "id": "VERIFY-D83",
+    "kind": "verification",
+    "parent": "ANG-D83",
+    "department": "D83",
+    "facility": "F7",
+    "title": "De-hum, Buzz & Interference Removal Verification Specialist"
+  },
+  {
+    "id": "ANG-D84",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D84",
+    "facility": "F7",
+    "title": "De-reverb, Echo & Room Correction Coordinator"
+  },
+  {
+    "id": "EXEC-D84",
+    "kind": "execution",
+    "parent": "ANG-D84",
+    "department": "D84",
+    "facility": "F7",
+    "title": "De-reverb, Echo & Room Correction Specialist"
+  },
+  {
+    "id": "VERIFY-D84",
+    "kind": "verification",
+    "parent": "ANG-D84",
+    "department": "D84",
+    "facility": "F7",
+    "title": "De-reverb, Echo & Room Correction Verification Specialist"
+  },
+  {
+    "id": "ANG-D85",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D85",
+    "facility": "F7",
+    "title": "Equalization & Dynamic EQ Coordinator"
+  },
+  {
+    "id": "EXEC-D85",
+    "kind": "execution",
+    "parent": "ANG-D85",
+    "department": "D85",
+    "facility": "F7",
+    "title": "Equalization & Dynamic EQ Specialist"
+  },
+  {
+    "id": "VERIFY-D85",
+    "kind": "verification",
+    "parent": "ANG-D85",
+    "department": "D85",
+    "facility": "F7",
+    "title": "Equalization & Dynamic EQ Verification Specialist"
+  },
+  {
+    "id": "ANG-D86",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D86",
+    "facility": "F7",
+    "title": "Compression, Limiting & Peak Control Coordinator"
+  },
+  {
+    "id": "EXEC-D86",
+    "kind": "execution",
+    "parent": "ANG-D86",
+    "department": "D86",
+    "facility": "F7",
+    "title": "Compression, Limiting & Peak Control Specialist"
+  },
+  {
+    "id": "VERIFY-D86",
+    "kind": "verification",
+    "parent": "ANG-D86",
+    "department": "D86",
+    "facility": "F7",
+    "title": "Compression, Limiting & Peak Control Verification Specialist"
+  },
+  {
+    "id": "ANG-D87",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D87",
+    "facility": "F7",
+    "title": "Expansion, Gating & Transient Shaping Coordinator"
+  },
+  {
+    "id": "EXEC-D87",
+    "kind": "execution",
+    "parent": "ANG-D87",
+    "department": "D87",
+    "facility": "F7",
+    "title": "Expansion, Gating & Transient Shaping Specialist"
+  },
+  {
+    "id": "VERIFY-D87",
+    "kind": "verification",
+    "parent": "ANG-D87",
+    "department": "D87",
+    "facility": "F7",
+    "title": "Expansion, Gating & Transient Shaping Verification Specialist"
+  },
+  {
+    "id": "ANG-D88",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D88",
+    "facility": "F7",
+    "title": "De-essing, Plosives & Breath Control Coordinator"
+  },
+  {
+    "id": "EXEC-D88",
+    "kind": "execution",
+    "parent": "ANG-D88",
+    "department": "D88",
+    "facility": "F7",
+    "title": "De-essing, Plosives & Breath Control Specialist"
+  },
+  {
+    "id": "VERIFY-D88",
+    "kind": "verification",
+    "parent": "ANG-D88",
+    "department": "D88",
+    "facility": "F7",
+    "title": "De-essing, Plosives & Breath Control Verification Specialist"
+  },
+  {
+    "id": "ANG-D89",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D89",
+    "facility": "F7",
+    "title": "Reverb, Ambience & Convolution Coordinator"
+  },
+  {
+    "id": "EXEC-D89",
+    "kind": "execution",
+    "parent": "ANG-D89",
+    "department": "D89",
+    "facility": "F7",
+    "title": "Reverb, Ambience & Convolution Specialist"
+  },
+  {
+    "id": "VERIFY-D89",
+    "kind": "verification",
+    "parent": "ANG-D89",
+    "department": "D89",
+    "facility": "F7",
+    "title": "Reverb, Ambience & Convolution Verification Specialist"
+  },
+  {
+    "id": "ANG-D90",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D90",
+    "facility": "F7",
+    "title": "Delay, Echo Effects & Modulation Coordinator"
+  },
+  {
+    "id": "EXEC-D90",
+    "kind": "execution",
+    "parent": "ANG-D90",
+    "department": "D90",
+    "facility": "F7",
+    "title": "Delay, Echo Effects & Modulation Specialist"
+  },
+  {
+    "id": "VERIFY-D90",
+    "kind": "verification",
+    "parent": "ANG-D90",
+    "department": "D90",
+    "facility": "F7",
+    "title": "Delay, Echo Effects & Modulation Verification Specialist"
+  },
+  {
+    "id": "ANG-D91",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D91",
+    "facility": "F7",
+    "title": "Pitch, Timing & Time Stretch Coordinator"
+  },
+  {
+    "id": "EXEC-D91",
+    "kind": "execution",
+    "parent": "ANG-D91",
+    "department": "D91",
+    "facility": "F7",
+    "title": "Pitch, Timing & Time Stretch Specialist"
+  },
+  {
+    "id": "VERIFY-D91",
+    "kind": "verification",
+    "parent": "ANG-D91",
+    "department": "D91",
+    "facility": "F7",
+    "title": "Pitch, Timing & Time Stretch Verification Specialist"
+  },
+  {
+    "id": "ANG-D92",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D92",
+    "facility": "F7",
+    "title": "Saturation, Exciters & Harmonic Processing Coordinator"
+  },
+  {
+    "id": "EXEC-D92",
+    "kind": "execution",
+    "parent": "ANG-D92",
+    "department": "D92",
+    "facility": "F7",
+    "title": "Saturation, Exciters & Harmonic Processing Specialist"
+  },
+  {
+    "id": "VERIFY-D92",
+    "kind": "verification",
+    "parent": "ANG-D92",
+    "department": "D92",
+    "facility": "F7",
+    "title": "Saturation, Exciters & Harmonic Processing Verification Specialist"
+  },
+  {
+    "id": "ANG-D93",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D93",
+    "facility": "F7",
+    "title": "Phase, Polarity & Stereo Imaging Coordinator"
+  },
+  {
+    "id": "EXEC-D93",
+    "kind": "execution",
+    "parent": "ANG-D93",
+    "department": "D93",
+    "facility": "F7",
+    "title": "Phase, Polarity & Stereo Imaging Specialist"
+  },
+  {
+    "id": "VERIFY-D93",
+    "kind": "verification",
+    "parent": "ANG-D93",
+    "department": "D93",
+    "facility": "F7",
+    "title": "Phase, Polarity & Stereo Imaging Verification Specialist"
+  },
+  {
+    "id": "ANG-D94",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D94",
+    "facility": "F7",
+    "title": "Mixing, Automation & Stem Balancing Coordinator"
+  },
+  {
+    "id": "EXEC-D94",
+    "kind": "execution",
+    "parent": "ANG-D94",
+    "department": "D94",
+    "facility": "F7",
+    "title": "Mixing, Automation & Stem Balancing Specialist"
+  },
+  {
+    "id": "VERIFY-D94",
+    "kind": "verification",
+    "parent": "ANG-D94",
+    "department": "D94",
+    "facility": "F7",
+    "title": "Mixing, Automation & Stem Balancing Verification Specialist"
+  },
+  {
+    "id": "ANG-D95",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D95",
+    "facility": "F7",
+    "title": "Mastering, Loudness & Delivery QC Coordinator"
+  },
+  {
+    "id": "EXEC-D95",
+    "kind": "execution",
+    "parent": "ANG-D95",
+    "department": "D95",
+    "facility": "F7",
+    "title": "Mastering, Loudness & Delivery QC Specialist"
+  },
+  {
+    "id": "VERIFY-D95",
+    "kind": "verification",
+    "parent": "ANG-D95",
+    "department": "D95",
+    "facility": "F7",
+    "title": "Mastering, Loudness & Delivery QC Verification Specialist"
+  },
+  {
+    "id": "ANG-D96",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D96",
+    "facility": "F7",
+    "title": "Surround, Immersive & Spatial Audio Coordinator"
+  },
+  {
+    "id": "EXEC-D96",
+    "kind": "execution",
+    "parent": "ANG-D96",
+    "department": "D96",
+    "facility": "F7",
+    "title": "Surround, Immersive & Spatial Audio Specialist"
+  },
+  {
+    "id": "VERIFY-D96",
+    "kind": "verification",
+    "parent": "ANG-D96",
+    "department": "D96",
+    "facility": "F7",
+    "title": "Surround, Immersive & Spatial Audio Verification Specialist"
+  },
+  {
+    "id": "ANG-D97",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D97",
+    "facility": "F7",
+    "title": "Foley, Sound Design & Effects Libraries Coordinator"
+  },
+  {
+    "id": "EXEC-D97",
+    "kind": "execution",
+    "parent": "ANG-D97",
+    "department": "D97",
+    "facility": "F7",
+    "title": "Foley, Sound Design & Effects Libraries Specialist"
+  },
+  {
+    "id": "VERIFY-D97",
+    "kind": "verification",
+    "parent": "ANG-D97",
+    "department": "D97",
+    "facility": "F7",
+    "title": "Foley, Sound Design & Effects Libraries Verification Specialist"
+  },
+  {
+    "id": "ANG-D98",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D98",
+    "facility": "F7",
+    "title": "Music Editing, Scoring & Synchronization Coordinator"
+  },
+  {
+    "id": "EXEC-D98",
+    "kind": "execution",
+    "parent": "ANG-D98",
+    "department": "D98",
+    "facility": "F7",
+    "title": "Music Editing, Scoring & Synchronization Specialist"
+  },
+  {
+    "id": "VERIFY-D98",
+    "kind": "verification",
+    "parent": "ANG-D98",
+    "department": "D98",
+    "facility": "F7",
+    "title": "Music Editing, Scoring & Synchronization Verification Specialist"
+  },
+  {
+    "id": "ANG-D99",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D99",
+    "facility": "F7",
+    "title": "Podcast, Broadcast & Live Audio Coordinator"
+  },
+  {
+    "id": "EXEC-D99",
+    "kind": "execution",
+    "parent": "ANG-D99",
+    "department": "D99",
+    "facility": "F7",
+    "title": "Podcast, Broadcast & Live Audio Specialist"
+  },
+  {
+    "id": "VERIFY-D99",
+    "kind": "verification",
+    "parent": "ANG-D99",
+    "department": "D99",
+    "facility": "F7",
+    "title": "Podcast, Broadcast & Live Audio Verification Specialist"
+  },
+  {
+    "id": "ANG-D100",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D100",
+    "facility": "F7",
+    "title": "Audio Codecs, Resampling & Bit Depth Coordinator"
+  },
+  {
+    "id": "EXEC-D100",
+    "kind": "execution",
+    "parent": "ANG-D100",
+    "department": "D100",
+    "facility": "F7",
+    "title": "Audio Codecs, Resampling & Bit Depth Specialist"
+  },
+  {
+    "id": "VERIFY-D100",
+    "kind": "verification",
+    "parent": "ANG-D100",
+    "department": "D100",
+    "facility": "F7",
+    "title": "Audio Codecs, Resampling & Bit Depth Verification Specialist"
+  },
+  {
+    "id": "ANG-D101",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D101",
+    "facility": "F7",
+    "title": "Audio Forensics, Measurement & QA Coordinator"
+  },
+  {
+    "id": "EXEC-D101",
+    "kind": "execution",
+    "parent": "ANG-D101",
+    "department": "D101",
+    "facility": "F7",
+    "title": "Audio Forensics, Measurement & QA Specialist"
+  },
+  {
+    "id": "VERIFY-D101",
+    "kind": "verification",
+    "parent": "ANG-D101",
+    "department": "D101",
+    "facility": "F7",
+    "title": "Audio Forensics, Measurement & QA Verification Specialist"
+  },
+  {
+    "id": "ANG-D102",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D102",
+    "facility": "F7",
+    "title": "Audio Assets, Rights & Archival Delivery Coordinator"
+  },
+  {
+    "id": "EXEC-D102",
+    "kind": "execution",
+    "parent": "ANG-D102",
+    "department": "D102",
+    "facility": "F7",
+    "title": "Audio Assets, Rights & Archival Delivery Specialist"
+  },
+  {
+    "id": "VERIFY-D102",
+    "kind": "verification",
+    "parent": "ANG-D102",
+    "department": "D102",
+    "facility": "F7",
+    "title": "Audio Assets, Rights & Archival Delivery Verification Specialist"
+  },
+  {
+    "id": "ANG-D103",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D103",
+    "facility": "F7",
+    "title": "Localization, Dubbing & Accessibility Audio Coordinator"
+  },
+  {
+    "id": "EXEC-D103",
+    "kind": "execution",
+    "parent": "ANG-D103",
+    "department": "D103",
+    "facility": "F7",
+    "title": "Localization, Dubbing & Accessibility Audio Specialist"
+  },
+  {
+    "id": "VERIFY-D103",
+    "kind": "verification",
+    "parent": "ANG-D103",
+    "department": "D103",
+    "facility": "F7",
+    "title": "Localization, Dubbing & Accessibility Audio Verification Specialist"
+  },
+  {
+    "id": "ANG-D104",
+    "kind": "angel",
+    "parent": "ARCH-F7",
+    "department": "D104",
+    "facility": "F7",
+    "title": "Audio Signal Chains, DSP & Plugin Verification Coordinator"
+  },
+  {
+    "id": "EXEC-D104",
+    "kind": "execution",
+    "parent": "ANG-D104",
+    "department": "D104",
+    "facility": "F7",
+    "title": "Audio Signal Chains, DSP & Plugin Verification Specialist"
+  },
+  {
+    "id": "VERIFY-D104",
+    "kind": "verification",
+    "parent": "ANG-D104",
+    "department": "D104",
+    "facility": "F7",
+    "title": "Audio Signal Chains, DSP & Plugin Verification Verification Specialist"
+  },
+  {
+    "id": "ANG-D105",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D105",
+    "facility": "F8",
+    "title": "Media Ingest, Proxies & Editorial Conform Coordinator"
+  },
+  {
+    "id": "EXEC-D105",
+    "kind": "execution",
+    "parent": "ANG-D105",
+    "department": "D105",
+    "facility": "F8",
+    "title": "Media Ingest, Proxies & Editorial Conform Specialist"
+  },
+  {
+    "id": "VERIFY-D105",
+    "kind": "verification",
+    "parent": "ANG-D105",
+    "department": "D105",
+    "facility": "F8",
+    "title": "Media Ingest, Proxies & Editorial Conform Verification Specialist"
+  },
+  {
+    "id": "ANG-D106",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D106",
+    "facility": "F8",
+    "title": "Nonlinear Editing & Narrative Assembly Coordinator"
+  },
+  {
+    "id": "EXEC-D106",
+    "kind": "execution",
+    "parent": "ANG-D106",
+    "department": "D106",
+    "facility": "F8",
+    "title": "Nonlinear Editing & Narrative Assembly Specialist"
+  },
+  {
+    "id": "VERIFY-D106",
+    "kind": "verification",
+    "parent": "ANG-D106",
+    "department": "D106",
+    "facility": "F8",
+    "title": "Nonlinear Editing & Narrative Assembly Verification Specialist"
+  },
+  {
+    "id": "ANG-D107",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D107",
+    "facility": "F8",
+    "title": "Multicam, Timecode & Audio-Video Sync Coordinator"
+  },
+  {
+    "id": "EXEC-D107",
+    "kind": "execution",
+    "parent": "ANG-D107",
+    "department": "D107",
+    "facility": "F8",
+    "title": "Multicam, Timecode & Audio-Video Sync Specialist"
+  },
+  {
+    "id": "VERIFY-D107",
+    "kind": "verification",
+    "parent": "ANG-D107",
+    "department": "D107",
+    "facility": "F8",
+    "title": "Multicam, Timecode & Audio-Video Sync Verification Specialist"
+  },
+  {
+    "id": "ANG-D108",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D108",
+    "facility": "F8",
+    "title": "Video Reframing, Resizing & Aspect Ratios Coordinator"
+  },
+  {
+    "id": "EXEC-D108",
+    "kind": "execution",
+    "parent": "ANG-D108",
+    "department": "D108",
+    "facility": "F8",
+    "title": "Video Reframing, Resizing & Aspect Ratios Specialist"
+  },
+  {
+    "id": "VERIFY-D108",
+    "kind": "verification",
+    "parent": "ANG-D108",
+    "department": "D108",
+    "facility": "F8",
+    "title": "Video Reframing, Resizing & Aspect Ratios Verification Specialist"
+  },
+  {
+    "id": "ANG-D109",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D109",
+    "facility": "F8",
+    "title": "Orientation, Social Cuts & Safe Areas Coordinator"
+  },
+  {
+    "id": "EXEC-D109",
+    "kind": "execution",
+    "parent": "ANG-D109",
+    "department": "D109",
+    "facility": "F8",
+    "title": "Orientation, Social Cuts & Safe Areas Specialist"
+  },
+  {
+    "id": "VERIFY-D109",
+    "kind": "verification",
+    "parent": "ANG-D109",
+    "department": "D109",
+    "facility": "F8",
+    "title": "Orientation, Social Cuts & Safe Areas Verification Specialist"
+  },
+  {
+    "id": "ANG-D110",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D110",
+    "facility": "F8",
+    "title": "Resolution, Upscaling & Super Resolution Coordinator"
+  },
+  {
+    "id": "EXEC-D110",
+    "kind": "execution",
+    "parent": "ANG-D110",
+    "department": "D110",
+    "facility": "F8",
+    "title": "Resolution, Upscaling & Super Resolution Specialist"
+  },
+  {
+    "id": "VERIFY-D110",
+    "kind": "verification",
+    "parent": "ANG-D110",
+    "department": "D110",
+    "facility": "F8",
+    "title": "Resolution, Upscaling & Super Resolution Verification Specialist"
+  },
+  {
+    "id": "ANG-D111",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D111",
+    "facility": "F8",
+    "title": "Downscaling, Sampling & Pixel Geometry Coordinator"
+  },
+  {
+    "id": "EXEC-D111",
+    "kind": "execution",
+    "parent": "ANG-D111",
+    "department": "D111",
+    "facility": "F8",
+    "title": "Downscaling, Sampling & Pixel Geometry Specialist"
+  },
+  {
+    "id": "VERIFY-D111",
+    "kind": "verification",
+    "parent": "ANG-D111",
+    "department": "D111",
+    "facility": "F8",
+    "title": "Downscaling, Sampling & Pixel Geometry Verification Specialist"
+  },
+  {
+    "id": "ANG-D112",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D112",
+    "facility": "F8",
+    "title": "Color Management, Color Spaces & Transforms Coordinator"
+  },
+  {
+    "id": "EXEC-D112",
+    "kind": "execution",
+    "parent": "ANG-D112",
+    "department": "D112",
+    "facility": "F8",
+    "title": "Color Management, Color Spaces & Transforms Specialist"
+  },
+  {
+    "id": "VERIFY-D112",
+    "kind": "verification",
+    "parent": "ANG-D112",
+    "department": "D112",
+    "facility": "F8",
+    "title": "Color Management, Color Spaces & Transforms Verification Specialist"
+  },
+  {
+    "id": "ANG-D113",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D113",
+    "facility": "F8",
+    "title": "Grading, Shot Matching & Look Development Coordinator"
+  },
+  {
+    "id": "EXEC-D113",
+    "kind": "execution",
+    "parent": "ANG-D113",
+    "department": "D113",
+    "facility": "F8",
+    "title": "Grading, Shot Matching & Look Development Specialist"
+  },
+  {
+    "id": "VERIFY-D113",
+    "kind": "verification",
+    "parent": "ANG-D113",
+    "department": "D113",
+    "facility": "F8",
+    "title": "Grading, Shot Matching & Look Development Verification Specialist"
+  },
+  {
+    "id": "ANG-D114",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D114",
+    "facility": "F8",
+    "title": "LUT Design, Validation & Distribution Coordinator"
+  },
+  {
+    "id": "EXEC-D114",
+    "kind": "execution",
+    "parent": "ANG-D114",
+    "department": "D114",
+    "facility": "F8",
+    "title": "LUT Design, Validation & Distribution Specialist"
+  },
+  {
+    "id": "VERIFY-D114",
+    "kind": "verification",
+    "parent": "ANG-D114",
+    "department": "D114",
+    "facility": "F8",
+    "title": "LUT Design, Validation & Distribution Verification Specialist"
+  },
+  {
+    "id": "ANG-D115",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D115",
+    "facility": "F8",
+    "title": "HDR, SDR & Tone Mapping Coordinator"
+  },
+  {
+    "id": "EXEC-D115",
+    "kind": "execution",
+    "parent": "ANG-D115",
+    "department": "D115",
+    "facility": "F8",
+    "title": "HDR, SDR & Tone Mapping Specialist"
+  },
+  {
+    "id": "VERIFY-D115",
+    "kind": "verification",
+    "parent": "ANG-D115",
+    "department": "D115",
+    "facility": "F8",
+    "title": "HDR, SDR & Tone Mapping Verification Specialist"
+  },
+  {
+    "id": "ANG-D116",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D116",
+    "facility": "F8",
+    "title": "Restoration, Stabilization & Deflicker Coordinator"
+  },
+  {
+    "id": "EXEC-D116",
+    "kind": "execution",
+    "parent": "ANG-D116",
+    "department": "D116",
+    "facility": "F8",
+    "title": "Restoration, Stabilization & Deflicker Specialist"
+  },
+  {
+    "id": "VERIFY-D116",
+    "kind": "verification",
+    "parent": "ANG-D116",
+    "department": "D116",
+    "facility": "F8",
+    "title": "Restoration, Stabilization & Deflicker Verification Specialist"
+  },
+  {
+    "id": "ANG-D117",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D117",
+    "facility": "F8",
+    "title": "Denoising, Debanding & Artifact Repair Coordinator"
+  },
+  {
+    "id": "EXEC-D117",
+    "kind": "execution",
+    "parent": "ANG-D117",
+    "department": "D117",
+    "facility": "F8",
+    "title": "Denoising, Debanding & Artifact Repair Specialist"
+  },
+  {
+    "id": "VERIFY-D117",
+    "kind": "verification",
+    "parent": "ANG-D117",
+    "department": "D117",
+    "facility": "F8",
+    "title": "Denoising, Debanding & Artifact Repair Verification Specialist"
+  },
+  {
+    "id": "ANG-D118",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D118",
+    "facility": "F8",
+    "title": "Frame Rate, Cadence & Interpolation Coordinator"
+  },
+  {
+    "id": "EXEC-D118",
+    "kind": "execution",
+    "parent": "ANG-D118",
+    "department": "D118",
+    "facility": "F8",
+    "title": "Frame Rate, Cadence & Interpolation Specialist"
+  },
+  {
+    "id": "VERIFY-D118",
+    "kind": "verification",
+    "parent": "ANG-D118",
+    "department": "D118",
+    "facility": "F8",
+    "title": "Frame Rate, Cadence & Interpolation Verification Specialist"
+  },
+  {
+    "id": "ANG-D119",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D119",
+    "facility": "F8",
+    "title": "Deinterlacing, Scan Conversion & Legacy Sources Coordinator"
+  },
+  {
+    "id": "EXEC-D119",
+    "kind": "execution",
+    "parent": "ANG-D119",
+    "department": "D119",
+    "facility": "F8",
+    "title": "Deinterlacing, Scan Conversion & Legacy Sources Specialist"
+  },
+  {
+    "id": "VERIFY-D119",
+    "kind": "verification",
+    "parent": "ANG-D119",
+    "department": "D119",
+    "facility": "F8",
+    "title": "Deinterlacing, Scan Conversion & Legacy Sources Verification Specialist"
+  },
+  {
+    "id": "ANG-D120",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D120",
+    "facility": "F8",
+    "title": "Visual Effects, Compositing & Keying Coordinator"
+  },
+  {
+    "id": "EXEC-D120",
+    "kind": "execution",
+    "parent": "ANG-D120",
+    "department": "D120",
+    "facility": "F8",
+    "title": "Visual Effects, Compositing & Keying Specialist"
+  },
+  {
+    "id": "VERIFY-D120",
+    "kind": "verification",
+    "parent": "ANG-D120",
+    "department": "D120",
+    "facility": "F8",
+    "title": "Visual Effects, Compositing & Keying Verification Specialist"
+  },
+  {
+    "id": "ANG-D121",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D121",
+    "facility": "F8",
+    "title": "Rotoscoping, Masking & Object Isolation Coordinator"
+  },
+  {
+    "id": "EXEC-D121",
+    "kind": "execution",
+    "parent": "ANG-D121",
+    "department": "D121",
+    "facility": "F8",
+    "title": "Rotoscoping, Masking & Object Isolation Specialist"
+  },
+  {
+    "id": "VERIFY-D121",
+    "kind": "verification",
+    "parent": "ANG-D121",
+    "department": "D121",
+    "facility": "F8",
+    "title": "Rotoscoping, Masking & Object Isolation Verification Specialist"
+  },
+  {
+    "id": "ANG-D122",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D122",
+    "facility": "F8",
+    "title": "Tracking, Matchmove & Motion Analysis Coordinator"
+  },
+  {
+    "id": "EXEC-D122",
+    "kind": "execution",
+    "parent": "ANG-D122",
+    "department": "D122",
+    "facility": "F8",
+    "title": "Tracking, Matchmove & Motion Analysis Specialist"
+  },
+  {
+    "id": "VERIFY-D122",
+    "kind": "verification",
+    "parent": "ANG-D122",
+    "department": "D122",
+    "facility": "F8",
+    "title": "Tracking, Matchmove & Motion Analysis Verification Specialist"
+  },
+  {
+    "id": "ANG-D123",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D123",
+    "facility": "F8",
+    "title": "Motion Graphics, Titles & Lower Thirds Coordinator"
+  },
+  {
+    "id": "EXEC-D123",
+    "kind": "execution",
+    "parent": "ANG-D123",
+    "department": "D123",
+    "facility": "F8",
+    "title": "Motion Graphics, Titles & Lower Thirds Specialist"
+  },
+  {
+    "id": "VERIFY-D123",
+    "kind": "verification",
+    "parent": "ANG-D123",
+    "department": "D123",
+    "facility": "F8",
+    "title": "Motion Graphics, Titles & Lower Thirds Verification Specialist"
+  },
+  {
+    "id": "ANG-D124",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D124",
+    "facility": "F8",
+    "title": "Captions, Subtitles & Accessibility Video Coordinator"
+  },
+  {
+    "id": "EXEC-D124",
+    "kind": "execution",
+    "parent": "ANG-D124",
+    "department": "D124",
+    "facility": "F8",
+    "title": "Captions, Subtitles & Accessibility Video Specialist"
+  },
+  {
+    "id": "VERIFY-D124",
+    "kind": "verification",
+    "parent": "ANG-D124",
+    "department": "D124",
+    "facility": "F8",
+    "title": "Captions, Subtitles & Accessibility Video Verification Specialist"
+  },
+  {
+    "id": "ANG-D125",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D125",
+    "facility": "F8",
+    "title": "Video Formats, Codecs & Containers Coordinator"
+  },
+  {
+    "id": "EXEC-D125",
+    "kind": "execution",
+    "parent": "ANG-D125",
+    "department": "D125",
+    "facility": "F8",
+    "title": "Video Formats, Codecs & Containers Specialist"
+  },
+  {
+    "id": "VERIFY-D125",
+    "kind": "verification",
+    "parent": "ANG-D125",
+    "department": "D125",
+    "facility": "F8",
+    "title": "Video Formats, Codecs & Containers Verification Specialist"
+  },
+  {
+    "id": "ANG-D126",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D126",
+    "facility": "F8",
+    "title": "Encoding, Bitrate & Compression Optimization Coordinator"
+  },
+  {
+    "id": "EXEC-D126",
+    "kind": "execution",
+    "parent": "ANG-D126",
+    "department": "D126",
+    "facility": "F8",
+    "title": "Encoding, Bitrate & Compression Optimization Specialist"
+  },
+  {
+    "id": "VERIFY-D126",
+    "kind": "verification",
+    "parent": "ANG-D126",
+    "department": "D126",
+    "facility": "F8",
+    "title": "Encoding, Bitrate & Compression Optimization Verification Specialist"
+  },
+  {
+    "id": "ANG-D127",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D127",
+    "facility": "F8",
+    "title": "Adaptive Streaming, Packaging & Manifest QC Coordinator"
+  },
+  {
+    "id": "EXEC-D127",
+    "kind": "execution",
+    "parent": "ANG-D127",
+    "department": "D127",
+    "facility": "F8",
+    "title": "Adaptive Streaming, Packaging & Manifest QC Specialist"
+  },
+  {
+    "id": "VERIFY-D127",
+    "kind": "verification",
+    "parent": "ANG-D127",
+    "department": "D127",
+    "facility": "F8",
+    "title": "Adaptive Streaming, Packaging & Manifest QC Verification Specialist"
+  },
+  {
+    "id": "ANG-D128",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D128",
+    "facility": "F8",
+    "title": "Live Production, Switching & Recording Coordinator"
+  },
+  {
+    "id": "EXEC-D128",
+    "kind": "execution",
+    "parent": "ANG-D128",
+    "department": "D128",
+    "facility": "F8",
+    "title": "Live Production, Switching & Recording Specialist"
+  },
+  {
+    "id": "VERIFY-D128",
+    "kind": "verification",
+    "parent": "ANG-D128",
+    "department": "D128",
+    "facility": "F8",
+    "title": "Live Production, Switching & Recording Verification Specialist"
+  },
+  {
+    "id": "ANG-D129",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D129",
+    "facility": "F8",
+    "title": "Screen Capture, Tutorials & Training Video Coordinator"
+  },
+  {
+    "id": "EXEC-D129",
+    "kind": "execution",
+    "parent": "ANG-D129",
+    "department": "D129",
+    "facility": "F8",
+    "title": "Screen Capture, Tutorials & Training Video Specialist"
+  },
+  {
+    "id": "VERIFY-D129",
+    "kind": "verification",
+    "parent": "ANG-D129",
+    "department": "D129",
+    "facility": "F8",
+    "title": "Screen Capture, Tutorials & Training Video Verification Specialist"
+  },
+  {
+    "id": "ANG-D130",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D130",
+    "facility": "F8",
+    "title": "Animation, 3D & Virtual Production Coordinator"
+  },
+  {
+    "id": "EXEC-D130",
+    "kind": "execution",
+    "parent": "ANG-D130",
+    "department": "D130",
+    "facility": "F8",
+    "title": "Animation, 3D & Virtual Production Specialist"
+  },
+  {
+    "id": "VERIFY-D130",
+    "kind": "verification",
+    "parent": "ANG-D130",
+    "department": "D130",
+    "facility": "F8",
+    "title": "Animation, 3D & Virtual Production Verification Specialist"
+  },
+  {
+    "id": "ANG-D131",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D131",
+    "facility": "F8",
+    "title": "Render Pipeline, Performance & Batch Exports Coordinator"
+  },
+  {
+    "id": "EXEC-D131",
+    "kind": "execution",
+    "parent": "ANG-D131",
+    "department": "D131",
+    "facility": "F8",
+    "title": "Render Pipeline, Performance & Batch Exports Specialist"
+  },
+  {
+    "id": "VERIFY-D131",
+    "kind": "verification",
+    "parent": "ANG-D131",
+    "department": "D131",
+    "facility": "F8",
+    "title": "Render Pipeline, Performance & Batch Exports Verification Specialist"
+  },
+  {
+    "id": "ANG-D132",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D132",
+    "facility": "F8",
+    "title": "Device Playback, Display & Video QC Coordinator"
+  },
+  {
+    "id": "EXEC-D132",
+    "kind": "execution",
+    "parent": "ANG-D132",
+    "department": "D132",
+    "facility": "F8",
+    "title": "Device Playback, Display & Video QC Specialist"
+  },
+  {
+    "id": "VERIFY-D132",
+    "kind": "verification",
+    "parent": "ANG-D132",
+    "department": "D132",
+    "facility": "F8",
+    "title": "Device Playback, Display & Video QC Verification Specialist"
+  },
+  {
+    "id": "ANG-D133",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D133",
+    "facility": "F8",
+    "title": "Archival Masters, Metadata & Provenance Coordinator"
+  },
+  {
+    "id": "EXEC-D133",
+    "kind": "execution",
+    "parent": "ANG-D133",
+    "department": "D133",
+    "facility": "F8",
+    "title": "Archival Masters, Metadata & Provenance Specialist"
+  },
+  {
+    "id": "VERIFY-D133",
+    "kind": "verification",
+    "parent": "ANG-D133",
+    "department": "D133",
+    "facility": "F8",
+    "title": "Archival Masters, Metadata & Provenance Verification Specialist"
+  },
+  {
+    "id": "ANG-D134",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D134",
+    "facility": "F8",
+    "title": "Video Localization, Versioning & Packaging Coordinator"
+  },
+  {
+    "id": "EXEC-D134",
+    "kind": "execution",
+    "parent": "ANG-D134",
+    "department": "D134",
+    "facility": "F8",
+    "title": "Video Localization, Versioning & Packaging Specialist"
+  },
+  {
+    "id": "VERIFY-D134",
+    "kind": "verification",
+    "parent": "ANG-D134",
+    "department": "D134",
+    "facility": "F8",
+    "title": "Video Localization, Versioning & Packaging Verification Specialist"
+  },
+  {
+    "id": "ANG-D135",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D135",
+    "facility": "F8",
+    "title": "Optical Geometry, Lens Repair & Image Matching Coordinator"
+  },
+  {
+    "id": "EXEC-D135",
+    "kind": "execution",
+    "parent": "ANG-D135",
+    "department": "D135",
+    "facility": "F8",
+    "title": "Optical Geometry, Lens Repair & Image Matching Specialist"
+  },
+  {
+    "id": "VERIFY-D135",
+    "kind": "verification",
+    "parent": "ANG-D135",
+    "department": "D135",
+    "facility": "F8",
+    "title": "Optical Geometry, Lens Repair & Image Matching Verification Specialist"
+  },
+  {
+    "id": "ANG-D136",
+    "kind": "angel",
+    "parent": "ARCH-F8",
+    "department": "D136",
+    "facility": "F8",
+    "title": "Storyboards, Shot Lists & Continuity Coordinator"
+  },
+  {
+    "id": "EXEC-D136",
+    "kind": "execution",
+    "parent": "ANG-D136",
+    "department": "D136",
+    "facility": "F8",
+    "title": "Storyboards, Shot Lists & Continuity Specialist"
+  },
+  {
+    "id": "VERIFY-D136",
+    "kind": "verification",
+    "parent": "ANG-D136",
+    "department": "D136",
+    "facility": "F8",
+    "title": "Storyboards, Shot Lists & Continuity Verification Specialist"
+  },
+  {
+    "id": "ANG-D137",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D137",
+    "facility": "F9",
+    "title": "Special-Duties Intake & Mission Scoping Coordinator"
+  },
+  {
+    "id": "EXEC-D137",
+    "kind": "execution",
+    "parent": "ANG-D137",
+    "department": "D137",
+    "facility": "F9",
+    "title": "Special-Duties Intake & Mission Scoping Specialist"
+  },
+  {
+    "id": "VERIFY-D137",
+    "kind": "verification",
+    "parent": "ANG-D137",
+    "department": "D137",
+    "facility": "F9",
+    "title": "Special-Duties Intake & Mission Scoping Verification Specialist"
+  },
+  {
+    "id": "ANG-D138",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D138",
+    "facility": "F9",
+    "title": "Incident Coordination & Continuity Support Coordinator"
+  },
+  {
+    "id": "EXEC-D138",
+    "kind": "execution",
+    "parent": "ANG-D138",
+    "department": "D138",
+    "facility": "F9",
+    "title": "Incident Coordination & Continuity Support Specialist"
+  },
+  {
+    "id": "VERIFY-D138",
+    "kind": "verification",
+    "parent": "ANG-D138",
+    "department": "D138",
+    "facility": "F9",
+    "title": "Incident Coordination & Continuity Support Verification Specialist"
+  },
+  {
+    "id": "ANG-D139",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D139",
+    "facility": "F9",
+    "title": "Rapid Research & Decision Briefs Coordinator"
+  },
+  {
+    "id": "EXEC-D139",
+    "kind": "execution",
+    "parent": "ANG-D139",
+    "department": "D139",
+    "facility": "F9",
+    "title": "Rapid Research & Decision Briefs Specialist"
+  },
+  {
+    "id": "VERIFY-D139",
+    "kind": "verification",
+    "parent": "ANG-D139",
+    "department": "D139",
+    "facility": "F9",
+    "title": "Rapid Research & Decision Briefs Verification Specialist"
+  },
+  {
+    "id": "ANG-D140",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D140",
+    "facility": "F9",
+    "title": "Complex Cross-Faculty Integration Coordinator"
+  },
+  {
+    "id": "EXEC-D140",
+    "kind": "execution",
+    "parent": "ANG-D140",
+    "department": "D140",
+    "facility": "F9",
+    "title": "Complex Cross-Faculty Integration Specialist"
+  },
+  {
+    "id": "VERIFY-D140",
+    "kind": "verification",
+    "parent": "ANG-D140",
+    "department": "D140",
+    "facility": "F9",
+    "title": "Complex Cross-Faculty Integration Verification Specialist"
+  },
+  {
+    "id": "ANG-D141",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D141",
+    "facility": "F9",
+    "title": "Escalation, Triage & Priority Resolution Coordinator"
+  },
+  {
+    "id": "EXEC-D141",
+    "kind": "execution",
+    "parent": "ANG-D141",
+    "department": "D141",
+    "facility": "F9",
+    "title": "Escalation, Triage & Priority Resolution Specialist"
+  },
+  {
+    "id": "VERIFY-D141",
+    "kind": "verification",
+    "parent": "ANG-D141",
+    "department": "D141",
+    "facility": "F9",
+    "title": "Escalation, Triage & Priority Resolution Verification Specialist"
+  },
+  {
+    "id": "ANG-D142",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D142",
+    "facility": "F9",
+    "title": "Controlled Trials & Pilot Design Coordinator"
+  },
+  {
+    "id": "EXEC-D142",
+    "kind": "execution",
+    "parent": "ANG-D142",
+    "department": "D142",
+    "facility": "F9",
+    "title": "Controlled Trials & Pilot Design Specialist"
+  },
+  {
+    "id": "VERIFY-D142",
+    "kind": "verification",
+    "parent": "ANG-D142",
+    "department": "D142",
+    "facility": "F9",
+    "title": "Controlled Trials & Pilot Design Verification Specialist"
+  },
+  {
+    "id": "ANG-D143",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D143",
+    "facility": "F9",
+    "title": "Emergency Logistics & Resource Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D143",
+    "kind": "execution",
+    "parent": "ANG-D143",
+    "department": "D143",
+    "facility": "F9",
+    "title": "Emergency Logistics & Resource Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D143",
+    "kind": "verification",
+    "parent": "ANG-D143",
+    "department": "D143",
+    "facility": "F9",
+    "title": "Emergency Logistics & Resource Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D144",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D144",
+    "facility": "F9",
+    "title": "Evidence Rescue, Reconciliation & Recovery Coordinator"
+  },
+  {
+    "id": "EXEC-D144",
+    "kind": "execution",
+    "parent": "ANG-D144",
+    "department": "D144",
+    "facility": "F9",
+    "title": "Evidence Rescue, Reconciliation & Recovery Specialist"
+  },
+  {
+    "id": "VERIFY-D144",
+    "kind": "verification",
+    "parent": "ANG-D144",
+    "department": "D144",
+    "facility": "F9",
+    "title": "Evidence Rescue, Reconciliation & Recovery Verification Specialist"
+  },
+  {
+    "id": "ANG-D145",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D145",
+    "facility": "F9",
+    "title": "Sensitive Handover & Access Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D145",
+    "kind": "execution",
+    "parent": "ANG-D145",
+    "department": "D145",
+    "facility": "F9",
+    "title": "Sensitive Handover & Access Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D145",
+    "kind": "verification",
+    "parent": "ANG-D145",
+    "department": "D145",
+    "facility": "F9",
+    "title": "Sensitive Handover & Access Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D146",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D146",
+    "facility": "F9",
+    "title": "Operational Readiness & Fallback Exercises Coordinator"
+  },
+  {
+    "id": "EXEC-D146",
+    "kind": "execution",
+    "parent": "ANG-D146",
+    "department": "D146",
+    "facility": "F9",
+    "title": "Operational Readiness & Fallback Exercises Specialist"
+  },
+  {
+    "id": "VERIFY-D146",
+    "kind": "verification",
+    "parent": "ANG-D146",
+    "department": "D146",
+    "facility": "F9",
+    "title": "Operational Readiness & Fallback Exercises Verification Specialist"
+  },
+  {
+    "id": "ANG-D147",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D147",
+    "facility": "F9",
+    "title": "Business Continuity & Tabletop Exercises Coordinator"
+  },
+  {
+    "id": "EXEC-D147",
+    "kind": "execution",
+    "parent": "ANG-D147",
+    "department": "D147",
+    "facility": "F9",
+    "title": "Business Continuity & Tabletop Exercises Specialist"
+  },
+  {
+    "id": "VERIFY-D147",
+    "kind": "verification",
+    "parent": "ANG-D147",
+    "department": "D147",
+    "facility": "F9",
+    "title": "Business Continuity & Tabletop Exercises Verification Specialist"
+  },
+  {
+    "id": "ANG-D148",
+    "kind": "angel",
+    "parent": "ARCH-F9",
+    "department": "D148",
+    "facility": "F9",
+    "title": "Focused Corrective Taskforces Coordinator"
+  },
+  {
+    "id": "EXEC-D148",
+    "kind": "execution",
+    "parent": "ANG-D148",
+    "department": "D148",
+    "facility": "F9",
+    "title": "Focused Corrective Taskforces Specialist"
+  },
+  {
+    "id": "VERIFY-D148",
+    "kind": "verification",
+    "parent": "ANG-D148",
+    "department": "D148",
+    "facility": "F9",
+    "title": "Focused Corrective Taskforces Verification Specialist"
+  },
+  {
+    "id": "ANG-D149",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D149",
+    "facility": "F10",
+    "title": "Architecture, Space Planning & Design Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D149",
+    "kind": "execution",
+    "parent": "ANG-D149",
+    "department": "D149",
+    "facility": "F10",
+    "title": "Architecture, Space Planning & Design Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D149",
+    "kind": "verification",
+    "parent": "ANG-D149",
+    "department": "D149",
+    "facility": "F10",
+    "title": "Architecture, Space Planning & Design Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D150",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D150",
+    "facility": "F10",
+    "title": "Surveying, Layout & Site Data Coordinator"
+  },
+  {
+    "id": "EXEC-D150",
+    "kind": "execution",
+    "parent": "ANG-D150",
+    "department": "D150",
+    "facility": "F10",
+    "title": "Surveying, Layout & Site Data Specialist"
+  },
+  {
+    "id": "VERIFY-D150",
+    "kind": "verification",
+    "parent": "ANG-D150",
+    "department": "D150",
+    "facility": "F10",
+    "title": "Surveying, Layout & Site Data Verification Specialist"
+  },
+  {
+    "id": "ANG-D151",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D151",
+    "facility": "F10",
+    "title": "Geotechnical & Foundation Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D151",
+    "kind": "execution",
+    "parent": "ANG-D151",
+    "department": "D151",
+    "facility": "F10",
+    "title": "Geotechnical & Foundation Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D151",
+    "kind": "verification",
+    "parent": "ANG-D151",
+    "department": "D151",
+    "facility": "F10",
+    "title": "Geotechnical & Foundation Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D152",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D152",
+    "facility": "F10",
+    "title": "Structural Systems & Design Review Coordinator"
+  },
+  {
+    "id": "EXEC-D152",
+    "kind": "execution",
+    "parent": "ANG-D152",
+    "department": "D152",
+    "facility": "F10",
+    "title": "Structural Systems & Design Review Specialist"
+  },
+  {
+    "id": "VERIFY-D152",
+    "kind": "verification",
+    "parent": "ANG-D152",
+    "department": "D152",
+    "facility": "F10",
+    "title": "Structural Systems & Design Review Verification Specialist"
+  },
+  {
+    "id": "ANG-D153",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D153",
+    "facility": "F10",
+    "title": "Concrete & Reinforced Concrete Quality Coordinator"
+  },
+  {
+    "id": "EXEC-D153",
+    "kind": "execution",
+    "parent": "ANG-D153",
+    "department": "D153",
+    "facility": "F10",
+    "title": "Concrete & Reinforced Concrete Quality Specialist"
+  },
+  {
+    "id": "VERIFY-D153",
+    "kind": "verification",
+    "parent": "ANG-D153",
+    "department": "D153",
+    "facility": "F10",
+    "title": "Concrete & Reinforced Concrete Quality Verification Specialist"
+  },
+  {
+    "id": "ANG-D154",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D154",
+    "facility": "F10",
+    "title": "Steel, Masonry & Timber Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D154",
+    "kind": "execution",
+    "parent": "ANG-D154",
+    "department": "D154",
+    "facility": "F10",
+    "title": "Steel, Masonry & Timber Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D154",
+    "kind": "verification",
+    "parent": "ANG-D154",
+    "department": "D154",
+    "facility": "F10",
+    "title": "Steel, Masonry & Timber Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D155",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D155",
+    "facility": "F10",
+    "title": "Building Envelope, Roofing & Waterproofing Coordinator"
+  },
+  {
+    "id": "EXEC-D155",
+    "kind": "execution",
+    "parent": "ANG-D155",
+    "department": "D155",
+    "facility": "F10",
+    "title": "Building Envelope, Roofing & Waterproofing Specialist"
+  },
+  {
+    "id": "VERIFY-D155",
+    "kind": "verification",
+    "parent": "ANG-D155",
+    "department": "D155",
+    "facility": "F10",
+    "title": "Building Envelope, Roofing & Waterproofing Verification Specialist"
+  },
+  {
+    "id": "ANG-D156",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D156",
+    "facility": "F10",
+    "title": "Mechanical, Electrical & Plumbing Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D156",
+    "kind": "execution",
+    "parent": "ANG-D156",
+    "department": "D156",
+    "facility": "F10",
+    "title": "Mechanical, Electrical & Plumbing Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D156",
+    "kind": "verification",
+    "parent": "ANG-D156",
+    "department": "D156",
+    "facility": "F10",
+    "title": "Mechanical, Electrical & Plumbing Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D157",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D157",
+    "facility": "F10",
+    "title": "BIM, CAD & Drawing Management Coordinator"
+  },
+  {
+    "id": "EXEC-D157",
+    "kind": "execution",
+    "parent": "ANG-D157",
+    "department": "D157",
+    "facility": "F10",
+    "title": "BIM, CAD & Drawing Management Specialist"
+  },
+  {
+    "id": "VERIFY-D157",
+    "kind": "verification",
+    "parent": "ANG-D157",
+    "department": "D157",
+    "facility": "F10",
+    "title": "BIM, CAD & Drawing Management Verification Specialist"
+  },
+  {
+    "id": "ANG-D158",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D158",
+    "facility": "F10",
+    "title": "Quantity Surveying & Cost Estimation Coordinator"
+  },
+  {
+    "id": "EXEC-D158",
+    "kind": "execution",
+    "parent": "ANG-D158",
+    "department": "D158",
+    "facility": "F10",
+    "title": "Quantity Surveying & Cost Estimation Specialist"
+  },
+  {
+    "id": "VERIFY-D158",
+    "kind": "verification",
+    "parent": "ANG-D158",
+    "department": "D158",
+    "facility": "F10",
+    "title": "Quantity Surveying & Cost Estimation Verification Specialist"
+  },
+  {
+    "id": "ANG-D159",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D159",
+    "facility": "F10",
+    "title": "Construction Planning, Methods & Site Logistics Coordinator"
+  },
+  {
+    "id": "EXEC-D159",
+    "kind": "execution",
+    "parent": "ANG-D159",
+    "department": "D159",
+    "facility": "F10",
+    "title": "Construction Planning, Methods & Site Logistics Specialist"
+  },
+  {
+    "id": "VERIFY-D159",
+    "kind": "verification",
+    "parent": "ANG-D159",
+    "department": "D159",
+    "facility": "F10",
+    "title": "Construction Planning, Methods & Site Logistics Verification Specialist"
+  },
+  {
+    "id": "ANG-D160",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D160",
+    "facility": "F10",
+    "title": "Construction Health, Safety & Environmental Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D160",
+    "kind": "execution",
+    "parent": "ANG-D160",
+    "department": "D160",
+    "facility": "F10",
+    "title": "Construction Health, Safety & Environmental Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D160",
+    "kind": "verification",
+    "parent": "ANG-D160",
+    "department": "D160",
+    "facility": "F10",
+    "title": "Construction Health, Safety & Environmental Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D161",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D161",
+    "facility": "F10",
+    "title": "Permits, Codes & Inspection Coordination Coordinator"
+  },
+  {
+    "id": "EXEC-D161",
+    "kind": "execution",
+    "parent": "ANG-D161",
+    "department": "D161",
+    "facility": "F10",
+    "title": "Permits, Codes & Inspection Coordination Specialist"
+  },
+  {
+    "id": "VERIFY-D161",
+    "kind": "verification",
+    "parent": "ANG-D161",
+    "department": "D161",
+    "facility": "F10",
+    "title": "Permits, Codes & Inspection Coordination Verification Specialist"
+  },
+  {
+    "id": "ANG-D162",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D162",
+    "facility": "F10",
+    "title": "Sustainable Buildings, Energy & Materials Coordinator"
+  },
+  {
+    "id": "EXEC-D162",
+    "kind": "execution",
+    "parent": "ANG-D162",
+    "department": "D162",
+    "facility": "F10",
+    "title": "Sustainable Buildings, Energy & Materials Specialist"
+  },
+  {
+    "id": "VERIFY-D162",
+    "kind": "verification",
+    "parent": "ANG-D162",
+    "department": "D162",
+    "facility": "F10",
+    "title": "Sustainable Buildings, Energy & Materials Verification Specialist"
+  },
+  {
+    "id": "ANG-D163",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D163",
+    "facility": "F10",
+    "title": "Commissioning, Defects & Handover Coordinator"
+  },
+  {
+    "id": "EXEC-D163",
+    "kind": "execution",
+    "parent": "ANG-D163",
+    "department": "D163",
+    "facility": "F10",
+    "title": "Commissioning, Defects & Handover Specialist"
+  },
+  {
+    "id": "VERIFY-D163",
+    "kind": "verification",
+    "parent": "ANG-D163",
+    "department": "D163",
+    "facility": "F10",
+    "title": "Commissioning, Defects & Handover Verification Specialist"
+  },
+  {
+    "id": "ANG-D164",
+    "kind": "angel",
+    "parent": "ARCH-F10",
+    "department": "D164",
+    "facility": "F10",
+    "title": "Renovation, Rehabilitation & Conservation Coordinator"
+  },
+  {
+    "id": "EXEC-D164",
+    "kind": "execution",
+    "parent": "ANG-D164",
+    "department": "D164",
+    "facility": "F10",
+    "title": "Renovation, Rehabilitation & Conservation Specialist"
+  },
+  {
+    "id": "VERIFY-D164",
+    "kind": "verification",
+    "parent": "ANG-D164",
+    "department": "D164",
+    "facility": "F10",
+    "title": "Renovation, Rehabilitation & Conservation Verification Specialist"
+  },
+  {
+    "id": "ANG-D165",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D165",
+    "facility": "F11",
+    "title": "Circuit Design, Simulation & Verification Coordinator"
+  },
+  {
+    "id": "EXEC-D165",
+    "kind": "execution",
+    "parent": "ANG-D165",
+    "department": "D165",
+    "facility": "F11",
+    "title": "Circuit Design, Simulation & Verification Specialist"
+  },
+  {
+    "id": "VERIFY-D165",
+    "kind": "verification",
+    "parent": "ANG-D165",
+    "department": "D165",
+    "facility": "F11",
+    "title": "Circuit Design, Simulation & Verification Verification Specialist"
+  },
+  {
+    "id": "ANG-D166",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D166",
+    "facility": "F11",
+    "title": "PCB Layout, Signal Integrity & Power Integrity Coordinator"
+  },
+  {
+    "id": "EXEC-D166",
+    "kind": "execution",
+    "parent": "ANG-D166",
+    "department": "D166",
+    "facility": "F11",
+    "title": "PCB Layout, Signal Integrity & Power Integrity Specialist"
+  },
+  {
+    "id": "VERIFY-D166",
+    "kind": "verification",
+    "parent": "ANG-D166",
+    "department": "D166",
+    "facility": "F11",
+    "title": "PCB Layout, Signal Integrity & Power Integrity Verification Specialist"
+  },
+  {
+    "id": "ANG-D167",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D167",
+    "facility": "F11",
+    "title": "Analog Electronics & Signal Conditioning Coordinator"
+  },
+  {
+    "id": "EXEC-D167",
+    "kind": "execution",
+    "parent": "ANG-D167",
+    "department": "D167",
+    "facility": "F11",
+    "title": "Analog Electronics & Signal Conditioning Specialist"
+  },
+  {
+    "id": "VERIFY-D167",
+    "kind": "verification",
+    "parent": "ANG-D167",
+    "department": "D167",
+    "facility": "F11",
+    "title": "Analog Electronics & Signal Conditioning Verification Specialist"
+  },
+  {
+    "id": "ANG-D168",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D168",
+    "facility": "F11",
+    "title": "Digital Electronics & Logic Design Coordinator"
+  },
+  {
+    "id": "EXEC-D168",
+    "kind": "execution",
+    "parent": "ANG-D168",
+    "department": "D168",
+    "facility": "F11",
+    "title": "Digital Electronics & Logic Design Specialist"
+  },
+  {
+    "id": "VERIFY-D168",
+    "kind": "verification",
+    "parent": "ANG-D168",
+    "department": "D168",
+    "facility": "F11",
+    "title": "Digital Electronics & Logic Design Verification Specialist"
+  },
+  {
+    "id": "ANG-D169",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D169",
+    "facility": "F11",
+    "title": "Embedded Systems & Firmware Integration Coordinator"
+  },
+  {
+    "id": "EXEC-D169",
+    "kind": "execution",
+    "parent": "ANG-D169",
+    "department": "D169",
+    "facility": "F11",
+    "title": "Embedded Systems & Firmware Integration Specialist"
+  },
+  {
+    "id": "VERIFY-D169",
+    "kind": "verification",
+    "parent": "ANG-D169",
+    "department": "D169",
+    "facility": "F11",
+    "title": "Embedded Systems & Firmware Integration Verification Specialist"
+  },
+  {
+    "id": "ANG-D170",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D170",
+    "facility": "F11",
+    "title": "Power Electronics, Conversion & Motor Drives Coordinator"
+  },
+  {
+    "id": "EXEC-D170",
+    "kind": "execution",
+    "parent": "ANG-D170",
+    "department": "D170",
+    "facility": "F11",
+    "title": "Power Electronics, Conversion & Motor Drives Specialist"
+  },
+  {
+    "id": "VERIFY-D170",
+    "kind": "verification",
+    "parent": "ANG-D170",
+    "department": "D170",
+    "facility": "F11",
+    "title": "Power Electronics, Conversion & Motor Drives Verification Specialist"
+  },
+  {
+    "id": "ANG-D171",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D171",
+    "facility": "F11",
+    "title": "Electrical Distribution, Protection & Load Planning Coordinator"
+  },
+  {
+    "id": "EXEC-D171",
+    "kind": "execution",
+    "parent": "ANG-D171",
+    "department": "D171",
+    "facility": "F11",
+    "title": "Electrical Distribution, Protection & Load Planning Specialist"
+  },
+  {
+    "id": "VERIFY-D171",
+    "kind": "verification",
+    "parent": "ANG-D171",
+    "department": "D171",
+    "facility": "F11",
+    "title": "Electrical Distribution, Protection & Load Planning Verification Specialist"
+  },
+  {
+    "id": "ANG-D172",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D172",
+    "facility": "F11",
+    "title": "Instrumentation, Sensors & Calibration Coordinator"
+  },
+  {
+    "id": "EXEC-D172",
+    "kind": "execution",
+    "parent": "ANG-D172",
+    "department": "D172",
+    "facility": "F11",
+    "title": "Instrumentation, Sensors & Calibration Specialist"
+  },
+  {
+    "id": "VERIFY-D172",
+    "kind": "verification",
+    "parent": "ANG-D172",
+    "department": "D172",
+    "facility": "F11",
+    "title": "Instrumentation, Sensors & Calibration Verification Specialist"
+  },
+  {
+    "id": "ANG-D173",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D173",
+    "facility": "F11",
+    "title": "Controls, PLCs & Industrial Automation Coordinator"
+  },
+  {
+    "id": "EXEC-D173",
+    "kind": "execution",
+    "parent": "ANG-D173",
+    "department": "D173",
+    "facility": "F11",
+    "title": "Controls, PLCs & Industrial Automation Specialist"
+  },
+  {
+    "id": "VERIFY-D173",
+    "kind": "verification",
+    "parent": "ANG-D173",
+    "department": "D173",
+    "facility": "F11",
+    "title": "Controls, PLCs & Industrial Automation Verification Specialist"
+  },
+  {
+    "id": "ANG-D174",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D174",
+    "facility": "F11",
+    "title": "RF, Antennas & Wireless Design Coordinator"
+  },
+  {
+    "id": "EXEC-D174",
+    "kind": "execution",
+    "parent": "ANG-D174",
+    "department": "D174",
+    "facility": "F11",
+    "title": "RF, Antennas & Wireless Design Specialist"
+  },
+  {
+    "id": "VERIFY-D174",
+    "kind": "verification",
+    "parent": "ANG-D174",
+    "department": "D174",
+    "facility": "F11",
+    "title": "RF, Antennas & Wireless Design Verification Specialist"
+  },
+  {
+    "id": "ANG-D175",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D175",
+    "facility": "F11",
+    "title": "EMC, EMI & Electrical Compliance Coordinator"
+  },
+  {
+    "id": "EXEC-D175",
+    "kind": "execution",
+    "parent": "ANG-D175",
+    "department": "D175",
+    "facility": "F11",
+    "title": "EMC, EMI & Electrical Compliance Specialist"
+  },
+  {
+    "id": "VERIFY-D175",
+    "kind": "verification",
+    "parent": "ANG-D175",
+    "department": "D175",
+    "facility": "F11",
+    "title": "EMC, EMI & Electrical Compliance Verification Specialist"
+  },
+  {
+    "id": "ANG-D176",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D176",
+    "facility": "F11",
+    "title": "Electrical Safety, Isolation & Grounding Reviews Coordinator"
+  },
+  {
+    "id": "EXEC-D176",
+    "kind": "execution",
+    "parent": "ANG-D176",
+    "department": "D176",
+    "facility": "F11",
+    "title": "Electrical Safety, Isolation & Grounding Reviews Specialist"
+  },
+  {
+    "id": "VERIFY-D176",
+    "kind": "verification",
+    "parent": "ANG-D176",
+    "department": "D176",
+    "facility": "F11",
+    "title": "Electrical Safety, Isolation & Grounding Reviews Verification Specialist"
+  },
+  {
+    "id": "ANG-D177",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D177",
+    "facility": "F11",
+    "title": "Electrical Test, Diagnostics & Failure Analysis Coordinator"
+  },
+  {
+    "id": "EXEC-D177",
+    "kind": "execution",
+    "parent": "ANG-D177",
+    "department": "D177",
+    "facility": "F11",
+    "title": "Electrical Test, Diagnostics & Failure Analysis Specialist"
+  },
+  {
+    "id": "VERIFY-D177",
+    "kind": "verification",
+    "parent": "ANG-D177",
+    "department": "D177",
+    "facility": "F11",
+    "title": "Electrical Test, Diagnostics & Failure Analysis Verification Specialist"
+  },
+  {
+    "id": "ANG-D178",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D178",
+    "facility": "F11",
+    "title": "Renewable Power, Storage & Energy Interfaces Coordinator"
+  },
+  {
+    "id": "EXEC-D178",
+    "kind": "execution",
+    "parent": "ANG-D178",
+    "department": "D178",
+    "facility": "F11",
+    "title": "Renewable Power, Storage & Energy Interfaces Specialist"
+  },
+  {
+    "id": "VERIFY-D178",
+    "kind": "verification",
+    "parent": "ANG-D178",
+    "department": "D178",
+    "facility": "F11",
+    "title": "Renewable Power, Storage & Energy Interfaces Verification Specialist"
+  },
+  {
+    "id": "ANG-D179",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D179",
+    "facility": "F11",
+    "title": "Electronics Manufacturing, DFM & DFT Coordinator"
+  },
+  {
+    "id": "EXEC-D179",
+    "kind": "execution",
+    "parent": "ANG-D179",
+    "department": "D179",
+    "facility": "F11",
+    "title": "Electronics Manufacturing, DFM & DFT Specialist"
+  },
+  {
+    "id": "VERIFY-D179",
+    "kind": "verification",
+    "parent": "ANG-D179",
+    "department": "D179",
+    "facility": "F11",
+    "title": "Electronics Manufacturing, DFM & DFT Verification Specialist"
+  },
+  {
+    "id": "ANG-D180",
+    "kind": "angel",
+    "parent": "ARCH-F11",
+    "department": "D180",
+    "facility": "F11",
+    "title": "Maintenance, Commissioning & Lifecycle Electrical Coordinator"
+  },
+  {
+    "id": "EXEC-D180",
+    "kind": "execution",
+    "parent": "ANG-D180",
+    "department": "D180",
+    "facility": "F11",
+    "title": "Maintenance, Commissioning & Lifecycle Electrical Specialist"
+  },
+  {
+    "id": "VERIFY-D180",
+    "kind": "verification",
+    "parent": "ANG-D180",
+    "department": "D180",
+    "facility": "F11",
+    "title": "Maintenance, Commissioning & Lifecycle Electrical Verification Specialist"
+  },
+  {
+    "id": "ANG-D181",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D181",
+    "facility": "F12",
+    "title": "Executive Operations & Office Administration Coordinator"
+  },
+  {
+    "id": "EXEC-D181",
+    "kind": "execution",
+    "parent": "ANG-D181",
+    "department": "D181",
+    "facility": "F12",
+    "title": "Executive Operations & Office Administration Specialist"
+  },
+  {
+    "id": "VERIFY-D181",
+    "kind": "verification",
+    "parent": "ANG-D181",
+    "department": "D181",
+    "facility": "F12",
+    "title": "Executive Operations & Office Administration Verification Specialist"
+  },
+  {
+    "id": "ANG-D182",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D182",
+    "facility": "F12",
+    "title": "Programme Management & Delivery Governance Coordinator"
+  },
+  {
+    "id": "EXEC-D182",
+    "kind": "execution",
+    "parent": "ANG-D182",
+    "department": "D182",
+    "facility": "F12",
+    "title": "Programme Management & Delivery Governance Specialist"
+  },
+  {
+    "id": "VERIFY-D182",
+    "kind": "verification",
+    "parent": "ANG-D182",
+    "department": "D182",
+    "facility": "F12",
+    "title": "Programme Management & Delivery Governance Verification Specialist"
+  },
+  {
+    "id": "ANG-D183",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D183",
+    "facility": "F12",
+    "title": "People Operations & Workforce Planning Coordinator"
+  },
+  {
+    "id": "EXEC-D183",
+    "kind": "execution",
+    "parent": "ANG-D183",
+    "department": "D183",
+    "facility": "F12",
+    "title": "People Operations & Workforce Planning Specialist"
+  },
+  {
+    "id": "VERIFY-D183",
+    "kind": "verification",
+    "parent": "ANG-D183",
+    "department": "D183",
+    "facility": "F12",
+    "title": "People Operations & Workforce Planning Verification Specialist"
+  },
+  {
+    "id": "ANG-D184",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D184",
+    "facility": "F12",
+    "title": "Finance Administration, Budgeting & Controls Coordinator"
+  },
+  {
+    "id": "EXEC-D184",
+    "kind": "execution",
+    "parent": "ANG-D184",
+    "department": "D184",
+    "facility": "F12",
+    "title": "Finance Administration, Budgeting & Controls Specialist"
+  },
+  {
+    "id": "VERIFY-D184",
+    "kind": "verification",
+    "parent": "ANG-D184",
+    "department": "D184",
+    "facility": "F12",
+    "title": "Finance Administration, Budgeting & Controls Verification Specialist"
+  },
+  {
+    "id": "ANG-D185",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D185",
+    "facility": "F12",
+    "title": "Procurement Administration & Vendor Management Coordinator"
+  },
+  {
+    "id": "EXEC-D185",
+    "kind": "execution",
+    "parent": "ANG-D185",
+    "department": "D185",
+    "facility": "F12",
+    "title": "Procurement Administration & Vendor Management Specialist"
+  },
+  {
+    "id": "VERIFY-D185",
+    "kind": "verification",
+    "parent": "ANG-D185",
+    "department": "D185",
+    "facility": "F12",
+    "title": "Procurement Administration & Vendor Management Verification Specialist"
+  },
+  {
+    "id": "ANG-D186",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D186",
+    "facility": "F12",
+    "title": "Records, Documentation & Knowledge Management Coordinator"
+  },
+  {
+    "id": "EXEC-D186",
+    "kind": "execution",
+    "parent": "ANG-D186",
+    "department": "D186",
+    "facility": "F12",
+    "title": "Records, Documentation & Knowledge Management Specialist"
+  },
+  {
+    "id": "VERIFY-D186",
+    "kind": "verification",
+    "parent": "ANG-D186",
+    "department": "D186",
+    "facility": "F12",
+    "title": "Records, Documentation & Knowledge Management Verification Specialist"
+  },
+  {
+    "id": "ANG-D187",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D187",
+    "facility": "F12",
+    "title": "Calendar, Meetings & Secretariat Services Coordinator"
+  },
+  {
+    "id": "EXEC-D187",
+    "kind": "execution",
+    "parent": "ANG-D187",
+    "department": "D187",
+    "facility": "F12",
+    "title": "Calendar, Meetings & Secretariat Services Specialist"
+  },
+  {
+    "id": "VERIFY-D187",
+    "kind": "verification",
+    "parent": "ANG-D187",
+    "department": "D187",
+    "facility": "F12",
+    "title": "Calendar, Meetings & Secretariat Services Verification Specialist"
+  },
+  {
+    "id": "ANG-D188",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D188",
+    "facility": "F12",
+    "title": "Policies, Procedures & Compliance Operations Coordinator"
+  },
+  {
+    "id": "EXEC-D188",
+    "kind": "execution",
+    "parent": "ANG-D188",
+    "department": "D188",
+    "facility": "F12",
+    "title": "Policies, Procedures & Compliance Operations Specialist"
+  },
+  {
+    "id": "VERIFY-D188",
+    "kind": "verification",
+    "parent": "ANG-D188",
+    "department": "D188",
+    "facility": "F12",
+    "title": "Policies, Procedures & Compliance Operations Verification Specialist"
+  },
+  {
+    "id": "ANG-D189",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D189",
+    "facility": "F12",
+    "title": "Asset, Facilities & Inventory Administration Coordinator"
+  },
+  {
+    "id": "EXEC-D189",
+    "kind": "execution",
+    "parent": "ANG-D189",
+    "department": "D189",
+    "facility": "F12",
+    "title": "Asset, Facilities & Inventory Administration Specialist"
+  },
+  {
+    "id": "VERIFY-D189",
+    "kind": "verification",
+    "parent": "ANG-D189",
+    "department": "D189",
+    "facility": "F12",
+    "title": "Asset, Facilities & Inventory Administration Verification Specialist"
+  },
+  {
+    "id": "ANG-D190",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D190",
+    "facility": "F12",
+    "title": "Travel, Events & Logistics Administration Coordinator"
+  },
+  {
+    "id": "EXEC-D190",
+    "kind": "execution",
+    "parent": "ANG-D190",
+    "department": "D190",
+    "facility": "F12",
+    "title": "Travel, Events & Logistics Administration Specialist"
+  },
+  {
+    "id": "VERIFY-D190",
+    "kind": "verification",
+    "parent": "ANG-D190",
+    "department": "D190",
+    "facility": "F12",
+    "title": "Travel, Events & Logistics Administration Verification Specialist"
+  },
+  {
+    "id": "ANG-D191",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D191",
+    "facility": "F12",
+    "title": "Customer Operations & Service Administration Coordinator"
+  },
+  {
+    "id": "EXEC-D191",
+    "kind": "execution",
+    "parent": "ANG-D191",
+    "department": "D191",
+    "facility": "F12",
+    "title": "Customer Operations & Service Administration Specialist"
+  },
+  {
+    "id": "VERIFY-D191",
+    "kind": "verification",
+    "parent": "ANG-D191",
+    "department": "D191",
+    "facility": "F12",
+    "title": "Customer Operations & Service Administration Verification Specialist"
+  },
+  {
+    "id": "ANG-D192",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D192",
+    "facility": "F12",
+    "title": "Performance Reporting, Metrics & Process Improvement Coordinator"
+  },
+  {
+    "id": "EXEC-D192",
+    "kind": "execution",
+    "parent": "ANG-D192",
+    "department": "D192",
+    "facility": "F12",
+    "title": "Performance Reporting, Metrics & Process Improvement Specialist"
+  },
+  {
+    "id": "VERIFY-D192",
+    "kind": "verification",
+    "parent": "ANG-D192",
+    "department": "D192",
+    "facility": "F12",
+    "title": "Performance Reporting, Metrics & Process Improvement Verification Specialist"
+  },
+  {
+    "id": "ANG-D193",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D193",
+    "facility": "F12",
+    "title": "Change Management & Internal Communications Coordinator"
+  },
+  {
+    "id": "EXEC-D193",
+    "kind": "execution",
+    "parent": "ANG-D193",
+    "department": "D193",
+    "facility": "F12",
+    "title": "Change Management & Internal Communications Specialist"
+  },
+  {
+    "id": "VERIFY-D193",
+    "kind": "verification",
+    "parent": "ANG-D193",
+    "department": "D193",
+    "facility": "F12",
+    "title": "Change Management & Internal Communications Verification Specialist"
+  },
+  {
+    "id": "ANG-D194",
+    "kind": "angel",
+    "parent": "ARCH-F12",
+    "department": "D194",
+    "facility": "F12",
+    "title": "Risk, Decision & Delegation Administration Coordinator"
+  },
+  {
+    "id": "EXEC-D194",
+    "kind": "execution",
+    "parent": "ANG-D194",
+    "department": "D194",
+    "facility": "F12",
+    "title": "Risk, Decision & Delegation Administration Specialist"
+  },
+  {
+    "id": "VERIFY-D194",
+    "kind": "verification",
+    "parent": "ANG-D194",
+    "department": "D194",
+    "facility": "F12",
+    "title": "Risk, Decision & Delegation Administration Verification Specialist"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "department": "D164",
+  "name": "Renovation, Rehabilitation & Conservation",
+  "facility": "F10",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized building renovation work, and verify the agreed deliverable.",
+    "deliverable": "Condition baseline, approved scope and preservation report",
+    "activation": "When a task requires building renovation."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires building renovation.",
+      "assignment": "Plan and deliver: Condition baseline, approved scope and preservation report.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during building renovation.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Condition baseline, approved scope and preservation report.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of building renovation has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D48 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

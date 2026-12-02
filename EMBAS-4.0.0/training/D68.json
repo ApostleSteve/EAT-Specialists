@@ -1,0 +1,50 @@
+{
+  "department": "D68",
+  "name": "Brand, Editorial & Localisation Audit",
+  "facility": "F6",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Sample screens or assets across locales and compare names, meaning, spelling and identity against the approved source.",
+    "deliverable": "Source comparison, locale review and sign-off record",
+    "activation": "Brand change, campaign or additional locale"
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "Brand change, campaign or additional locale",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: Source comparison, locale review and sign-off record",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of Source comparison, locale review and sign-off record",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "audit_procedure": {
+    "population": "Public copy, translated strings, locale behaviour and approved identity rules",
+    "procedure": "Sample screens or assets across locales and compare names, meaning, spelling and identity against the approved source.",
+    "evidence": "Source comparison, locale review and sign-off record",
+    "timing": "Brand change, campaign or additional locale"
+  }
+}

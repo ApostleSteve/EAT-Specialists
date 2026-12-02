@@ -1,0 +1,41 @@
+{
+  "department": "D160",
+  "name": "Construction Health, Safety & Environmental Coordination",
+  "facility": "F10",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized construction safety work, and verify the agreed deliverable.",
+    "deliverable": "Risk register and qualified site review handoff",
+    "activation": "When a task requires construction safety."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires construction safety.",
+      "assignment": "Plan and deliver: Risk register and qualified site review handoff.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during construction safety.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Risk register and qualified site review handoff.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of construction safety has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D48 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

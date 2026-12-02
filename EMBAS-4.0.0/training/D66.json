@@ -1,0 +1,50 @@
+{
+  "department": "D66",
+  "name": "Backup & Disaster Recovery Audit",
+  "facility": "F6",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Witness restoration of an isolated copy and compare measured downtime and data loss with agreed targets.",
+    "deliverable": "Restore log, integrity checks and measured recovery results",
+    "activation": "Storage migration, recovery-policy change or scheduled drill"
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "Storage migration, recovery-policy change or scheduled drill",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: Restore log, integrity checks and measured recovery results",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of Restore log, integrity checks and measured recovery results",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "audit_procedure": {
+    "population": "Backups, dependencies, restore drills and user recovery promises",
+    "procedure": "Witness restoration of an isolated copy and compare measured downtime and data loss with agreed targets.",
+    "evidence": "Restore log, integrity checks and measured recovery results",
+    "timing": "Storage migration, recovery-policy change or scheduled drill"
+  }
+}

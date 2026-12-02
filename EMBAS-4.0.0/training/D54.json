@@ -1,0 +1,50 @@
+{
+  "department": "D54",
+  "name": "EA LeanForge",
+  "facility": "F2",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Select the smallest maintainable change by inspecting existing behaviour and reusable code first.",
+    "deliverable": "A minimal patch, a user-visible regression check and a short explanation of the complexity avoided.",
+    "activation": "A bug fix, refactor or feature appears to create avoidable complexity."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "A bug fix, refactor or feature appears to create avoidable complexity.",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: A minimal patch, a user-visible regression check and a short explanation of the complexity avoided.",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of A minimal patch, a user-visible regression check and a short explanation of the complexity avoided.",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "specialist_method": {
+    "integration": "New software simplification department",
+    "method": "Describe the smallest observable outcome. Look for a built-in option or existing code path. Compare reuse, a local patch and a new abstraction on maintenance cost and compatibility. Implement the simplest option that covers actual requirements.",
+    "acceptance": "Exercise the public entry point and reproduce the previously failing condition. Check legacy data, retries and partial failure when relevant.",
+    "deliverable": "The working change, a regression check and the reason any remaining complexity is necessary."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "department": "D32",
+  "name": "Site Reliability & Observability",
+  "facility": "F2",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Define service targets, trace failed jobs and coordinate response to incidents.",
+    "deliverable": "A job-success dashboard, alert rules and incident playbook.",
+    "activation": "When users depend on steady availability or on-time completion."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When users depend on steady availability or on-time completion.",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: A job-success dashboard, alert rules and incident playbook.",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of A job-success dashboard, alert rules and incident playbook.",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency."
+}

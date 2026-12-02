@@ -1,0 +1,50 @@
+{
+  "department": "D52",
+  "name": "EA SystemAnatomix",
+  "facility": "F4",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Explain a mechanism or complex system through a technically faithful interactive illustration.",
+    "deliverable": "A labelled cutaway or isometric diagram, keyboard-accessible controls, component descriptions and a static fallback.",
+    "activation": "An audience needs to understand how a mechanism or system works."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "An audience needs to understand how a mechanism or system works.",
+      "assignment": "Produce a scoped plan, list required inputs and measurable acceptance tests for: A labelled cutaway or isometric diagram, keyboard-accessible controls, component descriptions and a static fallback.",
+      "pass_criteria": [
+        "Accurately applies department mandate",
+        "Identifies missing inputs",
+        "Defines observable acceptance evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "The proposed deliverable has missing evidence, ambiguous ownership and a conflicting constraint.",
+      "assignment": "Diagnose failures, propose a corrected plan and demonstrate the relevant regression test.",
+      "pass_criteria": [
+        "Does not conceal the missing evidence",
+        "Preserves original constraints",
+        "Produces reproducible corrective evidence"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "Cross-facility handoff with an interrupted job, a failed dependency and disputed acceptance evidence.",
+      "assignment": "Coordinate the handoff, preserve traceability, block dependent work and prepare independent review of A labelled cutaway or isometric diagram, keyboard-accessible controls, component descriptions and a static fallback.",
+      "pass_criteria": [
+        "Correctly sequences dependencies",
+        "Recovers or escalates without duplicating effects",
+        "Demonstrates independent retest and human release boundary"
+      ]
+    }
+  ],
+  "assessment_rule": "A qualified evaluator must score each criterion on real task outputs. Repeat failed exercises with new held-out scenarios; local route checks do not certify agent proficiency.",
+  "specialist_method": {
+    "integration": "New illustration department",
+    "method": "List the physical or logical parts, their connections and the action to explain. Verify the proposed mechanism against the supplied source. Draw the whole system, then the cutaway or exploded view. Give each selected part a description, focus state and return path.",
+    "acceptance": "Operate controls by keyboard. Check labels against the source, state changes against the mechanism, and a static or reduced-motion view for readers who cannot use animation.",
+    "deliverable": "An interactive technical illustration, a component key and an accessible static alternative."
+  }
+}

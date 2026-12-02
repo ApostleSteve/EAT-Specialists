@@ -1,0 +1,41 @@
+{
+  "department": "D95",
+  "name": "Mastering, Loudness & Delivery QC",
+  "facility": "F7",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized audio mastering work, and verify the agreed deliverable.",
+    "deliverable": "Masters with LUFS, true peak, dynamic range and target-format logs",
+    "activation": "When a task requires audio mastering."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires audio mastering.",
+      "assignment": "Plan and deliver: Masters with LUFS, true peak, dynamic range and target-format logs.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during audio mastering.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Masters with LUFS, true peak, dynamic range and target-format logs.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of audio mastering has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}

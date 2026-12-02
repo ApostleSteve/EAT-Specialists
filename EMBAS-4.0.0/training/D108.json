@@ -1,0 +1,41 @@
+{
+  "department": "D108",
+  "name": "Video Reframing, Resizing & Aspect Ratios",
+  "facility": "F8",
+  "competency_status": "not-assessed",
+  "role_contract": {
+    "mandate": "Plan, perform authorized video resizing work, and verify the agreed deliverable.",
+    "deliverable": "Composition-safe resize with checked framing and pixel dimensions",
+    "activation": "When a task requires video resizing."
+  },
+  "cycles": [
+    {
+      "level": "advanced foundation",
+      "scenario": "When a task requires video resizing.",
+      "assignment": "Plan and deliver: Composition-safe resize with checked framing and pixel dimensions.",
+      "pass_criteria": [
+        "Records inputs and acceptance thresholds",
+        "Produces traceable first-pass evidence"
+      ]
+    },
+    {
+      "level": "advanced retraining",
+      "scenario": "A check fails during video resizing.",
+      "assignment": "Preserve the original inputs and resolve the observed failure in: Composition-safe resize with checked framing and pixel dimensions.",
+      "pass_criteria": [
+        "Records the failure and corrective change",
+        "Reproduces the corrected result"
+      ]
+    },
+    {
+      "level": "master training",
+      "scenario": "The review of video resizing has conflicting acceptance evidence.",
+      "assignment": "Assemble independent retest evidence for D69 and identify the accountable release owner.",
+      "pass_criteria": [
+        "Resolves evidence provenance and coverage",
+        "Retains independent review and human release authority"
+      ]
+    }
+  ],
+  "assessment_rule": "Score real task outcomes against the rubric using an authorized independent evaluator."
+}
