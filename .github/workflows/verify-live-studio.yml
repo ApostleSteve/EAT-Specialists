@@ -1,0 +1,38 @@
+name: Verify EAT Live Studio
+
+on:
+  push:
+    paths:
+      - 'live-studio/**'
+      - '.devcontainer/live-studio/**'
+      - '.github/workflows/verify-live-studio.yml'
+  pull_request:
+    paths:
+      - 'live-studio/**'
+      - '.devcontainer/live-studio/**'
+      - '.github/workflows/verify-live-studio.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  studio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.10'
+      - name: Resolve EMBAS delivery and review roles
+        run: |
+          python -B EMBAS-4.0.0/sovereign.py plan '/embas D99 D120 D123 D127 D128 D129 D132' |
+            python -c 'import json,sys; plan=json.load(sys.stdin); ids=plan["selected_departments"]; assert {"D127","D128","D132","D69"}.issubset(ids); print("EMBAS routed " + ", ".join(ids))'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Verify package metadata
+        run: npm view hls.js@1.7.4 dist.integrity
