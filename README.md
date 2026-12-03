@@ -2,6 +2,10 @@
 
 This repository contains the complete **EMBAS 4.0.0 Integrated Engineering Suite** from EasyAccess Technologies Ltd. It includes 218 skills, 194 departments, 596 role definitions and 582 training exercises across 12 faculties.
 
+## EAT Live Studio public launch
+
+[Watch the recorded launch demo and see the release notes](https://github.com/ApostleSteve/EAT-Specialists/releases/tag/eat-live-studio-v0.1.0). The demo shows the browser production desk sending a program to a separate HLS viewer. [Run EAT Live Studio](live-studio/README.md#use-it-on-github)
+
 ## Activate EMBAS
 
 Open this repository in Codex and enter `$embas` to check readiness. Use `$embas dialogue editing` or `$atlas D80` to select a specialist workflow. The planner returns the delivery, verification and independent review roles. Live project work uses authorized host tools or separately configured worker adapters. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
