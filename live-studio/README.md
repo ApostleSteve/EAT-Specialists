@@ -4,7 +4,7 @@ A browser production desk and single-program streaming relay. Switch scenes on s
 
 ## Use it on GitHub
 
-In this repository, open **Code → Codespaces**, create a Codespace with the **EAT Live Studio** dev container, and open its forwarded **EAT Live Studio** port. The container installs Node, FFmpeg, and the player dependency, then starts the studio on port 8787. The forwarded port is private by default. The Watch link opens the viewer for the same relay. When sharing a port publicly for a broadcast, first configure a strong `STUDIO_KEY` as a Codespaces secret and restart the service. Codespaces availability and usage depend on your GitHub account.
+Set a strong `STUDIO_KEY` in your GitHub Codespaces user secrets and grant it access to this repository. Open **Code → Codespaces**, create a Codespace with the **EAT Live Studio** dev container, and open the forwarded **EAT Live Studio** port. The container installs Node, FFmpeg, and the player dependency, then starts the studio on port 8787. The forwarded port is private by default. The Watch link opens the viewer for the same relay. Codespaces availability and usage depend on your GitHub account.
 
 For a server you control, build the Docker image from this folder or pull the [GitHub package](https://github.com/ApostleSteve/EAT-Specialists/pkgs/container/eat-live-studio). The image and Compose bind the application to port 8787. Put a TLS reverse proxy in front of the service so external browsers can grant camera, microphone and screen permissions.
 
@@ -14,7 +14,7 @@ For a server you control, build the Docker image from this folder or pull the [G
 docker compose up -d --build
 ```
 
-The production proxy must preserve the public host and scheme, pass through the Authorization header and accept upload requests up to the relay's 8 MiB limit. Keep the operator key separate from viewer links. The studio accepts it in Settings for the current page session. The viewer and HLS routes are public to anyone who can reach the service. Use the proxy or a private network for access-restricted events.
+The production proxy must preserve the public host and scheme, pass through the Authorization header and accept upload requests up to the relay's 6 MiB limit. Keep the operator key separate from viewer links. The studio accepts it in Settings for the current page session. The viewer and HLS routes are public to anyone who can reach the service. Use the proxy or a private network for access-restricted events.
 
 ### Node installation
 

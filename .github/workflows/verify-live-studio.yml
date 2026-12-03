@@ -53,13 +53,33 @@ jobs:
         run: docker build -t eat-live-studio:test live-studio
       - name: Smoke-test the container entry point
         run: |
+          set -euo pipefail
+          STUDIO_KEY=ci-only-example-5297 docker compose -f live-studio/compose.yaml config --quiet
           docker run -d --name studio-smoke -p 127.0.0.1:18787:8787 \
             -e STUDIO_KEY=ci-only-example-5297 eat-live-studio:test
           trap 'docker logs studio-smoke; docker rm -f studio-smoke' EXIT
-          curl --retry 24 --retry-connrefused --retry-delay 1 --fail --silent \
-            http://127.0.0.1:18787/api/health | jq -e '.ok and .ffmpeg and .keyRequired'
-          curl --fail --silent http://127.0.0.1:18787/watch.html | grep -q 'Live broadcast'
-          curl --fail --silent http://127.0.0.1:18787/vendor/hls.min.js -o /dev/null
+          url=http://127.0.0.1:18787
+          ready=false
+          for attempt in {1..40}; do
+            if health="$(curl --fail --silent --max-time 2 "$url/api/health")" &&
+               jq -e '.ok and .ffmpeg and .keyRequired' <<<"$health" >/dev/null; then
+              ready=true
+              break
+            fi
+            if [[ "$(docker inspect --format '{{.State.Running}}' studio-smoke)" != true ]]; then
+              echo "Studio container exited before becoming healthy." >&2
+              exit 1
+            fi
+            sleep 1
+          done
+          if [[ "$ready" != true ]]; then
+            echo "Studio container did not return a valid health response." >&2
+            exit 1
+          fi
+          printf '%s\n' "$health"
+          watch="$(curl --fail --silent --show-error --max-time 5 "$url/watch.html")"
+          grep -q 'Live broadcast' <<<"$watch"
+          curl --fail --silent --show-error --max-time 5 "$url/vendor/hls.min.js" -o /dev/null
 
   package:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
