@@ -1,0 +1,17 @@
+{
+  "name": "eat-live-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test test/relay.test.mjs",
+    "test:browser": "node --test test/studio-browser.test.mjs"
+  },
+  "dependencies": {
+    "hls.js": "1.7.4"
+  }
+}

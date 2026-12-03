@@ -1,0 +1,108 @@
+name: Verify EAT Live Studio
+
+on:
+  push:
+    paths:
+      - 'live-studio/**'
+      - '.devcontainer/live-studio/**'
+      - '.github/workflows/verify-live-studio.yml'
+  pull_request:
+    paths:
+      - 'live-studio/**'
+      - '.devcontainer/live-studio/**'
+      - '.github/workflows/verify-live-studio.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  studio:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.10'
+      - name: Resolve EMBAS delivery and review roles
+        run: |
+          python -B EMBAS-4.0.0/sovereign.py plan '/embas D99 D120 D123 D127 D128 D129 D132' |
+            python -c 'import json,sys; plan=json.load(sys.stdin); ids=plan["selected_departments"]; assert {"D127","D128","D132","D69"}.issubset(ids); print("EMBAS routed " + ", ".join(ids))'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Install locked player and run relay tests
+        working-directory: live-studio
+        run: |
+          npm ci
+          npm test
+      - name: Install and run Chromium acceptance test
+        working-directory: live-studio
+        run: |
+          npm install --no-save --package-lock=false playwright@1.58.2
+          npx playwright install --with-deps chromium
+          npm run test:browser
+      - name: Build container
+        run: docker build -t eat-live-studio:test live-studio
+      - name: Smoke-test the container entry point
+        run: |
+          set -euo pipefail
+          STUDIO_KEY=ci-only-example-5297 docker compose -f live-studio/compose.yaml config --quiet
+          docker run -d --name studio-smoke -p 127.0.0.1:18787:8787 \
+            -e STUDIO_KEY=ci-only-example-5297 eat-live-studio:test
+          trap 'docker logs studio-smoke; docker rm -f studio-smoke' EXIT
+          url=http://127.0.0.1:18787
+          ready=false
+          for attempt in {1..40}; do
+            if health="$(curl --fail --silent --max-time 2 "$url/api/health")" &&
+               jq -e '.ok and .ffmpeg and .keyRequired' <<<"$health" >/dev/null; then
+              ready=true
+              break
+            fi
+            if [[ "$(docker inspect --format '{{.State.Running}}' studio-smoke)" != true ]]; then
+              echo "Studio container exited before becoming healthy." >&2
+              exit 1
+            fi
+            sleep 1
+          done
+          if [[ "$ready" != true ]]; then
+            echo "Studio container did not return a valid health response." >&2
+            exit 1
+          fi
+          printf '%s\n' "$health"
+          watch="$(curl --fail --silent --show-error --max-time 5 "$url/watch.html")"
+          grep -q 'Live broadcast' <<<"$watch"
+          curl --fail --silent --show-error --max-time 5 "$url/vendor/hls.min.js" -o /dev/null
+
+  package:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: studio
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Publish verified container
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/eat-live-studio"
+          version="$(jq -r '.version' live-studio/package.json)"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          trap 'docker logout ghcr.io' EXIT
+          docker build -t "$image:$version" -t "$image:latest" live-studio
+          docker push "$image:$version"
+          docker push "$image:latest"
